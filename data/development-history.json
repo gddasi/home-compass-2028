@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28",
+  "updated_at": "2026-11-29",
   "events": [
     {
       "id": "e3248641a9a5871ed3",
@@ -45,6 +45,21 @@
       "scope": "서울 전체·지역 미특정",
       "region_exact": false,
       "first_seen": "2026-11-26"
+    },
+    {
+      "id": "5021b7b186caef4bb7",
+      "category": "renewal",
+      "title": "서울 최대 규모 재개발 한남3구역, 23년 만에 첫 삽… 5,970세대 미니 신도시로 - 온라인 시장실",
+      "date": "2026-11-26",
+      "source": "공식 도메인 탐색 · seoul.go.kr",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1wY0FDRTlPam96QTFuNDk1S29qNlpKS25Yam9SRXNTaHBKYjRQdEdzNmhTVWRRM1JyWEF4TmczM2pPd1ZXQXl0RHZ0R3hxMnFHdkluQjNMOVFxNFFFZWg4NzJ6bnRCaUtISUpNSmtIdm5JWTNl?oc=5",
+      "stage_hint": "단계 미확인 (원문 확인 필요)",
+      "change_hint": false,
+      "region": "",
+      "metro": "서울",
+      "scope": "서울 전체·지역 미특정",
+      "region_exact": false,
+      "first_seen": "2026-11-29"
     },
     {
       "id": "1b9601fe0e4522034c",
@@ -557,6 +572,21 @@
       "first_seen": "2026-11-26"
     },
     {
+      "id": "058b275e2aecbffd54",
+      "category": "rail",
+      "title": "(상세) - [수정] 남부내륙철도 건설사업 감천변전소 외 5동 등 4건 설계공모 공고 - 국가철도공단",
+      "date": "2026-11-18",
+      "source": "공식 도메인 탐색 · kr.or.kr",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBBVlh6dk5WZFJ4Z25NSmhIMkFIbERBbjhJZmtfd05oTFlua2EwaldkMXdhZDVES0t6LU5BcEZkRlZZaV96dnRtRlpzS1FXajR1anZwVFVOYWZOY0pWZVdtVTktaDJ0SS1lU05QMEJuSG1FeTZp?oc=5",
+      "stage_hint": "단계 미확인 (원문 확인 필요)",
+      "change_hint": false,
+      "region": "",
+      "metro": "",
+      "scope": "지역 미특정·노선 전체 가능",
+      "region_exact": false,
+      "first_seen": "2026-11-29"
+    },
+    {
       "id": "2784f82b06b669d1eb",
       "category": "renewal",
       "title": "2023년 재개발사업 사전검토 제안서 공모 선정 결과 - 인천광역시",
@@ -570,6 +600,21 @@
       "scope": "인천 전체·지역 미특정",
       "region_exact": false,
       "first_seen": "2026-11-26"
+    },
+    {
+      "id": "fcaf8033d4a0c8b7ba",
+      "category": "rail",
+      "title": "수도권광역급행철도 GTX-B 본사 인천 송도 확정 - 인천광역시",
+      "date": "2026-11-16",
+      "source": "공식 도메인 탐색 · incheon.go.kr",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNbmlJdnhxaHJUTVVDMlZmbmpkMUw0aFBKSzVtd1ptNVN3RlpwbzR5b0VQc2lGc3B3Ry1UbnlsZnVDYloyTFEtY1lkZV95Zkt4czN3MTBGTDg0YkhWM0g5b1Z5TkVQOHQ0OVJJRlJUaGl6TWxOMEFIWnVKZjc0UlhPTEZLd0JYTTZBY0RCUUI1M2psUUhHU0pRV1NuemRUT2o4UlhFNHpsNEZkeGdQMGY0RGRGZFlXbUYwVW4zTldhNjVkVmlHbTEtUXZCUkNyRUx0TDBQWXlVZ3lKYWJPX09vVHRQRUNGVHExVFNpUExPN3U?oc=5",
+      "stage_hint": "단계 미확인 (원문 확인 필요)",
+      "change_hint": false,
+      "region": "",
+      "metro": "인천",
+      "scope": "인천 전체·지역 미특정",
+      "region_exact": false,
+      "first_seen": "2026-11-29"
     },
     {
       "id": "f88892f0f10d676c04",
@@ -677,6 +722,21 @@
       "first_seen": "2026-11-24"
     },
     {
+      "id": "f3094586845bad0e18",
+      "category": "rail",
+      "title": "(상세) - [보도] 국가철도공단, SNS 기자단에 스마트 철도관제 기술 선보여 - 국가철도공단",
+      "date": "2026-11-12",
+      "source": "공식 도메인 탐색 · kr.or.kr",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE54dHB1R0xWUWlJdVQwTWd5MmJXSm9tdWpiQ0FxRFN0SWdtcHVKU3dNWUdWOVdWbzEtak5LZjVNbjhtaF90M1BZM3BfTHJaRDQtQlpnMklvUGJpSzVJRGZUV2VSekFTSDVYUnFoUlBtYWY0eXU5?oc=5",
+      "stage_hint": "단계 미확인 (원문 확인 필요)",
+      "change_hint": false,
+      "region": "",
+      "metro": "",
+      "scope": "지역 미특정·노선 전체 가능",
+      "region_exact": false,
+      "first_seen": "2026-11-29"
+    },
+    {
       "id": "ee959128f0f557bc2e",
       "category": "rail",
       "title": "서울도시철도7호선 청라국제도시 연장 건설공사 인천시-건설사업관리단·시공사 간담회 - 인천광역시",
@@ -690,6 +750,21 @@
       "scope": "인천 전체·지역 미특정",
       "region_exact": false,
       "first_seen": "2026-11-24"
+    },
+    {
+      "id": "cc5b4e6314439fdfdb",
+      "category": "rail",
+      "title": "(상세) - [보도] GTX본부, 경인선 인천전철변전소 신설 주민설명회 개최 - 국가철도공단",
+      "date": "2026-11-12",
+      "source": "공식 도메인 탐색 · kr.or.kr",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9ZcGFXeEs5bUJveEZhZE1fNHRNeFhvaTVnbnJaaFNldEFfS0VoOUF6a1RScklhRGFHX2g4TVNKSHBnYTgxVTg2eGU5Nm5Bcml0TVdOTVBYeXAwX19jdmptOWVsaXZReFJjRkdXLVRvajJHeUtH?oc=5",
+      "stage_hint": "제목에 '계획·심의' 관련 표현",
+      "change_hint": false,
+      "region": "",
+      "metro": "인천",
+      "scope": "인천 전체·지역 미특정",
+      "region_exact": false,
+      "first_seen": "2026-11-29"
     },
     {
       "id": "bb792394d81c62332d",
@@ -930,6 +1005,21 @@
       "scope": "경기 양주시",
       "region_exact": true,
       "first_seen": "2026-11-22"
+    },
+    {
+      "id": "4a8b94f3a0c3b6609b",
+      "category": "renewal",
+      "title": "모아통합기획 모아타운 후보지 선정 공모 변경공고 > 고시공고 | 서울특별시 - 서울시청",
+      "date": "2026-11-04",
+      "source": "공식 도메인 탐색 · seoul.go.kr",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9zMGVPdHVZbkRLU1F2RFVJOW02ZkduWlJ5MGhMRVRmOHN1OHR2eDNINFZjZkdwYzlkZzJXamNzV2pqUmRsdDc4TEJROUU2dm9kci1Ud0RJVDJlUUwzcHo1SU9OaUNBMXc?oc=5",
+      "stage_hint": "제목에 '지연·변경' 관련 표현",
+      "change_hint": true,
+      "region": "",
+      "metro": "서울",
+      "scope": "서울 전체·지역 미특정",
+      "region_exact": false,
+      "first_seen": "2026-11-29"
     },
     {
       "id": "3645d83ed1bb9010cf",
@@ -1247,6 +1337,21 @@
       "first_seen": "2026-11-22"
     },
     {
+      "id": "37aa9c62acd86f994d",
+      "category": "renewal",
+      "title": "(석간) 서울시, `재개발·재건축 등 정비사업 추진현황` 6개월마다 상세 공개 > 보도자료 | 서울특별시 - 서울시청",
+      "date": "2026-10-16",
+      "source": "공식 도메인 탐색 · seoul.go.kr",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA0NjNGR2pCenJhNkNKZjNCejMwNEZMS21QVGdTQm54dzZaOE44RHZ2UlZHOXowejFiSW9jNUo1UlFjTGg0ZTI4V0ZBRHc2WnFjUGt6bk1QbWZGcnVoS2ViY2tMd0xUZzg?oc=5",
+      "stage_hint": "단계 미확인 (원문 확인 필요)",
+      "change_hint": false,
+      "region": "",
+      "metro": "서울",
+      "scope": "서울 전체·지역 미특정",
+      "region_exact": false,
+      "first_seen": "2026-11-29"
+    },
+    {
       "id": "e00a63c9c0472e1094",
       "category": "rail",
       "title": "경기연구원, “경기도 철도사업, 경제성 넘어 정책효과까지 촘촘히 준비해야” - 경기도뉴스포털",
@@ -1337,6 +1442,21 @@
       "first_seen": "2026-11-22"
     },
     {
+      "id": "47f2c9140ac4232517",
+      "category": "renewal",
+      "title": "서울시, 모아타운·모아주택 5곳 확정 총 2,394세대 대규모 주택공급 > 보도자료 | 서울특별시 - 서울시청",
+      "date": "2026-10-10",
+      "source": "공식 도메인 탐색 · seoul.go.kr",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9RYTdLa3ZmSjMwY3B3N0QxWEJMWnBQX09rTDlndGhJenJLSEVFWHZ6UzRUZkdQOHVMWDdESnN4d2VUX2ZuUEc5YUk1MU54RUwwSGNMM2lTaHl4UUJyaXBFajJCZjFGMTg?oc=5",
+      "stage_hint": "단계 미확인 (원문 확인 필요)",
+      "change_hint": false,
+      "region": "",
+      "metro": "서울",
+      "scope": "서울 전체·지역 미특정",
+      "region_exact": false,
+      "first_seen": "2026-11-29"
+    },
+    {
       "id": "f902dac7a0c21d5a01",
       "category": "renewal",
       "title": "정비사업 안내 - 인천광역시 추정분담금 정보시스템 - 인천광역시 추정분담금 정보시스템",
@@ -1395,6 +1515,21 @@
       "scope": "인천 전체·지역 미특정",
       "region_exact": false,
       "first_seen": "2026-11-26"
+    },
+    {
+      "id": "fd8d0e846432bf7282",
+      "category": "rail",
+      "title": "[보도] 국가철도공단, 2026년 철도 유휴부지 활용 사업 8개 선정... 주민 생활·문화공간으로 재탄생 - 국가철도공단",
+      "date": "2026-09-29",
+      "source": "공식 도메인 탐색 · kr.or.kr",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9Ycm9feE9tYU1neEtFczZVWkFRdjcydGtWUW1ua3ZBSmw0bUNHZEIxVURPOFEydENJNFFSZUtaemJDWnFBUDVwbDRkam8yT2loOGROMkJtUFZZWU5FM3BIRnEtUVJ5Nm1BM1ByX01xdzBPR2NL?oc=5",
+      "stage_hint": "단계 미확인 (원문 확인 필요)",
+      "change_hint": false,
+      "region": "",
+      "metro": "",
+      "scope": "지역 미특정·노선 전체 가능",
+      "region_exact": false,
+      "first_seen": "2026-11-29"
     },
     {
       "id": "4d0cbfcd65086b134c",
@@ -1562,6 +1697,21 @@
       "first_seen": "2026-11-24"
     },
     {
+      "id": "3e7c158cc04bd22fa0",
+      "category": "renewal",
+      "title": "[설명자료] 재건축 이주비 중복지원 막힌 이유는 - 서울시청",
+      "date": "2026-08-25",
+      "source": "공식 도메인 탐색 · seoul.go.kr",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE4xRFVWOHllNDV5Sm9hc2hhYVI4anJKQ2xGd29IbDd1c0REMmtNQ0plNXlYaGtva2RjSWZFVUc5WjdoV0xRU25TcjZTM181TmNZUmlvcVFjbms?oc=5",
+      "stage_hint": "단계 미확인 (원문 확인 필요)",
+      "change_hint": false,
+      "region": "",
+      "metro": "서울",
+      "scope": "서울 전체·지역 미특정",
+      "region_exact": false,
+      "first_seen": "2026-11-29"
+    },
+    {
       "id": "19cee84f2577fa663c",
       "category": "renewal",
       "title": "[설명자료] 재건축 이주비 중복지원 막힌 이유는 - 서울특별시",
@@ -1635,6 +1785,51 @@
       "scope": "지역 미특정·노선 전체 가능",
       "region_exact": false,
       "first_seen": "2026-11-19"
+    },
+    {
+      "id": "7cb6a90b3eed23306c",
+      "category": "rail",
+      "title": "(상세) - [보도] 국가철도공단, 전국 철도노선 LTE-R 시대 완성을 위한 마지막 단계 착수 - 국가철도공단",
+      "date": "2026-08-18",
+      "source": "공식 도메인 탐색 · kr.or.kr",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9nZUZPUDNHMUlyTTdCTldxVXViSUIyOUdEbmRfYUJvWjFBUGRmcWxSNXMwY3JXb2I0clpvS2ZScWxUM09ISU5iRUpkZHQzOVpsWlIzMDg0RWgxZDdGV3JXc01MZUJndmdKbWRBX1FNWmg2ZUNK?oc=5",
+      "stage_hint": "단계 미확인 (원문 확인 필요)",
+      "change_hint": false,
+      "region": "",
+      "metro": "",
+      "scope": "지역 미특정·노선 전체 가능",
+      "region_exact": false,
+      "first_seen": "2026-11-29"
+    },
+    {
+      "id": "8cc403ee8c7dac9e34",
+      "category": "rail",
+      "title": "국가철도공단 - 국가철도공단",
+      "date": "2026-08-11",
+      "source": "공식 도메인 탐색 · kr.or.kr",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1Obm9OZm9VVm5Ja2oyX0RYaGJoenljVUJKMVgwLURoak9GYUpBUTNpMVloem9SdEc1ZFQtTktuTGtUelVlYnBVeDVERUtKRTV4UnNzVzR0emJrckJublBBYmYtbkJwdjdaODJpTWZTcDlzMTdPUnA0?oc=5",
+      "stage_hint": "단계 미확인 (원문 확인 필요)",
+      "change_hint": false,
+      "region": "",
+      "metro": "",
+      "scope": "지역 미특정·노선 전체 가능",
+      "region_exact": false,
+      "first_seen": "2026-11-29"
+    },
+    {
+      "id": "ccbc26c1da44a4d30d",
+      "category": "rail",
+      "title": "국가철도공단 - 국가철도공단",
+      "date": "2026-08-10",
+      "source": "공식 도메인 탐색 · kr.or.kr",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBRbTB4TnpGMWUzTHpIOTdPVWlHUzdHNzVybUFUNzBsU1Y2RklvZUNxTDlpZENkZThkeHhVcmg4aGxfZzRJaHQzM2h0LXJYcVpia1Z3S0QwOVdhRHR3YUVTcjUxWVE5b1laS3FmdDZQRHc2c05DRk5F?oc=5",
+      "stage_hint": "단계 미확인 (원문 확인 필요)",
+      "change_hint": false,
+      "region": "",
+      "metro": "",
+      "scope": "지역 미특정·노선 전체 가능",
+      "region_exact": false,
+      "first_seen": "2026-11-29"
     },
     {
       "id": "c3b32606c6d740ac61",
