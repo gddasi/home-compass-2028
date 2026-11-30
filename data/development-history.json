@@ -1,6 +1,66 @@
 {
-  "updated_at": "2026-11-29",
+  "updated_at": "2026-11-30",
   "events": [
+    {
+      "id": "bfa2abf8762dfb4977",
+      "category": "urban",
+      "title": "군포시, 1기신도시 재정비 추진 정책포럼 열어 - 경기도뉴스포털",
+      "date": "2026-11-29",
+      "source": "공식 도메인 탐색 · gg.go.kr",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQNkstQUVEemt6a29UZVQwMXg0SUtFWWQwb0lEUG9NZEtIQWJIOGdnMUpaM3VkOWdwQUVaLTFVMU9td09jQTZpbDg1UEszVHJFQU14NUVCcEhxM1lNSXZqeHdpZU8yay1lRVhodF9Oenk3eW8xWWZNM3RqOGtzZy1rUGk4ZHRUUQ?oc=5",
+      "stage_hint": "단계 미확인 (원문 확인 필요)",
+      "change_hint": false,
+      "region": "경기 군포시",
+      "metro": "경기",
+      "scope": "경기 군포시",
+      "region_exact": true,
+      "first_seen": "2026-11-30"
+    },
+    {
+      "id": "573952759e06132864",
+      "category": "rail",
+      "title": "인천 도시철도망구축계획 변경(안) 요약보고서(정정) 공람 - 인천광역시",
+      "date": "2026-11-28",
+      "source": "공식 도메인 탐색 · incheon.go.kr",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQQkZyTjJ3Z25tZWdNa3V6VktRNWFjRndwX1NSazdBR3RhTTVXeXVEdDZYSlVYODE4S0J3WVB4eTNXWjF5Mkd3bGo2Zzg4RHlIbnoxU0xPQ3lrTnAzalh3dEN4VnUwSEdHcWVTM3N4czgwdERFaTJ4b1c2SzhRNnJoY3h3TnU0RElsVURXSnRvTDRLdHlLTTZhZlBXTlBpTEd2WkNZVUF6MUE4ZUlzSnF5TzY2UVZMTnh0LTd1ZERB?oc=5",
+      "stage_hint": "제목에 '지연·변경' 관련 표현",
+      "change_hint": true,
+      "region": "",
+      "metro": "인천",
+      "scope": "인천 전체·지역 미특정",
+      "region_exact": false,
+      "first_seen": "2026-11-30"
+    },
+    {
+      "id": "3396368fe868346c3f",
+      "category": "rail",
+      "title": "인천도시철도1호선 검단연장선 1공구 건설공사 환경영향평가 대상사업 착공사항 공개 - 인천광역시",
+      "date": "2026-11-28",
+      "source": "공식 도메인 탐색 · incheon.go.kr",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOTGdtVTN6UU9YQl8xWlhoUWFaZ0pBeVQ3Z3RkRFN3R2tpUnQ1SG1xOVVXZE9JQUdlYkxvUXdXdm81Y01EbTVsRGoydVRjSUdiaGV5UXdBRTNrM1JmRTcxX0xjZzVEZWhTUWs0M3NIQnBwUjJRUzZiUDlIWFkwOG9XbFdKQzhnQzAzZWE3a3lLUnkyMkJZT2lrQ2xEQlEtbjRHMG5PdEMtVFJsV2NHZHo3blVRblpYTFZWSlJxd2J3?oc=5",
+      "stage_hint": "제목에 '착공·공사' 관련 표현",
+      "change_hint": false,
+      "region": "",
+      "metro": "인천",
+      "scope": "인천 전체·지역 미특정",
+      "region_exact": false,
+      "first_seen": "2026-11-30"
+    },
+    {
+      "id": "0e37b4d9d61704b5ab",
+      "category": "rail",
+      "title": "'지역개발채권, 도시철도채권 미환급금 일제 상환기간' 운영 - 인천광역시",
+      "date": "2026-11-27",
+      "source": "공식 도메인 탐색 · incheon.go.kr",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNYkNxZVBkUHZFQkRvQWNWZ2NSYVd2Skx1ZlB6TWtsTUVYQTlpV1pqZllubzVhdTE0T09PWG1jUU9tQUxqblJwRml5bkRmQXhtQ25DV1ZQZnc5eGdLLWREQUlYY1FFWXgtTmpjTGdoMGt5ZC1GaGtUTjAzR3ZYdnctRkh3ek9EQnBNUVdaeTAwSVJPVmFnd3Jxak5LOU1jUUFEU2RRQU9aM2p1QzBTY3ZNcThVSlYtRVZGOXAybHVn?oc=5",
+      "stage_hint": "단계 미확인 (원문 확인 필요)",
+      "change_hint": false,
+      "region": "",
+      "metro": "인천",
+      "scope": "인천 전체·지역 미특정",
+      "region_exact": false,
+      "first_seen": "2026-11-30"
+    },
     {
       "id": "e3248641a9a5871ed3",
       "category": "rail",
@@ -15,6 +75,21 @@
       "scope": "인천 전체·지역 미특정",
       "region_exact": false,
       "first_seen": "2026-11-28"
+    },
+    {
+      "id": "d844b263581b811114",
+      "category": "rail",
+      "title": "인천시, 도시철도 건설현장 재난대응 역량 강화 나서 - 인천광역시",
+      "date": "2026-11-26",
+      "source": "공식 도메인 탐색 · incheon.go.kr",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQZmhBbzBkN0pFSlF1OUp2Y0RtbW90NEZNakFUd1paUEdZNGx0SkFSOGw3Ujd2WFlJNzFmZktQcnhabl84X18yYmxxZGtndmNYMTFJNTNmWVJaSk9KV3hfaUc0MVNuS09GYXNIYU9XTnRXanVZZUpfZFZqc09zYVBnbl9XZw?oc=5",
+      "stage_hint": "단계 미확인 (원문 확인 필요)",
+      "change_hint": false,
+      "region": "",
+      "metro": "인천",
+      "scope": "인천 전체·지역 미특정",
+      "region_exact": false,
+      "first_seen": "2026-11-30"
     },
     {
       "id": "8e88044ffed1d7484a",
@@ -630,6 +705,21 @@
       "scope": "인천 전체·지역 미특정",
       "region_exact": false,
       "first_seen": "2026-11-26"
+    },
+    {
+      "id": "a81d9a58a6aeb981af",
+      "category": "rail",
+      "title": "도시철도7호선 석남연장선 개통 알림 - 인천광역시",
+      "date": "2026-11-16",
+      "source": "공식 도메인 탐색 · incheon.go.kr",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPRDJQbGxWOVZ6a2NXTHdVdE1iMTBjS2QyWDJWWkNYSDlyQnBrdnd5Q2gyWGxpWDFfbS10ZUppczdDY3Z5ZWEtdnlIOXJycVJQdVMwQzIxNk1TYUwyM2V2TmhxTllLNTVxZW5kU2NoN09TakhqbkJPY09kV1dVNjA1Ui1ub1E1YW12anc5bS1pa3JnOFlsOWVQTlVXNGJOSnVNYzYyY2lyTElRMGxRT0E?oc=5",
+      "stage_hint": "제목에 '개통·준공' 관련 표현",
+      "change_hint": false,
+      "region": "",
+      "metro": "인천",
+      "scope": "인천 전체·지역 미특정",
+      "region_exact": false,
+      "first_seen": "2026-11-30"
     },
     {
       "id": "49ada840143649e74f",
@@ -1335,6 +1425,21 @@
       "scope": "서울 전체·지역 미특정",
       "region_exact": false,
       "first_seen": "2026-11-22"
+    },
+    {
+      "id": "4c9ab325d4677919f1",
+      "category": "rail",
+      "title": "수도권광역급행철도(GTX) B노선 추가정거장 건설, 중앙투자심사 통과 - 인천광역시",
+      "date": "2026-10-16",
+      "source": "공식 도메인 탐색 · incheon.go.kr",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQTjdrM3p3U0ZLdV9acVBLTXBSTHR5ZndJdEtCYk9mRUZsV0ZPNVljSktjdS02a2tiQUlGa2Y5M3FSRi1FTVh6WnpqTUNZNlNBOFdxVldDTTA1UlJxLW5KQ2JSVkdLeFNUY0xMclRKU2xEamVOUnBpVU5ZTDBWanR1ZnlQMXBuci1mTXVvbFR4VURaVDRvbUFXRW5IV3ZuTGU2dllRSG81VEpLODdSR1czbHQtaGJOTEdkTE9WQk4yMVlMX1EzWHZNbk43MlI2MUJhU3doemNCX0VIVUtSTUVEdw?oc=5",
+      "stage_hint": "단계 미확인 (원문 확인 필요)",
+      "change_hint": false,
+      "region": "",
+      "metro": "인천",
+      "scope": "인천 전체·지역 미특정",
+      "region_exact": false,
+      "first_seen": "2026-11-30"
     },
     {
       "id": "37aa9c62acd86f994d",
