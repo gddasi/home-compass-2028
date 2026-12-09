@@ -1,6 +1,36 @@
 {
-  "updated_at": "2026-12-08",
+  "updated_at": "2026-12-09",
   "events": [
+    {
+      "id": "7e6aace40100f405d4",
+      "category": "rail",
+      "title": "앞으로 10년, 서울과 수도권 철도 지도 어떻게 바뀔까? - 서울특별시",
+      "date": "2026-12-08",
+      "source": "뉴스 검색 · seoul.go.kr",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBINU5CbkZ4WnBjSEJWTWhkTFlmSjZUX0x2Y0FNdDdiMS1DSElBS2lEQWJfN1UwcWhjbHlzM2g4N1dvMkZHd19sVUxmMVo1eGk5eGxvNVhLQnc?oc=5",
+      "stage_hint": "단계 미확인 (원문 확인 필요)",
+      "change_hint": false,
+      "region": "",
+      "metro": "서울",
+      "scope": "서울 전체·지역 미특정",
+      "region_exact": false,
+      "first_seen": "2026-12-09"
+    },
+    {
+      "id": "1c7647bf985b250005",
+      "category": "renewal",
+      "title": "인천광역시 도시정비사업 추진현황(2026.9월말 기준) - 인천광역시 추정분담금 정보시스템",
+      "date": "2026-12-08",
+      "source": "공식 도메인 탐색 · incheon.go.kr",
+      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxON2V6T243ZkdYRGxma0lqbG5UVFRTUTNpUkdFcTNNNWFTd0EwU2xFZ1VaZDF5cmUtRk1zSlRzM3ZScHNlMDAxVjM3OUoxUlVSSkNtZU5uQl8yenZ4ZmVYTUI3TnlteWRLNi14bEplZnFBazJaUjRRcFJiWEFwVC1TSTY3VkJkWEU3SHZRMThyS2ZULVo1dC1IWDBLVFVMZFQ2STI4NWREWkpiR3BGMkctU1hhWmZZbTF4VWhSdk10bkR0azI3N1NydmpMU0FNNm51Yld5eTdzOUhCbUtiY3ptd05ZMVFzY1BLdFVYYklfQXFXMmZOeEdOSml2VTZURHpsNkp2NnBpbmU?oc=5",
+      "stage_hint": "단계 미확인 (원문 확인 필요)",
+      "change_hint": false,
+      "region": "",
+      "metro": "인천",
+      "scope": "인천 전체·지역 미특정",
+      "region_exact": false,
+      "first_seen": "2026-12-09"
+    },
     {
       "id": "ea2c0a9ce01f6e716d",
       "category": "rail",
@@ -15,6 +45,21 @@
       "scope": "인천 전체·지역 미특정",
       "region_exact": false,
       "first_seen": "2026-12-08"
+    },
+    {
+      "id": "d4b7f1fcf2e2bc9c8d",
+      "category": "rail",
+      "title": "도시철도 정거장 건축공사 과정의 이해 - 인천광역시 ebook",
+      "date": "2026-12-07",
+      "source": "공식 도메인 탐색 · incheon.go.kr",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxORGRUU09JRkd1MTVMVlNSc2FZT0syM0s3a2x6akltXy1vbkoyM1lhMHVxQXJIWF9NZkg1Y0Zob0d0TXh5TUVjWTBhTGRlV1dqRlFhTFVvVEVWWHFSMVRuMTRjaWx1UU94TFNrOVYzTWRDOGQtano3cm41Y0xQSGRadGoxTWV0VFpOb1plSUFlS3hpeGhhY2kyUk5mdXdGZ0w3SF9TT1BHUlBHaWJBb3Z0a3RLQQ?oc=5",
+      "stage_hint": "단계 미확인 (원문 확인 필요)",
+      "change_hint": false,
+      "region": "",
+      "metro": "인천",
+      "scope": "인천 전체·지역 미특정",
+      "region_exact": false,
+      "first_seen": "2026-12-09"
     },
     {
       "id": "d13edc627aee45c345",
@@ -32,6 +77,21 @@
       "first_seen": "2026-12-08"
     },
     {
+      "id": "9a3c170bc09bb86338",
+      "category": "rail",
+      "title": "도시철도 정거장 건축공사 과정의 이해 - 인천광역시 ebook",
+      "date": "2026-12-07",
+      "source": "공식 도메인 탐색 · incheon.go.kr",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMUR4SWhMSDhMMjA4My1lWWM0RS1uOXRiazM3ekJRZkZ0VUl5dy1rMTliQXhtSTZhcWd2NlZIWTE1eXgwX3BvVTlubzUwYmZiNExUaVlESXVCeDlNUjE1bnNHWG9Xenc3OHlPUHlELVY4cEpQdEVPQklVSjFpWmJULUJNQXJaejZPUk1RTkVTMGVET09VZi1fLVNTcnhuR2FaeV94Zy1UY2tleW5MTzY3eDhyNA?oc=5",
+      "stage_hint": "단계 미확인 (원문 확인 필요)",
+      "change_hint": false,
+      "region": "",
+      "metro": "인천",
+      "scope": "인천 전체·지역 미특정",
+      "region_exact": false,
+      "first_seen": "2026-12-09"
+    },
+    {
       "id": "7f25e162dab06b0638",
       "category": "rail",
       "title": "도시철도 정거장 건축공사 과정의 이해 - 인천광역시 ebook",
@@ -47,6 +107,21 @@
       "first_seen": "2026-12-08"
     },
     {
+      "id": "4baac6581e54e7e2e5",
+      "category": "rail",
+      "title": "도시철도 정거장 건축공사 과정의 이해 - 인천광역시 ebook",
+      "date": "2026-12-07",
+      "source": "공식 도메인 탐색 · incheon.go.kr",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPeVYzZ1VBd2JLTkludGdwRGhueDVrVmlrNWhxZlIyb0FUQU5QV2JObDVqcVZoV3BpeWNpc1VTUjlidHQ3NTduR1NhZjNFWlVzRFNSU1E2MzlkXy1uSWxQWVZqZmRQeUtYYldoWFFTZWtQZEdHNzlPcXpXeFhsdkhRTUlUeFNDTkd1SG5GNHhUZ3YwaTlxR2QzVnh2QkdPMnhJdDI4U0JaOTZkdFlWSHlLX1JORQ?oc=5",
+      "stage_hint": "단계 미확인 (원문 확인 필요)",
+      "change_hint": false,
+      "region": "",
+      "metro": "인천",
+      "scope": "인천 전체·지역 미특정",
+      "region_exact": false,
+      "first_seen": "2026-12-09"
+    },
+    {
       "id": "4aefcd4411282e6789",
       "category": "rail",
       "title": "도시철도 정거장 건축공사 과정의 이해 개정판 - 인천광역시 ebook",
@@ -60,6 +135,21 @@
       "scope": "인천 전체·지역 미특정",
       "region_exact": false,
       "first_seen": "2026-12-08"
+    },
+    {
+      "id": "48b3639aac9293a3f4",
+      "category": "rail",
+      "title": "도시철도 정거장 건축공사 과정의 이해 - 인천광역시 ebook",
+      "date": "2026-12-07",
+      "source": "공식 도메인 탐색 · incheon.go.kr",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNQnZSRFFYRXd6MnpUSkUwX3pJWHRaTFhiajRheF9MbFd1Z0w1dHpfRFlCTk92bTFzMmlLTGpaRjFtMS1EXzBiVEVlSVdPT3hadWdHbk9yY1lMLW9fcjRGZ1lPYnI5bTlTU2prd1k2eC1kQkgzR0VGLWpleXdMZkhDck5kcnNXZ0RpY1pxemp1bE0wR1lCNXZhM2N3RTRiLVVFM2RveWloR0ZETlhPUjFoRzNLMGw?oc=5",
+      "stage_hint": "단계 미확인 (원문 확인 필요)",
+      "change_hint": false,
+      "region": "",
+      "metro": "인천",
+      "scope": "인천 전체·지역 미특정",
+      "region_exact": false,
+      "first_seen": "2026-12-09"
     },
     {
       "id": "3c9d94fad7d9b217ba",
@@ -317,6 +407,21 @@
       "first_seen": "2026-12-07"
     },
     {
+      "id": "cdd0eb4236a06f6bd3",
+      "category": "renewal",
+      "title": "재개발임대주택(마포로6) 매입비 예산 재배정 알림(계약금) - 정보소통광장",
+      "date": "2026-12-05",
+      "source": "공식 도메인 탐색 · seoul.go.kr",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9aTVBuVVRkeXNPS241MmZ0LVpGTHJvSjA3dnJVM0p1eWhubWVYQTU3WWdBZ19JeW4wREJBTGg5WWdCcE9WbVVKV1NTVjZkd1M4UUZycTFNUjI?oc=5",
+      "stage_hint": "단계 미확인 (원문 확인 필요)",
+      "change_hint": false,
+      "region": "",
+      "metro": "",
+      "scope": "지역 미특정·노선 전체 가능",
+      "region_exact": false,
+      "first_seen": "2026-12-09"
+    },
+    {
       "id": "9f9b2a396dbeaac244",
       "category": "urban",
       "title": "김포 고촌아라신도시 반대청원 - 경기도청원",
@@ -390,6 +495,21 @@
       "scope": "서울 전체·지역 미특정",
       "region_exact": false,
       "first_seen": "2026-12-06"
+    },
+    {
+      "id": "cb1e00e7dba6befb74",
+      "category": "rail",
+      "title": "“경기남부광역철도 등 숙원사업 29개가 국가철도망에 반영됐습니다!”…추 지사의 100조 원 확대 건의 결실 - 경기도뉴스포털",
+      "date": "2026-12-04",
+      "source": "공식 도메인 탐색 · gg.go.kr",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPZEprcTFITDRCUmEyT2JmcnhlNWxVWUxfRUNKVFdua0FRZGJIeTBwZkJZNFNwM1RPNXFmUlZrTUpEMWJCMHNUWHF2RGQ5MGI5RTBJQ1IxVjhsTzV4RThreFY5eWhBclAtakNGdGRIU3FOc2RJVEUySk5BWDFyVDRUY2Y5Vlc3cG5nc2J6Ng?oc=5",
+      "stage_hint": "단계 미확인 (원문 확인 필요)",
+      "change_hint": false,
+      "region": "",
+      "metro": "경기",
+      "scope": "경기 전체·지역 미특정",
+      "region_exact": false,
+      "first_seen": "2026-12-09"
     },
     {
       "id": "bece8aa0f1ff86dfe0",
@@ -540,6 +660,21 @@
       "scope": "지역 미특정·노선 전체 가능",
       "region_exact": false,
       "first_seen": "2026-12-05"
+    },
+    {
+      "id": "e467a7384904efe196",
+      "category": "renewal",
+      "title": "자양1동 772-1번지 일대 모아타운 2구역 가로주택정비사업 조합설립인가 및 지형도면 고시 - 서울도시공간포털",
+      "date": "2026-12-03",
+      "source": "뉴스 검색 · seoul.go.kr",
+      "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPbDFuRDBkUmx1dk1BSVp3T0tucHoxY2lacnpxZVowQW9qU21zUjloR2c1MGxiS3BiTmV3Vk9yLWlMUjE5a04zQjhPUEg2RU1mY3l6M0pwZEE4eW5QZWtjMXRRTmVOQkw2TFg4ZUxMczdhZUJNRGxUN2toZnB4UTYwNjR3a3RPLWxTRE5LaUlLemJFTk9Xd1ZOQ19vOFJZRE55dU9BVURmM1lXbHo4dm9WMmNncWlVYXo0bVc3TlNVQUZWSzk0T194c2ZBQmdsTG1VYkQ5RnpBNkk2cXJacmM5clo3ajBRcXRnY3E0akhaaWFac2hweExHSG5qUlZtaWs3ZnVkUVJPN0p6dlFCMHB6WXFn?oc=5",
+      "stage_hint": "제목에 '조합설립' 관련 표현",
+      "change_hint": false,
+      "region": "",
+      "metro": "서울",
+      "scope": "서울 전체·지역 미특정",
+      "region_exact": false,
+      "first_seen": "2026-12-09"
     },
     {
       "id": "d5c1475ea5501078a8",
