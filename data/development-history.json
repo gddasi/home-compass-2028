@@ -1,6 +1,51 @@
 {
-  "updated_at": "2026-12-09",
+  "updated_at": "2026-12-10",
   "events": [
+    {
+      "id": "fb81937e9e8c8f6fe4",
+      "category": "rail",
+      "title": "5x5 고속철도망 구축, 신규 고속열차 도입으로 철도 이용편의 확대, 인공지능(AI)·로봇 기반 철도안전 강화, 해외진출 및 철도차량 수급 안정화 추진 - 국토교통부",
+      "date": "2026-12-09",
+      "source": "뉴스 검색 · molit.go.kr",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE90RnVUR3h5ZG9RaUIyUjNaNlB0SjdpMlVYOVFzUmpkMEFsOVdSbnBuby02MnFocURKanJyeHpIbE42UkFXM0kybDRPbUx2UzdTc1hZRG5BZnVLWVNfWllxTDZ3d0EtbXFsWmxYU3EzMGJMWVE3N3VB?oc=5",
+      "stage_hint": "단계 미확인 (원문 확인 필요)",
+      "change_hint": false,
+      "region": "",
+      "metro": "",
+      "scope": "지역 미특정·노선 전체 가능",
+      "region_exact": false,
+      "first_seen": "2026-12-10"
+    },
+    {
+      "id": "ce157c8e099bdfe866",
+      "category": "renewal",
+      "title": "재개발,재건축조합 전자결재시스텡 도입을청원합니다 - 경기도청원",
+      "date": "2026-12-09",
+      "source": "공식 도메인 탐색 · gg.go.kr",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE55ZG05YkJydDBPZUZqS1lNaXRFOGJXdGpoZHl1N3pFWmNyeEQyaWNpNFRRZzdpcVpjNHozRmlNTUZSNjg2OWVjMkItRFl1VlV1X1NFY1laZHg3dktRbWN5RXdkNVpGdjVBRzlN?oc=5",
+      "stage_hint": "단계 미확인 (원문 확인 필요)",
+      "change_hint": false,
+      "region": "",
+      "metro": "경기",
+      "scope": "경기 전체·지역 미특정",
+      "region_exact": false,
+      "first_seen": "2026-12-10"
+    },
+    {
+      "id": "3d1e36e051e5957638",
+      "category": "renewal",
+      "title": "서울시,‘신속통합기획 온라인 아카이브’ 첫 공개… 신통기획 전 과정 한눈에 > 보도자료 | 서울특별시 - 서울특별시",
+      "date": "2026-12-09",
+      "source": "공식 도메인 탐색 · seoul.go.kr",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1LNHMxVFVzcVk2aUgzb2dscFE0R0ZGMUIwX2hUUXFPQVR2RWUzdjktcmpqTXNMUzVVTmx5OXhIeGN1Nk1aZUx3bEFVWl81LVR0SVJ0aGN1WHVFMGpWa3RuZ1g0c0EtSU1hRzhCY1F2WXpPWVV4?oc=5",
+      "stage_hint": "단계 미확인 (원문 확인 필요)",
+      "change_hint": false,
+      "region": "",
+      "metro": "서울",
+      "scope": "서울 전체·지역 미특정",
+      "region_exact": false,
+      "first_seen": "2026-12-10"
+    },
     {
       "id": "7e6aace40100f405d4",
       "category": "rail",
@@ -180,6 +225,21 @@
       "scope": "경기 전체·지역 미특정",
       "region_exact": false,
       "first_seen": "2026-12-08"
+    },
+    {
+      "id": "02e2f8d5307f96d1c9",
+      "category": "rail",
+      "title": "도시철도 정거장 건축공사 과정의 이해 - 인천광역시 ebook",
+      "date": "2026-12-07",
+      "source": "공식 도메인 탐색 · incheon.go.kr",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNRV9LQjVGYXZIWU9MZXB2Qy1PdTI3VzZrVmV4eERrZ0JRU1NyVllGRUI2UXcxR0Vua1JxQW5kNHY2by1fOE9JMkJaMjdQOTd4ZWNHU1FITThUSllnSGxJMk1DNlEzdHE2cUp6c3g0WXR1a0MzYUwyOHNSblA5bUs3RTRGbUExOUNYeDFja0Z2bG1TS3M0a3BoRklZNDJZTXJ1SFRJR0VJVmhyVGtoQm1qR1dYdw?oc=5",
+      "stage_hint": "단계 미확인 (원문 확인 필요)",
+      "change_hint": false,
+      "region": "",
+      "metro": "인천",
+      "scope": "인천 전체·지역 미특정",
+      "region_exact": false,
+      "first_seen": "2026-12-10"
     },
     {
       "id": "f66aad60074424547f",
@@ -1275,6 +1335,21 @@
       "scope": "지역 미특정·노선 전체 가능",
       "region_exact": false,
       "first_seen": "2026-11-25"
+    },
+    {
+      "id": "0221c5bd9a1c400593",
+      "category": "renewal",
+      "title": "[동북권] 신내동 493-13 일대 모아타운 - 분야별정보",
+      "date": "2026-11-24",
+      "source": "공식 도메인 탐색 · seoul.go.kr",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNdnBxQ05lcjN6MlJXaW8xYjNVb2ZPYUx6RVk1TjFOMERRWXJoUkUzdy1UZm0ycTBhRFlidURwN3ZjdEtfb0YxbmdsQktsc0FNSU9PTXlVZUFEQTY5TkdJcXFyem1ONTZJYm1qakZ5MUdycmFadF9jTWd0X21GeGJ1Z1BRNkJuSFEzLWpSYzNlYVVmMll5b19wZmhhcGRHZEJTTE1TZHdOTzVzbXdBaEZFSTVEX21PMjhUelhHQ3h3?oc=5",
+      "stage_hint": "단계 미확인 (원문 확인 필요)",
+      "change_hint": false,
+      "region": "",
+      "metro": "",
+      "scope": "지역 미특정·노선 전체 가능",
+      "region_exact": false,
+      "first_seen": "2026-12-10"
     },
     {
       "id": "f703d703425f5a75fb",
