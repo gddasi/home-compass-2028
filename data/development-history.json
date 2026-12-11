@@ -1,6 +1,36 @@
 {
-  "updated_at": "2026-12-10",
+  "updated_at": "2026-12-11",
   "events": [
+    {
+      "id": "24e6675bd979a6c349",
+      "category": "renewal",
+      "title": "인천광역시 도시정비사업 추진현황(2026.11월말 기준) - 인천광역시 추정분담금 정보시스템",
+      "date": "2026-12-10",
+      "source": "공식 도메인 탐색 · incheon.go.kr",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPeEF1WUVVZGdvSVZ1RzRIbDU0VTFTWFJtemRhcE1GUERZaEZHMVE3X1FaYThDX2JmSWlKS3dhcFhKTjhqNVR2RUFRcnN1ZnpZQ1VzNVY5eUpza1pZOXMwU3Z4UEJPb1U1VF9WaXJ1b0VocDQ2Z0F4cGVfNDhWM0h0ZWZHRi1WR2hVWFdKd21pZVRlWC1FVjNYYVB6cWliX0Vvay0yN1MxSl9sd29iRkZSdFJKb1hlVWo0NGpzUUZFWDZtaWFP?oc=5",
+      "stage_hint": "단계 미확인 (원문 확인 필요)",
+      "change_hint": false,
+      "region": "",
+      "metro": "인천",
+      "scope": "인천 전체·지역 미특정",
+      "region_exact": false,
+      "first_seen": "2026-12-11"
+    },
+    {
+      "id": "10dd7d940ffbbc15b1",
+      "category": "urban",
+      "title": "김포 고촌아라신도시 반대청원 - 경기도청원",
+      "date": "2026-12-10",
+      "source": "공식 도메인 탐색 · gg.go.kr",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBnSGdkTkJIQzJKcGZfc1ZPQnEtWkU4THlKSnljQjdBdFgwMnV1NV9wSTZidHJ1cTkzSGR1bzJ6ZjJZdk10T1NDWUlQZmpZMkphZ1BhU2U3QUJqX2JWNDd5SjhidS1lcnQwTGxzYmJvOFY?oc=5",
+      "stage_hint": "단계 미확인 (원문 확인 필요)",
+      "change_hint": false,
+      "region": "",
+      "metro": "경기",
+      "scope": "경기 전체·지역 미특정",
+      "region_exact": false,
+      "first_seen": "2026-12-11"
+    },
     {
       "id": "fb81937e9e8c8f6fe4",
       "category": "rail",
@@ -30,6 +60,36 @@
       "scope": "경기 전체·지역 미특정",
       "region_exact": false,
       "first_seen": "2026-12-10"
+    },
+    {
+      "id": "98c8adbeaf72ccbf78",
+      "category": "urban",
+      "title": "동탄신도시 교통망 확충 청원 - 경기도청원",
+      "date": "2026-12-09",
+      "source": "공식 도메인 탐색 · gg.go.kr",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9lRF90RUtGU3c3ZW1mWmYzMjd3ZTk3REl2bXJleDdNRVJyUVpiQkZxVl9RVW4ycC1QTUVKNmw2VmhqaVQ1UnBhUDZjVWE4T0hia25VX0kzV1QxYXlJMjhON0tRSHhHU1g2MkNqZHNDN3BJZw?oc=5",
+      "stage_hint": "단계 미확인 (원문 확인 필요)",
+      "change_hint": false,
+      "region": "",
+      "metro": "경기",
+      "scope": "경기 전체·지역 미특정",
+      "region_exact": false,
+      "first_seen": "2026-12-11"
+    },
+    {
+      "id": "4c0f5af51066f54a7b",
+      "category": "renewal",
+      "title": "서울시에서 시행 중인 재개발, 재건축 조합 전자결재 시스템 도입을 청원합니다. - 경기도청원",
+      "date": "2026-12-09",
+      "source": "공식 도메인 탐색 · gg.go.kr",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPVW5sQnk4QmhiZHV4MTh6LXZvNHoxdlcyQWJBaDhQTVZ1UmVCWVZRNlplTm4zRXJ4QzNWdkRfbVgzVEVYUHY3dXpwYTFkVlhJU3E5VUNMbVByX2oxN093UjVaVy1uX0pHVjRMejZyTFVOWE5sajZCS1JtMWJFQmxNVFYyMVlhSTRMaWwtdlFCb01hNlhjaEV1cm5kWTlwOEJvMWhpeHVXMXpRRWVvc3BNNUZtTE1QLUxva1NTeXNiYXhjZw?oc=5",
+      "stage_hint": "단계 미확인 (원문 확인 필요)",
+      "change_hint": false,
+      "region": "",
+      "metro": "경기",
+      "scope": "경기 전체·지역 미특정",
+      "region_exact": false,
+      "first_seen": "2026-12-11"
     },
     {
       "id": "3d1e36e051e5957638",
@@ -1095,6 +1155,21 @@
       "scope": "인천 전체·지역 미특정",
       "region_exact": false,
       "first_seen": "2026-11-30"
+    },
+    {
+      "id": "cf6f5ba4b8c50689ca",
+      "category": "rail",
+      "title": "(상세) - [보도] 충청본부, 충청권 철도 재해예방 공사 본격 착수 - 국가철도공단",
+      "date": "2026-11-26",
+      "source": "공식 도메인 탐색 · kr.or.kr",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBKVjduejNoR0VHXy1ucWZCUjdtVGlHR0tRejA1cmMyb3RhdWJ5NFhsdlZFM2NIcTFwUDRDWktHS0VEWW1hU1g3RlE5Z2F3bW5sMnlsS0NYR3VjMjlQZ1otVlJKQ1hHWDNrN01FSWFKQ1VqM3BP?oc=5",
+      "stage_hint": "단계 미확인 (원문 확인 필요)",
+      "change_hint": false,
+      "region": "",
+      "metro": "",
+      "scope": "지역 미특정·노선 전체 가능",
+      "region_exact": false,
+      "first_seen": "2026-12-11"
     },
     {
       "id": "8e88044ffed1d7484a",
