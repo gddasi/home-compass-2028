@@ -1,6 +1,36 @@
 {
-  "updated_at": "2026-12-12",
+  "updated_at": "2026-12-13",
   "events": [
+    {
+      "id": "f42eff7a71e79f1492",
+      "category": "rail",
+      "title": "국가철도공단 - 국가철도공단",
+      "date": "2026-12-12",
+      "source": "공식 도메인 탐색 · kr.or.kr",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQUDBDVjYyUGtWODhrWHhDZVpsSlJUR1ZmbnhJS0tiOWlzUzRRVDBLeWU5dlNOVF9XajJwaGVISTVmVnA0OV91ampGWFc5d0NoUlp6Nk52b3RpZzNYeTJhQnJkTmlMNG1RdjJEbFJLUVh2UjFjcWRMLWozZEtNSnhkcjNfR20?oc=5",
+      "stage_hint": "단계 미확인 (원문 확인 필요)",
+      "change_hint": false,
+      "region": "",
+      "metro": "",
+      "scope": "지역 미특정·노선 전체 가능",
+      "region_exact": false,
+      "first_seen": "2026-12-13"
+    },
+    {
+      "id": "6edc0879fe311110c9",
+      "category": "rail",
+      "title": "국가철도공단 - 국가철도공단",
+      "date": "2026-12-12",
+      "source": "공식 도메인 탐색 · kr.or.kr",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOWVpkZm9ZMkJHam05MFBrRTFoeUZXbmZFVjlDSm9rX05fYTlTb1c0ZTdEeXZGb3hJQVdDMGtHeW92THZsWE0tak1WYWE1b05mbVZQSHVVSGRGTFNHazF3amQ5UG9GTzZSU3J5ZmhPMVZodFVPYUtxbDFzdUgtOEVJQjB1MTQ?oc=5",
+      "stage_hint": "단계 미확인 (원문 확인 필요)",
+      "change_hint": false,
+      "region": "",
+      "metro": "",
+      "scope": "지역 미특정·노선 전체 가능",
+      "region_exact": false,
+      "first_seen": "2026-12-13"
+    },
     {
       "id": "f80a5080d03a2414d9",
       "category": "urban",
@@ -47,6 +77,21 @@
       "first_seen": "2026-12-12"
     },
     {
+      "id": "95cd67b80cd0cd81a9",
+      "category": "rail",
+      "title": "김포 한강신도시 GTX 2기 청원 - 경기도청원",
+      "date": "2026-12-11",
+      "source": "공식 도메인 탐색 · gg.go.kr",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQbjlDNC1Da0QyZjlNQmxaRkxmQUt4QmZnTHNhXzNYNEdScVEzamFXR3VPY1RiczJPZjZ2cmhRMFoyang5WkFXeWVtclAtU1dkUHFzRzBkWHRQSTZNV1hvRXNNQmlfcWxfM1pmR2N3TEZHUkNkSmZOOXhiYXdrdDl3b2Y2b0tRTFJKdHB1UEc5VDRJeTZtUFdkVEt1QWJFeTlJNUZDcWlPZkhBUEdJRldBeEF2VWloemp3dEZQZTVpQWJ5M3R2T3J0cWUxSXFXS1N2OHE4?oc=5",
+      "stage_hint": "단계 미확인 (원문 확인 필요)",
+      "change_hint": false,
+      "region": "",
+      "metro": "경기",
+      "scope": "경기 전체·지역 미특정",
+      "region_exact": false,
+      "first_seen": "2026-12-13"
+    },
+    {
       "id": "60bd53a43eab3542b3",
       "category": "urban",
       "title": "김포 고촌아라신도시 반대청원 - 경기도청원",
@@ -75,6 +120,36 @@
       "scope": "경기 전체·지역 미특정",
       "region_exact": false,
       "first_seen": "2026-12-12"
+    },
+    {
+      "id": "3c019c1f88fe217d44",
+      "category": "urban",
+      "title": "김포 고촌아라신도시 반대청원 - 경기도청원",
+      "date": "2026-12-11",
+      "source": "공식 도메인 탐색 · gg.go.kr",
+      "url": "https://news.google.com/rss/articles/CBMiygJBVV95cUxPRE1JTjVzdzNQOTduWXVtNG9vRG13QzlKOTdra1BvT3NnRWR2bm56RkUtd2hYb21sSU0zY2RvN2FMSVlRQmtuUGJvNEVSRmJDM0lMWlNnUzZCaFFGV1pYd2p6a0JRVU1qVVdmdzBFVTlCaXBabUN4M0ZzNjFOTUNwZ1lOa25fcGRqRTAxRzNkSGhUUlBUbk11VUtUdFdkQ2ZPbFJnX0RieFEtdExnaTVMb1Ztdnpiak1rZ3ZzNFpyOEZFOVdzSTV4eXFKb3RBUmtURDc1elNCZVlxYTJ6Mzd0dkhMUmozS00zUGthZ3paUnA2UHFVdWpTcGc1Y045M0Z5TlJYcFZjeEtxc3NMNTU1RldOU1NLYUk5MzY4dFBILUM4aEdxTGwwdjlzN1RIOHhhYW1leWp0UGJGaUJycnJfcmt1M2xUVTRiUlE?oc=5",
+      "stage_hint": "단계 미확인 (원문 확인 필요)",
+      "change_hint": false,
+      "region": "",
+      "metro": "경기",
+      "scope": "경기 전체·지역 미특정",
+      "region_exact": false,
+      "first_seen": "2026-12-13"
+    },
+    {
+      "id": "38e97beb96601806f8",
+      "category": "urban",
+      "title": "동탄신도시 교통망 확충 청원 - 경기도청원",
+      "date": "2026-12-11",
+      "source": "공식 도메인 탐색 · gg.go.kr",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1idUVFUmljYVlBc3RxekQ1ejh1MGlaZEpQN24xU2JETE0yTU5ZVkNYd2lMQm5QXzVicV9SZ29fc1VzRVp3NUt3T19ERmduSnRGMk1vRmpVM3MzWGp4NlN5YUUwaVJQUGJ0SDVZ?oc=5",
+      "stage_hint": "단계 미확인 (원문 확인 필요)",
+      "change_hint": false,
+      "region": "",
+      "metro": "경기",
+      "scope": "경기 전체·지역 미특정",
+      "region_exact": false,
+      "first_seen": "2026-12-13"
     },
     {
       "id": "38e74fefd1ba4ad1f7",

@@ -1,7 +1,41 @@
 {
   "development": {
-    "generated_at": "2026-12-12",
+    "generated_at": "2026-12-13",
     "events": [
+      {
+        "id": "f42eff7a71e79f1492",
+        "category": "rail",
+        "title": "국가철도공단 - 국가철도공단",
+        "date": "2026-12-12",
+        "source": "공식 도메인 탐색 · kr.or.kr",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQUDBDVjYyUGtWODhrWHhDZVpsSlJUR1ZmbnhJS0tiOWlzUzRRVDBLeWU5dlNOVF9XajJwaGVISTVmVnA0OV91ampGWFc5d0NoUlp6Nk52b3RpZzNYeTJhQnJkTmlMNG1RdjJEbFJLUVh2UjFjcWRMLWozZEtNSnhkcjNfR20?oc=5",
+        "stage_hint": "단계 미확인 (원문 확인 필요)",
+        "change_hint": false,
+        "region": "",
+        "metro": "",
+        "scope": "지역 미특정·노선 전체 가능",
+        "region_exact": false,
+        "first_seen": "2026-12-13",
+        "is_new": true,
+        "status_verified": false
+      },
+      {
+        "id": "6edc0879fe311110c9",
+        "category": "rail",
+        "title": "국가철도공단 - 국가철도공단",
+        "date": "2026-12-12",
+        "source": "공식 도메인 탐색 · kr.or.kr",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOWVpkZm9ZMkJHam05MFBrRTFoeUZXbmZFVjlDSm9rX05fYTlTb1c0ZTdEeXZGb3hJQVdDMGtHeW92THZsWE0tak1WYWE1b05mbVZQSHVVSGRGTFNHazF3amQ5UG9GTzZSU3J5ZmhPMVZodFVPYUtxbDFzdUgtOEVJQjB1MTQ?oc=5",
+        "stage_hint": "단계 미확인 (원문 확인 필요)",
+        "change_hint": false,
+        "region": "",
+        "metro": "",
+        "scope": "지역 미특정·노선 전체 가능",
+        "region_exact": false,
+        "first_seen": "2026-12-13",
+        "is_new": true,
+        "status_verified": false
+      },
       {
         "id": "f80a5080d03a2414d9",
         "category": "urban",
@@ -16,7 +50,7 @@
         "scope": "경기 전체·지역 미특정",
         "region_exact": false,
         "first_seen": "2026-12-12",
-        "is_new": true,
+        "is_new": false,
         "status_verified": false
       },
       {
@@ -33,7 +67,7 @@
         "scope": "지역 미특정·노선 전체 가능",
         "region_exact": false,
         "first_seen": "2026-12-12",
-        "is_new": true,
+        "is_new": false,
         "status_verified": false
       },
       {
@@ -50,6 +84,23 @@
         "scope": "경기 전체·지역 미특정",
         "region_exact": false,
         "first_seen": "2026-12-12",
+        "is_new": false,
+        "status_verified": false
+      },
+      {
+        "id": "95cd67b80cd0cd81a9",
+        "category": "rail",
+        "title": "김포 한강신도시 GTX 2기 청원 - 경기도청원",
+        "date": "2026-12-11",
+        "source": "공식 도메인 탐색 · gg.go.kr",
+        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQbjlDNC1Da0QyZjlNQmxaRkxmQUt4QmZnTHNhXzNYNEdScVEzamFXR3VPY1RiczJPZjZ2cmhRMFoyang5WkFXeWVtclAtU1dkUHFzRzBkWHRQSTZNV1hvRXNNQmlfcWxfM1pmR2N3TEZHUkNkSmZOOXhiYXdrdDl3b2Y2b0tRTFJKdHB1UEc5VDRJeTZtUFdkVEt1QWJFeTlJNUZDcWlPZkhBUEdJRldBeEF2VWloemp3dEZQZTVpQWJ5M3R2T3J0cWUxSXFXS1N2OHE4?oc=5",
+        "stage_hint": "단계 미확인 (원문 확인 필요)",
+        "change_hint": false,
+        "region": "",
+        "metro": "경기",
+        "scope": "경기 전체·지역 미특정",
+        "region_exact": false,
+        "first_seen": "2026-12-13",
         "is_new": true,
         "status_verified": false
       },
@@ -67,7 +118,7 @@
         "scope": "경기 전체·지역 미특정",
         "region_exact": false,
         "first_seen": "2026-12-12",
-        "is_new": true,
+        "is_new": false,
         "status_verified": false
       },
       {
@@ -84,6 +135,40 @@
         "scope": "경기 전체·지역 미특정",
         "region_exact": false,
         "first_seen": "2026-12-12",
+        "is_new": false,
+        "status_verified": false
+      },
+      {
+        "id": "3c019c1f88fe217d44",
+        "category": "urban",
+        "title": "김포 고촌아라신도시 반대청원 - 경기도청원",
+        "date": "2026-12-11",
+        "source": "공식 도메인 탐색 · gg.go.kr",
+        "url": "https://news.google.com/rss/articles/CBMiygJBVV95cUxPRE1JTjVzdzNQOTduWXVtNG9vRG13QzlKOTdra1BvT3NnRWR2bm56RkUtd2hYb21sSU0zY2RvN2FMSVlRQmtuUGJvNEVSRmJDM0lMWlNnUzZCaFFGV1pYd2p6a0JRVU1qVVdmdzBFVTlCaXBabUN4M0ZzNjFOTUNwZ1lOa25fcGRqRTAxRzNkSGhUUlBUbk11VUtUdFdkQ2ZPbFJnX0RieFEtdExnaTVMb1Ztdnpiak1rZ3ZzNFpyOEZFOVdzSTV4eXFKb3RBUmtURDc1elNCZVlxYTJ6Mzd0dkhMUmozS00zUGthZ3paUnA2UHFVdWpTcGc1Y045M0Z5TlJYcFZjeEtxc3NMNTU1RldOU1NLYUk5MzY4dFBILUM4aEdxTGwwdjlzN1RIOHhhYW1leWp0UGJGaUJycnJfcmt1M2xUVTRiUlE?oc=5",
+        "stage_hint": "단계 미확인 (원문 확인 필요)",
+        "change_hint": false,
+        "region": "",
+        "metro": "경기",
+        "scope": "경기 전체·지역 미특정",
+        "region_exact": false,
+        "first_seen": "2026-12-13",
+        "is_new": true,
+        "status_verified": false
+      },
+      {
+        "id": "38e97beb96601806f8",
+        "category": "urban",
+        "title": "동탄신도시 교통망 확충 청원 - 경기도청원",
+        "date": "2026-12-11",
+        "source": "공식 도메인 탐색 · gg.go.kr",
+        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1idUVFUmljYVlBc3RxekQ1ejh1MGlaZEpQN24xU2JETE0yTU5ZVkNYd2lMQm5QXzVicV9SZ29fc1VzRVp3NUt3T19ERmduSnRGMk1vRmpVM3MzWGp4NlN5YUUwaVJQUGJ0SDVZ?oc=5",
+        "stage_hint": "단계 미확인 (원문 확인 필요)",
+        "change_hint": false,
+        "region": "",
+        "metro": "경기",
+        "scope": "경기 전체·지역 미특정",
+        "region_exact": false,
+        "first_seen": "2026-12-13",
         "is_new": true,
         "status_verified": false
       },
@@ -101,7 +186,7 @@
         "scope": "경기 전체·지역 미특정",
         "region_exact": false,
         "first_seen": "2026-12-12",
-        "is_new": true,
+        "is_new": false,
         "status_verified": false
       },
       {
@@ -322,7 +407,7 @@
         "scope": "인천 전체·지역 미특정",
         "region_exact": false,
         "first_seen": "2026-12-12",
-        "is_new": true,
+        "is_new": false,
         "status_verified": false
       },
       {
@@ -3947,20 +4032,29 @@
         "status_verified": false
       }
     ],
-    "total_events": 232,
-    "new_count": 7,
+    "total_events": 237,
+    "new_count": 5,
     "change_count": 14,
     "method": "공식기관 도메인 관련 발표 제목 자동탐색. 제목의 단계·일정 표현은 검증 전 신호이며 실제 추진 단계·개통 예정일을 확정하지 않습니다."
   },
-  "generated_at": "2026-12-12 01:41 UTC",
+  "generated_at": "2026-12-13 01:48 UTC",
   "news": [
     {
-      "id": "406eab0692f523e59b",
-      "title": "(수정)“경기도 주요 3기 신도시 교통대책 93% 착공 전… ‘선교통·후입주’ 위한 제도개선 필요” - 경기도뉴스포털",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZU5rNkgxbFZTV0NyYkJGTHZiU0ZLT0Y5anlieWpHUXcwYWZCMEJQeGMyem0zUG5jOW56ZnUyTFpHT0RQUDJUOWUtN3ZUMzh4N0dNbmZLV0pncTJnRk9wSC11U3NiLTdGWHR4NExDZTZ6TnRfZzFwNFRVdnRsOGN5YnJ5ek0?oc=5",
-      "date": "2026-12-11",
+      "id": "6edc0879fe311110c9",
+      "title": "국가철도공단 - 국가철도공단",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOWVpkZm9ZMkJHam05MFBrRTFoeUZXbmZFVjlDSm9rX05fYTlTb1c0ZTdEeXZGb3hJQVdDMGtHeW92THZsWE0tak1WYWE1b05mbVZQSHVVSGRGTFNHazF3amQ5UG9GTzZSU3J5ZmhPMVZodFVPYUtxbDFzdUgtOEVJQjB1MTQ?oc=5",
+      "date": "2026-12-12",
       "topic": "development",
-      "source": "공식 도메인 탐색 · gg.go.kr",
+      "source": "공식 도메인 탐색 · kr.or.kr",
+      "new": true
+    },
+    {
+      "id": "f42eff7a71e79f1492",
+      "title": "국가철도공단 - 국가철도공단",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQUDBDVjYyUGtWODhrWHhDZVpsSlJUR1ZmbnhJS0tiOWlzUzRRVDBLeWU5dlNOVF9XajJwaGVISTVmVnA0OV91ampGWFc5d0NoUlp6Nk52b3RpZzNYeTJhQnJkTmlMNG1RdjJEbFJLUVh2UjFjcWRMLWozZEtNSnhkcjNfR20?oc=5",
+      "date": "2026-12-12",
+      "topic": "development",
+      "source": "공식 도메인 탐색 · kr.or.kr",
       "new": true
     },
     {
@@ -3970,12 +4064,39 @@
       "date": "2026-12-11",
       "topic": "development",
       "source": "공식 도메인 탐색 · gg.go.kr",
+      "new": false
+    },
+    {
+      "id": "406eab0692f523e59b",
+      "title": "(수정)“경기도 주요 3기 신도시 교통대책 93% 착공 전… ‘선교통·후입주’ 위한 제도개선 필요” - 경기도뉴스포털",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZU5rNkgxbFZTV0NyYkJGTHZiU0ZLT0Y5anlieWpHUXcwYWZCMEJQeGMyem0zUG5jOW56ZnUyTFpHT0RQUDJUOWUtN3ZUMzh4N0dNbmZLV0pncTJnRk9wSC11U3NiLTdGWHR4NExDZTZ6TnRfZzFwNFRVdnRsOGN5YnJ5ek0?oc=5",
+      "date": "2026-12-11",
+      "topic": "development",
+      "source": "공식 도메인 탐색 · gg.go.kr",
+      "new": false
+    },
+    {
+      "id": "3c019c1f88fe217d44",
+      "title": "김포 고촌아라신도시 반대청원 - 경기도청원",
+      "url": "https://news.google.com/rss/articles/CBMiygJBVV95cUxPRE1JTjVzdzNQOTduWXVtNG9vRG13QzlKOTdra1BvT3NnRWR2bm56RkUtd2hYb21sSU0zY2RvN2FMSVlRQmtuUGJvNEVSRmJDM0lMWlNnUzZCaFFGV1pYd2p6a0JRVU1qVVdmdzBFVTlCaXBabUN4M0ZzNjFOTUNwZ1lOa25fcGRqRTAxRzNkSGhUUlBUbk11VUtUdFdkQ2ZPbFJnX0RieFEtdExnaTVMb1Ztdnpiak1rZ3ZzNFpyOEZFOVdzSTV4eXFKb3RBUmtURDc1elNCZVlxYTJ6Mzd0dkhMUmozS00zUGthZ3paUnA2UHFVdWpTcGc1Y045M0Z5TlJYcFZjeEtxc3NMNTU1RldOU1NLYUk5MzY4dFBILUM4aEdxTGwwdjlzN1RIOHhhYW1leWp0UGJGaUJycnJfcmt1M2xUVTRiUlE?oc=5",
+      "date": "2026-12-11",
+      "topic": "development",
+      "source": "공식 도메인 탐색 · gg.go.kr",
       "new": true
     },
     {
-      "id": "60bd53a43eab3542b3",
-      "title": "김포 고촌아라신도시 반대청원 - 경기도청원",
-      "url": "https://news.google.com/rss/articles/CBMi8wJBVV95cUxOZndvbEY0YktEVWRUdmwxb29iV0RPcVI3MDc3cjV6enFFclJ5elEwdkxvaE4yem5kSGwyRldqeU95dmFRLURSQzZfUHFZNW1mWlJFMzVvZGhGZlV5RS1nVFJQVVRpc2FPM3hrRUxHOUN3LU9xTHhVbTRwQktoT01GTnl6UEJQa0xBdm5jN1ZDekNvcGEwSzc4SkkyS3puYmFyc05KbWZUajBLVmJzc3NyUkVoaDl1SWZmVm5qaXAyclNwbWQwWVB2ZzVXV0RKbHozZ2FCSUZxRjlUQVRnSndjYkpGTk1sSG4tSG5pWkFicnVnNTdfV1U4Y00wNFFBN20yTUdBUjFCODlMbV9ETmExRzlVT1laUDMzUGJVQ0VKbXFUSldna0g4cEh3a1hROGlDOW5Maldzc1Exa1Z4QVhybldNQlRpQS1OVGJKWG95Zlp3Z29fR1dNYTJ5aFNYTGsxLWRtNEJmT2ZxeFhFTGw5Ry15aw?oc=5",
+      "id": "95cd67b80cd0cd81a9",
+      "title": "김포 한강신도시 GTX 2기 청원 - 경기도청원",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQbjlDNC1Da0QyZjlNQmxaRkxmQUt4QmZnTHNhXzNYNEdScVEzamFXR3VPY1RiczJPZjZ2cmhRMFoyang5WkFXeWVtclAtU1dkUHFzRzBkWHRQSTZNV1hvRXNNQmlfcWxfM1pmR2N3TEZHUkNkSmZOOXhiYXdrdDl3b2Y2b0tRTFJKdHB1UEc5VDRJeTZtUFdkVEt1QWJFeTlJNUZDcWlPZkhBUEdJRldBeEF2VWloemp3dEZQZTVpQWJ5M3R2T3J0cWUxSXFXS1N2OHE4?oc=5",
+      "date": "2026-12-11",
+      "topic": "development",
+      "source": "공식 도메인 탐색 · gg.go.kr",
+      "new": true
+    },
+    {
+      "id": "38e97beb96601806f8",
+      "title": "동탄신도시 교통망 확충 청원 - 경기도청원",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1idUVFUmljYVlBc3RxekQ1ejh1MGlaZEpQN24xU2JETE0yTU5ZVkNYd2lMQm5QXzVicV9SZ29fc1VzRVp3NUt3T19ERmduSnRGMk1vRmpVM3MzWGp4NlN5YUUwaVJQUGJ0SDVZ?oc=5",
       "date": "2026-12-11",
       "topic": "development",
       "source": "공식 도메인 탐색 · gg.go.kr",
@@ -3988,16 +4109,7 @@
       "date": "2026-12-11",
       "topic": "development",
       "source": "공식 도메인 탐색 · gg.go.kr",
-      "new": true
-    },
-    {
-      "id": "9de88d5dee06ff563f",
-      "title": "재개발,재건축조합 전자결재시스텡 도입을청원합니다 - 경기도청원",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB4elFhWFJSZXpBS0J0cmdKV1kxRGpFZGpYSjJHOVM4bGJBb2xMNWJEUVZPOVlSTHlQX2w3NEhpMlRkNkxQbl9IblZLM0s2cEpHdnY2MkdjcmZwTGl3cTBocXJIUWFfTmkzZDRjMXQzLWM?oc=5",
-      "date": "2026-12-11",
-      "topic": "development",
-      "source": "공식 도메인 탐색 · gg.go.kr",
-      "new": true
+      "new": false
     },
     {
       "id": "bfc12868d9746fbd5c",
@@ -4006,7 +4118,7 @@
       "date": "2026-12-11",
       "topic": "housing",
       "source": "뉴스 검색 · molit.go.kr",
-      "new": true
+      "new": false
     },
     {
       "id": "9ee5e6d6457e01f503",
@@ -4015,7 +4127,25 @@
       "date": "2026-12-11",
       "topic": "housing",
       "source": "뉴스 검색 · molit.go.kr",
-      "new": true
+      "new": false
+    },
+    {
+      "id": "60bd53a43eab3542b3",
+      "title": "김포 고촌아라신도시 반대청원 - 경기도청원",
+      "url": "https://news.google.com/rss/articles/CBMi8wJBVV95cUxOZndvbEY0YktEVWRUdmwxb29iV0RPcVI3MDc3cjV6enFFclJ5elEwdkxvaE4yem5kSGwyRldqeU95dmFRLURSQzZfUHFZNW1mWlJFMzVvZGhGZlV5RS1nVFJQVVRpc2FPM3hrRUxHOUN3LU9xTHhVbTRwQktoT01GTnl6UEJQa0xBdm5jN1ZDekNvcGEwSzc4SkkyS3puYmFyc05KbWZUajBLVmJzc3NyUkVoaDl1SWZmVm5qaXAyclNwbWQwWVB2ZzVXV0RKbHozZ2FCSUZxRjlUQVRnSndjYkpGTk1sSG4tSG5pWkFicnVnNTdfV1U4Y00wNFFBN20yTUdBUjFCODlMbV9ETmExRzlVT1laUDMzUGJVQ0VKbXFUSldna0g4cEh3a1hROGlDOW5Maldzc1Exa1Z4QVhybldNQlRpQS1OVGJKWG95Zlp3Z29fR1dNYTJ5aFNYTGsxLWRtNEJmT2ZxeFhFTGw5Ry15aw?oc=5",
+      "date": "2026-12-11",
+      "topic": "development",
+      "source": "공식 도메인 탐색 · gg.go.kr",
+      "new": false
+    },
+    {
+      "id": "9de88d5dee06ff563f",
+      "title": "재개발,재건축조합 전자결재시스텡 도입을청원합니다 - 경기도청원",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB4elFhWFJSZXpBS0J0cmdKV1kxRGpFZGpYSjJHOVM4bGJBb2xMNWJEUVZPOVlSTHlQX2w3NEhpMlRkNkxQbl9IblZLM0s2cEpHdnY2MkdjcmZwTGl3cTBocXJIUWFfTmkzZDRjMXQzLWM?oc=5",
+      "date": "2026-12-11",
+      "topic": "development",
+      "source": "공식 도메인 탐색 · gg.go.kr",
+      "new": false
     },
     {
       "id": "175ad58f5af009cd95",
@@ -4051,7 +4181,7 @@
       "date": "2026-12-10",
       "topic": "finance",
       "source": "뉴스 검색 · fsc.go.kr",
-      "new": true
+      "new": false
     },
     {
       "id": "47448e3811f64320c5",
@@ -4060,7 +4190,7 @@
       "date": "2026-12-10",
       "topic": "housing",
       "source": "뉴스 검색 · molit.go.kr",
-      "new": true
+      "new": false
     },
     {
       "id": "2457ee2a6d20b941aa",
@@ -4078,7 +4208,7 @@
       "date": "2026-12-10",
       "topic": "development",
       "source": "뉴스 검색 · seoul.go.kr",
-      "new": true
+      "new": false
     },
     {
       "id": "10dd7d940ffbbc15b1",
@@ -4198,15 +4328,6 @@
       "new": false
     },
     {
-      "id": "e3f1736754bd0c1bba",
-      "title": "홍보영상 - 상세 | 대도시권광역교통위원회 - 국토교통부",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOVUNzdzMxek41cXBTSk53WWVCaVhKbDZiY2NpcUJtSmN2Z0U3NllfQV8zbDMzcXZQQUFzYmQ1bmVFYkd1NllWbWV6aXRRUk44YTdqSzdrbzJSR0xoaTdoZEw4YnhsWkp3VERaQ0s0YlNLU1ZRb3JtTVpwZ2V1T1JZY1BUYVMxMktUemNJUUhMNDlZdjA1RWc4c3ZEZ2Y?oc=5",
-      "date": "2026-12-08",
-      "topic": "development",
-      "source": "공식 도메인 탐색 · molit.go.kr",
-      "new": false
-    },
-    {
       "id": "f1145774c8f1605048",
       "title": "공지사항 - 상세 | 대도시권광역교통위원회 - 국토교통부",
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNMnV6eWl6M2k2QkJMZ2xuZ3FrUkdoSUREZGVjV2tBVlBqWWNRZ2JkQ21CRHVvQXEwbUZ6VC1jRVg0MlNlT3lROWZSS25USmlPWWJDU3czNzJ4VUVEZDV6aG1hbmlMVGdLbTM3a0RYdlNvQXNXYWZDLTFGc0JtS0JEZndGMFVTeElw?oc=5",
@@ -4234,18 +4355,18 @@
       "new": false
     },
     {
-      "id": "782c808582fec56a69",
-      "title": "도시관리계획>도시계획조회(결정고시) - 서울도시공간포털",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQZlVhOGZQM1cxNFhJcG9Kc0JqQWR4cHFKXzRpRFVHZ0hBcHFPMUxKR1FqMFRCSzhXbWpCcTFlMEFLUWFxNWRWSHYzNkstY2pZM0lEbjVOOG1QbEhSY1U0VTV5MkYxd2lDZFpLeUtleWVLdGpCN3djamxtRkxTNmxfUUJqdERkNlNUVEE?oc=5",
-      "date": "2026-12-08",
-      "topic": "development",
-      "source": "공식 도메인 탐색 · seoul.go.kr",
-      "new": false
-    },
-    {
       "id": "2e6419751011322858",
       "title": "도시관리계획>도시계획조회(결정고시) - 서울도시공간포털",
       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPekM3dG1GczBVTEdOYktpYlByNF9TcTdNQmNxT3lGRURzcjZ4b20tNzVLMElfZlh0UVNjNi1DWmFFQlZucG05UXB4LUtrRkU3Zk5ibjJHX2Y2aWluMXMzc0Jpbk9QQU9GVkJfNnQybUFydmZEcEVRX3JOUzhkTGM2VEZWM1JYd3lEOFE?oc=5",
+      "date": "2026-12-08",
+      "topic": "development",
+      "source": "뉴스 검색 · seoul.go.kr",
+      "new": false
+    },
+    {
+      "id": "782c808582fec56a69",
+      "title": "도시관리계획>도시계획조회(결정고시) - 서울도시공간포털",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQZlVhOGZQM1cxNFhJcG9Kc0JqQWR4cHFKXzRpRFVHZ0hBcHFPMUxKR1FqMFRCSzhXbWpCcTFlMEFLUWFxNWRWSHYzNkstY2pZM0lEbjVOOG1QbEhSY1U0VTV5MkYxd2lDZFpLeUtleWVLdGpCN3djamxtRkxTNmxfUUJqdERkNlNUVEE?oc=5",
       "date": "2026-12-08",
       "topic": "development",
       "source": "뉴스 검색 · seoul.go.kr",
@@ -4288,15 +4409,6 @@
       "new": false
     },
     {
-      "id": "d7cc9e42b8b21ac6f6",
-      "title": "도시관리계획>도시계획조회(결정고시) - 서울도시공간포털",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQY1JjQkZ6RjlZOEpiaTVGbW5WeXdNbFBKX1owSV9Sak9wVk9oTFJYcTVfQ1NiRE9KRUVld3pYLTEyYlVpRmxmSTJMdTNGYjNfOHE2U3J5Ym5GU3VMRDVPTER0aXl5TFVTQW0yM2VBdWZCOWhQMWk2bTMtajd5R0ctVHRCYmJvbFBTb3c?oc=5",
-      "date": "2026-12-08",
-      "topic": "development",
-      "source": "뉴스 검색 · seoul.go.kr",
-      "new": false
-    },
-    {
       "id": "5bfbbd8ebc58712494",
       "title": "도시관리계획>도시계획조회(결정고시) - 서울도시공간포털",
       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNU2lzSzJTOUVTNjhQVnJxLWNncDJXZnVBUVJkUlVFeGdSak5RZWlKazdNTVdoVWp6S1htbmM5dC1wTkc3OEE5S0otRTNvZWFrUE9sbUNNd2JiYmQ5dTAtRFhoWlZRRlhpaTBCd05YWEUweWpJOGhrVGdLZFhfdmhjbUVEb0hfLVloMlE?oc=5",
@@ -4327,6 +4439,24 @@
       "id": "4406b5336882abe8fd",
       "title": "(추천명단)(#서초구)’서초 롯데캐슬 아트팰리스’ 서울시 장애인 특별공급 기관추천 명단 - 분야별정보",
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1RQTV5NThpV3Rmbkx5XzgxMTRONnlkUkFNX2xUTnAyVU5CS3MtemVZX3Zod2dnVGJUendURTdhVmVtZ2ZpTGt1aDNoc2YyQjdzQ1hWSVNmQzZlN3dp?oc=5",
+      "date": "2026-12-08",
+      "topic": "development",
+      "source": "뉴스 검색 · seoul.go.kr",
+      "new": false
+    },
+    {
+      "id": "e3f1736754bd0c1bba",
+      "title": "홍보영상 - 상세 | 대도시권광역교통위원회 - 국토교통부",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOVUNzdzMxek41cXBTSk53WWVCaVhKbDZiY2NpcUJtSmN2Z0U3NllfQV8zbDMzcXZQQUFzYmQ1bmVFYkd1NllWbWV6aXRRUk44YTdqSzdrbzJSR0xoaTdoZEw4YnhsWkp3VERaQ0s0YlNLU1ZRb3JtTVpwZ2V1T1JZY1BUYVMxMktUemNJUUhMNDlZdjA1RWc4c3ZEZ2Y?oc=5",
+      "date": "2026-12-08",
+      "topic": "development",
+      "source": "공식 도메인 탐색 · molit.go.kr",
+      "new": false
+    },
+    {
+      "id": "d7cc9e42b8b21ac6f6",
+      "title": "도시관리계획>도시계획조회(결정고시) - 서울도시공간포털",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQY1JjQkZ6RjlZOEpiaTVGbW5WeXdNbFBKX1owSV9Sak9wVk9oTFJYcTVfQ1NiRE9KRUVld3pYLTEyYlVpRmxmSTJMdTNGYjNfOHE2U3J5Ym5GU3VMRDVPTER0aXl5TFVTQW0yM2VBdWZCOWhQMWk2bTMtajd5R0ctVHRCYmJvbFBTb3c?oc=5",
       "date": "2026-12-08",
       "topic": "development",
       "source": "뉴스 검색 · seoul.go.kr",
@@ -4405,15 +4535,6 @@
       "new": false
     },
     {
-      "id": "29363b646e8fb6573f",
-      "title": "제5차 국가철도망에 경기도 사업 다수 반영!! 도민 여러분께 기쁜 소식을 전해드립니다 - 경기도뉴스포털",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNbElJX3NJbURhdkZxYXFVU3d1OEZyR0w3NkJZMzlidVN5NmJ4NWMxbkVRcDhCd3l3ZDl2aXJnN3JkcEt1aExPQ09TUXd0V2V3MzRidnZ5bHNvcnR1RDRkaXZGWU5NUWM5ZEx3NVNDQjNKbGdpOEdWT3gyWE5rVnF3R042Slk1d0hTbElyTEp3?oc=5",
-      "date": "2026-12-07",
-      "topic": "development",
-      "source": "공식 도메인 탐색 · gg.go.kr",
-      "new": false
-    },
-    {
       "id": "48b3639aac9293a3f4",
       "title": "도시철도 정거장 건축공사 과정의 이해 - 인천광역시 ebook",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNQnZSRFFYRXd6MnpUSkUwX3pJWHRaTFhiajRheF9MbFd1Z0w1dHpfRFlCTk92bTFzMmlLTGpaRjFtMS1EXzBiVEVlSVdPT3hadWdHbk9yY1lMLW9fcjRGZ1lPYnI5bTlTU2prd1k2eC1kQkgzR0VGLWpleXdMZkhDck5kcnNXZ0RpY1pxemp1bE0wR1lCNXZhM2N3RTRiLVVFM2RveWloR0ZETlhPUjFoRzNLMGw?oc=5",
@@ -4435,15 +4556,6 @@
       "id": "9f8b6ff84d5e000da4",
       "title": "도시철도 정거장 건축공사 과정의 이해 개정판 - 인천광역시 ebook",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNTGwzNnBmcFUwak9qUHR1NmIxXzg3Y3JGUmZhZ2dHVVBOanBSaEJ0YVNVVjNNUXNINUFCM2xsYktXMUZkZk1FcHRlWVZOSmZjMWdqamZWeFEzc0lGZHN0c3htS0xSZXhON0x5eUVZLWVxSXNrWEw0ZXVOSExZd1REQlhyYkFSOVM1ZkpBOW9hUF9xUmpMTVBUZ0pIblNBMHdmSm14Q3FaeVVZdUdSODFoQUt3SHY?oc=5",
-      "date": "2026-12-07",
-      "topic": "development",
-      "source": "공식 도메인 탐색 · incheon.go.kr",
-      "new": true
-    },
-    {
-      "id": "ea2c0a9ce01f6e716d",
-      "title": "도시철도 정거장 건축공사 과정의 이해 - 인천광역시 ebook",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPVXEyc0JTTUVkR1VOZnVrTnpEZDFrd2dmWngwTDF6d2gtQmVkc3NaM0pmLVhleUpuSGxUdURuNWhnandsVmt4ZEtCVVRGODNZbWxMekFwemR1X2FJNi13b19lQjRCeVJGaEN5UHZya0pqclJpZTlxV0pzTF9RQ0F1NGk5eDFJd193bDZ4MEZVNE9MbENIS3R4MVZqZVhIdkNiTEVtb0N6WUdTOFpNc0R5bzJvRQ?oc=5",
       "date": "2026-12-07",
       "topic": "development",
       "source": "공식 도메인 탐색 · incheon.go.kr",
@@ -4480,6 +4592,24 @@
       "id": "02e2f8d5307f96d1c9",
       "title": "도시철도 정거장 건축공사 과정의 이해 - 인천광역시 ebook",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNRV9LQjVGYXZIWU9MZXB2Qy1PdTI3VzZrVmV4eERrZ0JRU1NyVllGRUI2UXcxR0Vua1JxQW5kNHY2by1fOE9JMkJaMjdQOTd4ZWNHU1FITThUSllnSGxJMk1DNlEzdHE2cUp6c3g0WXR1a0MzYUwyOHNSblA5bUs3RTRGbUExOUNYeDFja0Z2bG1TS3M0a3BoRklZNDJZTXJ1SFRJR0VJVmhyVGtoQm1qR1dYdw?oc=5",
+      "date": "2026-12-07",
+      "topic": "development",
+      "source": "공식 도메인 탐색 · incheon.go.kr",
+      "new": false
+    },
+    {
+      "id": "29363b646e8fb6573f",
+      "title": "제5차 국가철도망에 경기도 사업 다수 반영!! 도민 여러분께 기쁜 소식을 전해드립니다 - 경기도뉴스포털",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNbElJX3NJbURhdkZxYXFVU3d1OEZyR0w3NkJZMzlidVN5NmJ4NWMxbkVRcDhCd3l3ZDl2aXJnN3JkcEt1aExPQ09TUXd0V2V3MzRidnZ5bHNvcnR1RDRkaXZGWU5NUWM5ZEx3NVNDQjNKbGdpOEdWT3gyWE5rVnF3R042Slk1d0hTbElyTEp3?oc=5",
+      "date": "2026-12-07",
+      "topic": "development",
+      "source": "공식 도메인 탐색 · gg.go.kr",
+      "new": false
+    },
+    {
+      "id": "ea2c0a9ce01f6e716d",
+      "title": "도시철도 정거장 건축공사 과정의 이해 - 인천광역시 ebook",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPVXEyc0JTTUVkR1VOZnVrTnpEZDFrd2dmWngwTDF6d2gtQmVkc3NaM0pmLVhleUpuSGxUdURuNWhnandsVmt4ZEtCVVRGODNZbWxMekFwemR1X2FJNi13b19lQjRCeVJGaEN5UHZya0pqclJpZTlxV0pzTF9RQ0F1NGk5eDFJd193bDZ4MEZVNE9MbENIS3R4MVZqZVhIdkNiTEVtb0N6WUdTOFpNc0R5bzJvRQ?oc=5",
       "date": "2026-12-07",
       "topic": "development",
       "source": "공식 도메인 탐색 · incheon.go.kr",
@@ -4549,36 +4679,9 @@
       "new": false
     },
     {
-      "id": "c9212326ce003d0ecf",
-      "title": "2026년 제9회 정비사업 통합심의위원회 개최 결과 공개 - 인천광역시 추정분담금 정보시스템 - 인천광역시 추정분담금 정보시스템",
-      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNb0lQY3k1YTJlOWlRMlF4ejkyTkVYcE4zeUp1MVFKNC1wZ2htRmlGVmdXUDdtMHBXTHozbkdHYldEdnVpZ3VsNG5WY1l1WlMxLWxndVFkVzhTTTYtbnlLSHo5NWtQM0FVb0g4OGNETVVJRmxRdW1OOEdZZno1S2JRMktqa1NZS0MtM1lKUFh5NVBBcFZsYzVSTnZXRDF5SGtuMlNYTm1QaUpfNjZ5a1dsUjdVY2dfQUFVV0sxN2tnQ1pfaEgtNW1HbDdRem1CNWhBb01VSXpLZF84cmxKQ0djVVMtNlpaREEzNmhaczlDNDBMRlZlMEh5U1U2RjlFLU9fZGZlUGt3d2U?oc=5",
-      "date": "2026-12-06",
-      "topic": "development",
-      "source": "공식 도메인 탐색 · incheon.go.kr",
-      "new": false
-    },
-    {
       "id": "b3c575d3aaa99c199d",
       "title": "도시철도 정거장 건축공사 과정의 이해 - 인천광역시 ebook",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQVnNUSFBNNW96RWUyNkhUNkFjdFlrTDJaZGtvSjUtNnI3T0UzU0JqdUo5QVZjSEdtN0xESWJvWVNTdGRMMkh4QnUwM2dtV1kxOFVMekMyM3prVDVfbU5OWUdpOHhVLTduQmFURkRJU3oweU4yU2NQT0JOVTgwWmFEdURPQUR2ajFIVEVKX1plcDQyQmRlcWh4M1dIbjEyMmRWTGRQa002aUdBMnU0YjRwMTEtVVo?oc=5",
-      "date": "2026-12-06",
-      "topic": "development",
-      "source": "공식 도메인 탐색 · incheon.go.kr",
-      "new": false
-    },
-    {
-      "id": "b26957943224e79d48",
-      "title": "도시철도 정거장 건축공사 과정의 이해 - 인천광역시 ebook",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQRFdHUGRad3B4YlJzNmQyWm1kU1V6NWctZkNjTnE4ODgxYnQyZm9yS1BJR1RlRWJnM3MxaXAtY1dSYzV3bUNmUzE5NndfNFFGNndVSV84clJIRkNqd0c5Um5sZF9jS0wyVjhwd0dnbnE3RjVGclBpTTBVSk1SZy1xbGJRUHowRkF5Zm5JUy1EV2dtVG1pYzJWenZuMkQ5eF9yN2EtaVlnS0JpWmJfVGJFZEpfaW4?oc=5",
-      "date": "2026-12-06",
-      "topic": "development",
-      "source": "공식 도메인 탐색 · incheon.go.kr",
-      "new": false
-    },
-    {
-      "id": "4cf63feeef01ad0599",
-      "title": "도시철도 정거장 건축공사 과정의 이해 - 인천광역시 ebook",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPOUFlVjJwUUNYUzNXU1ZqV3hGc2FMbjQ0bHFaMVdqSDluV2R0cTl6S21fc2duM3N5WlhiN1Jid3FlV0p2WWVSMnMyelc1WlAwQklWaXduNGJXV3JpSmlhSkw4VEUwS3Y5azdsNmMxQ1Jsbl9IdExSUDd5d2lGcDhBSjhMdmVfdmJ0QmNyc2pEV3BOeWs4Z2lVa3ZaeGtIRGVPWHZ6ZVJFdmFJdXhDVkFOY0s0cno?oc=5",
       "date": "2026-12-06",
       "topic": "development",
       "source": "공식 도메인 탐색 · incheon.go.kr",
@@ -4600,6 +4703,33 @@
       "date": "2026-12-06",
       "topic": "development",
       "source": "뉴스 검색 · seoul.go.kr",
+      "new": false
+    },
+    {
+      "id": "c9212326ce003d0ecf",
+      "title": "2026년 제9회 정비사업 통합심의위원회 개최 결과 공개 - 인천광역시 추정분담금 정보시스템 - 인천광역시 추정분담금 정보시스템",
+      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNb0lQY3k1YTJlOWlRMlF4ejkyTkVYcE4zeUp1MVFKNC1wZ2htRmlGVmdXUDdtMHBXTHozbkdHYldEdnVpZ3VsNG5WY1l1WlMxLWxndVFkVzhTTTYtbnlLSHo5NWtQM0FVb0g4OGNETVVJRmxRdW1OOEdZZno1S2JRMktqa1NZS0MtM1lKUFh5NVBBcFZsYzVSTnZXRDF5SGtuMlNYTm1QaUpfNjZ5a1dsUjdVY2dfQUFVV0sxN2tnQ1pfaEgtNW1HbDdRem1CNWhBb01VSXpLZF84cmxKQ0djVVMtNlpaREEzNmhaczlDNDBMRlZlMEh5U1U2RjlFLU9fZGZlUGt3d2U?oc=5",
+      "date": "2026-12-06",
+      "topic": "development",
+      "source": "공식 도메인 탐색 · incheon.go.kr",
+      "new": false
+    },
+    {
+      "id": "b26957943224e79d48",
+      "title": "도시철도 정거장 건축공사 과정의 이해 - 인천광역시 ebook",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQRFdHUGRad3B4YlJzNmQyWm1kU1V6NWctZkNjTnE4ODgxYnQyZm9yS1BJR1RlRWJnM3MxaXAtY1dSYzV3bUNmUzE5NndfNFFGNndVSV84clJIRkNqd0c5Um5sZF9jS0wyVjhwd0dnbnE3RjVGclBpTTBVSk1SZy1xbGJRUHowRkF5Zm5JUy1EV2dtVG1pYzJWenZuMkQ5eF9yN2EtaVlnS0JpWmJfVGJFZEpfaW4?oc=5",
+      "date": "2026-12-06",
+      "topic": "development",
+      "source": "공식 도메인 탐색 · incheon.go.kr",
+      "new": false
+    },
+    {
+      "id": "4cf63feeef01ad0599",
+      "title": "도시철도 정거장 건축공사 과정의 이해 - 인천광역시 ebook",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPOUFlVjJwUUNYUzNXU1ZqV3hGc2FMbjQ0bHFaMVdqSDluV2R0cTl6S21fc2duM3N5WlhiN1Jid3FlV0p2WWVSMnMyelc1WlAwQklWaXduNGJXV3JpSmlhSkw4VEUwS3Y5azdsNmMxQ1Jsbl9IdExSUDd5d2lGcDhBSjhMdmVfdmJ0QmNyc2pEV3BOeWs4Z2lVa3ZaeGtIRGVPWHZ6ZVJFdmFJdXhDVkFOY0s0cno?oc=5",
+      "date": "2026-12-06",
+      "topic": "development",
+      "source": "공식 도메인 탐색 · incheon.go.kr",
       "new": false
     },
     {
@@ -4720,6 +4850,15 @@
       "new": false
     },
     {
+      "id": "79ca894f604728b389",
+      "title": "(석간) 제4차 도시계획위원회 개최결과 > 보도자료 | 서울특별시 - 서울특별시",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBGOUxiRHNiWFF0WGxBaUJ2VGdCb2RyZGd6XzJ6S2Z0WUdsU2lzYTJZVndjd0RUNVhhLW5PV3J2QmJwd2RSWHd6Q1JtN3RmUGIzZkxGNThKeHpaeGRpX3prNjJEY3V4TzdBbzFOR0RoWlNQMFI0?oc=5",
+      "date": "2026-12-05",
+      "topic": "development",
+      "source": "뉴스 검색 · seoul.go.kr",
+      "new": false
+    },
+    {
       "id": "724bacd9ba79d5ea4c",
       "title": "서울시, 신속통합기획 주택재개발 후보지 8곳 추가선정 > 보도자료 | 서울특별시 - 서울특별시",
       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9mM2hCVDFEREpaX1ZRbXR0U2xaQ2xJVm9WTXEzdUJQNHVBc2VDbHU0QkhMcDNoaG1MTkhlWngzQm5yelE0bE9LV1pUUFVGNUROSXhrb0ZCcUJYbnFveDN2cXAzVGNXM19Kc1hxSFVFVFRiTnVE?oc=5",
@@ -4735,15 +4874,6 @@
       "date": "2026-12-05",
       "topic": "housing",
       "source": "뉴스 검색 · molit.go.kr",
-      "new": false
-    },
-    {
-      "id": "79ca894f604728b389",
-      "title": "(석간) 제4차 도시계획위원회 개최결과 > 보도자료 | 서울특별시 - 서울특별시",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBGOUxiRHNiWFF0WGxBaUJ2VGdCb2RyZGd6XzJ6S2Z0WUdsU2lzYTJZVndjd0RUNVhhLW5PV3J2QmJwd2RSWHd6Q1JtN3RmUGIzZkxGNThKeHpaeGRpX3prNjJEY3V4TzdBbzFOR0RoWlNQMFI0?oc=5",
-      "date": "2026-12-05",
-      "topic": "development",
-      "source": "뉴스 검색 · seoul.go.kr",
       "new": false
     },
     {
@@ -5881,6 +6011,15 @@
       "new": false
     },
     {
+      "id": "e36cd4a4dc5ba7a875",
+      "title": "충청남도 도시철도 기본계획_천안시편 승인 행정규칙(훈령·예규·고시) 상세보기 - 국토교통부",
+      "url": "https://news.google.com/rss/articles/CBMi7wJBVV95cUxOV1FYam1jTmlTZHR3TmpRaXFZcUZTM0R6bXB1UVRGa0ZZRU52SnVndzU0X3BFd0llMGs0Q2NrZURkazVwM1g0am5SOXdaOHJ5aFRkaVMxNU50VENjUEV5QmlueWRubVROZ0dockNqVWkySy1rZldld0pleHBVaUxlOTVxeEVFUWFfNmhvQWx5SDQ4dzItczNEQk9vRjd5ZzJWck1JWFBHN2gtanJST0hwUFBrMURJVXc3TVctbzhRQ2R4Qmt4NXlZaTZUNVNnUkp2UHhIYWVyaUFER195OEJabHdmbHNNOEg1bmJwZ2hvMWVWOHdWSkEzZ0Y3bEk4bWEzYmhaYkxsVGluLWx6NVRFZWZUbV8wZTZPQXFCRDM3ekJWOGFSTnh1ZHpwaFlBZlFONHFBZ253dm9FbEhXMVVDNlNudUk1bWVudzAzR0VzZkV4ZVFaZTN5NU1WZV96RVZjYm9kZHo3TGdRcGlabThR?oc=5",
+      "date": "2026-11-24",
+      "topic": "development",
+      "source": "공식 도메인 탐색 · molit.go.kr",
+      "new": false
+    },
+    {
       "id": "bfe7e17f88c262ea04",
       "title": "한국철도공사 중소기업 산업안전 AI 전환 지원과제 AI-RAIL 부스터 중소기업 모집 공고 - 경기도일자리포털 잡아바",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA4OGlRcFVpT2R5TUtZczZOLUhDSHhmUVlFdWlZRURncWRtXzFfc3FBdXZ3N3AxdC1SMm5QcjJ0LWRFM244Vmk0YVNFU1RjeTBGbl9mb1RJeUFKNGc?oc=5",
@@ -5905,7 +6044,7 @@
       "date": "2026-11-24",
       "topic": "development",
       "source": "뉴스 검색 · seoul.go.kr",
-      "new": true
+      "new": false
     },
     {
       "id": "44d11cde0cf8e12ae0",
@@ -5974,15 +6113,6 @@
       "id": "e1d43fa3309f5ab261",
       "title": "참고 · 설명자료 - 국토교통부",
       "url": "https://news.google.com/rss/articles/CBMi_wJBVV95cUxPMC1aMU0yeUw0UTNLMldoQThfOGRUZy16c1E0Tl9xNVdZdXg3RGd1Um9nZUEzQ0hRelJwOHNjWW9MTkdwdndTT1diajhpS3I2R2Y3b29TY09rUXNqNG1MZUdkczM5bE4zX3YySzJPQk1nWFFEV1hkWHQ2MEZoWm82eDdiWEFvQUNSRks5eFh6YlhRUFVCMXVYdlJpSkVFLVQ5dGZqQ0FRbWtGcUtQVk8xeHN5WktUbEFDLWhOZHd2TlpxZzloYXZISUVkUzREb1ZvMnVvYjA0TTJLcG9LVnl3V1h2T2Z5Ymk0YUN0Q1VPTHdJWTVsOElFZDIxWEFCVW9zclZ0LVNNczVfTlVzenRFQnJPNFJVaklBbEROTE1uUXJBd2Z6QkFWY0M1bHVHVDFwVHBGRE02UU5ONmlLM1J2eFc5MV81RTdWdlVZbm9RdE03My1CVVdBV2pyVlRickt5UnA0aHNQVXcyejVyQmE3ZjE4ZTdva0lGaFNTTW1IUQ?oc=5",
-      "date": "2026-11-24",
-      "topic": "development",
-      "source": "공식 도메인 탐색 · molit.go.kr",
-      "new": false
-    },
-    {
-      "id": "e36cd4a4dc5ba7a875",
-      "title": "충청남도 도시철도 기본계획_천안시편 승인 행정규칙(훈령·예규·고시) 상세보기 - 국토교통부",
-      "url": "https://news.google.com/rss/articles/CBMi7wJBVV95cUxOV1FYam1jTmlTZHR3TmpRaXFZcUZTM0R6bXB1UVRGa0ZZRU52SnVndzU0X3BFd0llMGs0Q2NrZURkazVwM1g0am5SOXdaOHJ5aFRkaVMxNU50VENjUEV5QmlueWRubVROZ0dockNqVWkySy1rZldld0pleHBVaUxlOTVxeEVFUWFfNmhvQWx5SDQ4dzItczNEQk9vRjd5ZzJWck1JWFBHN2gtanJST0hwUFBrMURJVXc3TVctbzhRQ2R4Qmt4NXlZaTZUNVNnUkp2UHhIYWVyaUFER195OEJabHdmbHNNOEg1bmJwZ2hvMWVWOHdWSkEzZ0Y3bEk4bWEzYmhaYkxsVGluLWx6NVRFZWZUbV8wZTZPQXFCRDM3ekJWOGFSTnh1ZHpwaFlBZlFONHFBZ253dm9FbEhXMVVDNlNudUk1bWVudzAzR0VzZkV4ZVFaZTN5NU1WZV96RVZjYm9kZHo3TGdRcGlabThR?oc=5",
       "date": "2026-11-24",
       "topic": "development",
       "source": "공식 도메인 탐색 · molit.go.kr",
@@ -6113,6 +6243,15 @@
       "topic": "development",
       "source": "공식 도메인 탐색 · gg.go.kr",
       "new": false
+    },
+    {
+      "id": "2573cea9484bd09ae1",
+      "title": "2027년 표준주택가격 조사산정 업무요령 정책정보 상세보기 - 국토교통부",
+      "url": "https://news.google.com/rss/articles/CBMixgJBVV95cUxOOWV2UnN3bGNDcDlqMFdwbVU2aEVIdThjSzlYa3gtUnJpYmh0SDhoUkxwMy1Xd05fcDV4VDJudmpUVWUtVkR5dXppdFQzSGl6aEFFV1VUc2hianRMMHRNekJwUmVEeFp3aW9fYVZMaGsxNlBBYy1PejFZVmp2ZjFJamNyUlpKY1V6bEg3YzY0REV1ekctdzhHQ0hMY2YtMkxHVFBZTF8zSnFxTWNsWGRZT00yWDdmS1A0UG51X0ZQNU1aQ1VkT1pRbUw3cVFKNFJNYjdiV3dLTFA1LWZkY25iTkJDV1dIVzFKMS1pZU43M2JMYzR2d05wekhRdEk4ajBxekJWdzVGcGkxdHNjT0F1YUdETUVQclVxZExzZzJKem1tM2doaVUwSDdFTVFoY2wyUG5MNHY4dHFJNXZRLWRseS15MWNtZw?oc=5",
+      "date": "2026-11-23",
+      "topic": "housing",
+      "source": "뉴스 검색 · molit.go.kr",
+      "new": true
     },
     {
       "id": "888dde0c83c392018f",
@@ -6475,6 +6614,15 @@
       "new": false
     },
     {
+      "id": "fa133236a037f367e0",
+      "title": "(석간) 제1차 도시계획위원회 개최결과 > 보도자료 | 서울특별시 - 서울특별시",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5UQTBJTG1zOGZBS3VfMThvZ0RpR0M2cS1CeFp0dkdIS1o3NFlhOGJxTkRnc2h2cG5udWpxQ0dITEZ1WktYY2JaM2ZFejUyS2JyOGlCR2VlNzRKZ0UtV1Q2VUFXTFFaUU9nemQ2cmZ0RUhocFB1?oc=5",
+      "date": "2026-11-21",
+      "topic": "development",
+      "source": "뉴스 검색 · seoul.go.kr",
+      "new": false
+    },
+    {
       "id": "4902caabffabd85df1",
       "title": "(석간) 제5차 서울특별시 도시계획위원회 개최결과 > 보도자료 | 서울특별시 - 서울특별시",
       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5ILWdTOGxBaGlzWDlGYVl5YTJ2eDZHWVBfNjNHUEV5aTEwYTNaQlUtT3VUcVpiNlNFLXpRcS1kVDYyUFlDWHB3NmY0UzN4c21sM0w1M3dBX0dKQ2h5RXdNS1NKZ3p3ZGRxR29KYTBIckdwMXlB?oc=5",
@@ -6487,15 +6635,6 @@
       "id": "fb6e88feeb3ef5e6a4",
       "title": "(석간) 제6차 도시계획위원회 및 제1차 재생분과위원회 개최결과 > 보도자료 | 서울특별시 - 서울시청",
       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5qWmpYdFphVndOSGFiSkJtdlY2RmNGcmRwYTV2WjNTMlFkX2tHX2ZldVJpXzZRaEFFMDFlRjlZQ1A4R2J0OGZwZnF5RWVxVE9LRk8xbU9fYkVGeERPY0tMYmN6c2tZZlVYM3pZNjFnM2pSUmpz?oc=5",
-      "date": "2026-11-21",
-      "topic": "development",
-      "source": "뉴스 검색 · seoul.go.kr",
-      "new": false
-    },
-    {
-      "id": "fa133236a037f367e0",
-      "title": "(석간) 제1차 도시계획위원회 개최결과 > 보도자료 | 서울특별시 - 서울특별시",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5UQTBJTG1zOGZBS3VfMThvZ0RpR0M2cS1CeFp0dkdIS1o3NFlhOGJxTkRnc2h2cG5udWpxQ0dITEZ1WktYY2JaM2ZFejUyS2JyOGlCR2VlNzRKZ0UtV1Q2VUFXTFFaUU9nemQ2cmZ0RUhocFB1?oc=5",
       "date": "2026-11-21",
       "topic": "development",
       "source": "뉴스 검색 · seoul.go.kr",
@@ -6778,60 +6917,6 @@
       "date": "2026-11-16",
       "topic": "development",
       "source": "공식 도메인 탐색 · seoul.go.kr",
-      "new": false
-    },
-    {
-      "id": "00aa42609ac53514c7",
-      "title": "서울도시철도 7호선 청라국제도시 연장사업 기본계획 변경(안) 공청회 및 환경영향평가서 주민설명회 개최 - 인천광역시",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNbmhIUXR6LUhBaVRQMW9kVFAtNFYyZVpMWDRKanZxNzJ2NjB5YWg3TkEyUnpwLUMtVVBSNmx3RmUxQzNLQWJsR0xXdHZENHUwS25zeUlaSVV2WWZRRlZ5TXQ0R2ZDbU1xWWZaT0JPdXVzN2MxUHZyNlJoU2RHaDRreF9FRG90emp1ejhMcGl1RVotWnFSQnJPbnVpWVczdGZNTDlGd2xTV3lIYkFTeHFRTDNNd3Z0VUhSSWVFOTNR?oc=5",
-      "date": "2026-11-16",
-      "topic": "development",
-      "source": "공식 도메인 탐색 · incheon.go.kr",
-      "new": false
-    },
-    {
-      "id": "fcaf8033d4a0c8b7ba",
-      "title": "수도권광역급행철도 GTX-B 본사 인천 송도 확정 - 인천광역시",
-      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNbmlJdnhxaHJUTVVDMlZmbmpkMUw0aFBKSzVtd1ptNVN3RlpwbzR5b0VQc2lGc3B3Ry1UbnlsZnVDYloyTFEtY1lkZV95Zkt4czN3MTBGTDg0YkhWM0g5b1Z5TkVQOHQ0OVJJRlJUaGl6TWxOMEFIWnVKZjc0UlhPTEZLd0JYTTZBY0RCUUI1M2psUUhHU0pRV1NuemRUT2o4UlhFNHpsNEZkeGdQMGY0RGRGZFlXbUYwVW4zTldhNjVkVmlHbTEtUXZCUkNyRUx0TDBQWXlVZ3lKYWJPX09vVHRQRUNGVHExVFNpUExPN3U?oc=5",
-      "date": "2026-11-16",
-      "topic": "development",
-      "source": "공식 도메인 탐색 · incheon.go.kr",
-      "new": false
-    },
-    {
-      "id": "a81d9a58a6aeb981af",
-      "title": "도시철도7호선 석남연장선 개통 알림 - 인천광역시",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPRDJQbGxWOVZ6a2NXTHdVdE1iMTBjS2QyWDJWWkNYSDlyQnBrdnd5Q2gyWGxpWDFfbS10ZUppczdDY3Z5ZWEtdnlIOXJycVJQdVMwQzIxNk1TYUwyM2V2TmhxTllLNTVxZW5kU2NoN09TakhqbkJPY09kV1dVNjA1Ui1ub1E1YW12anc5bS1pa3JnOFlsOWVQTlVXNGJOSnVNYzYyY2lyTElRMGxRT0E?oc=5",
-      "date": "2026-11-16",
-      "topic": "development",
-      "source": "공식 도메인 탐색 · incheon.go.kr",
-      "new": false
-    },
-    {
-      "id": "b88f6127645947e04a",
-      "title": "교통소식 자세히 보기 - 경기도교통정보센터",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZ3JIVl83VmRYeWNpU2FLaXl5WEE1Nks4N2VRbUJKWHpzMlQ1MUszdEtsanV4c3pqQkhMWTNHSzc4b19PajBidUtsNG1KN2haZTBMNi11X2NYZFlfdWYxN29xcUZHdmlnWEg4bXY4bGlQSmdHaHVCV1FBaTc0b1dCaTNwUjdqS3VlSzk4MnJzbUdMUmluWHRFSm51V3FnV3plX2NIM0FhbGUtMUxGRlJPdWpNTUY1cUNWSUIxeTZ5ci1aS0NVNS1j?oc=5",
-      "date": "2026-11-16",
-      "topic": "development",
-      "source": "공식 도메인 탐색 · gg.go.kr",
-      "new": false
-    },
-    {
-      "id": "b848526b7d1b86aa37",
-      "title": "교통소식 자세히 보기 - 경기도교통정보센터",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPejhVU1I4bERhQUN0M2RqOWJxbDdINmExbnNmQXlVT2NPUGNVWDd6STBsTFlqQWptTkRpRjZIQl9mSjhvdEc1dE0wNlU2OWhyclVENHpKX3p3ZFJvRFFBSW9VUXZGQnBZd2lsVTVhN0VIMnppa3R6bVFwRXlHdnRfYTN4U05aa09yT05udUoxZl9NcDRXc3M1amdFek9WUDE3TFNDUUxEYzdUczFOdzFwU091QVpVYWl3cjlPV0FFeHFZei1WQzJN?oc=5",
-      "date": "2026-11-16",
-      "topic": "development",
-      "source": "공식 도메인 탐색 · gg.go.kr",
-      "new": false
-    },
-    {
-      "id": "09bf2fb1cbadd58a99",
-      "title": "The 경기패스, 12월까지 교통비 더 돌려받는 방법 - 경기도뉴스포털",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNb1hybUh2RjExcnptU2RZUHhOMUtYeDhVQXdDZm42X2lFSVkxaDlydDBrazFXQm1oN3dlaWZWZFZiVUJDZHRES19OdG1ySl9DNmNNa2pUY1JMbXlKNmUtRzRRdVVTcGh5YmNFVl9YcmpvVTEtbUx6R3pBbHJjZWE4TF9wQkRSeXNBWnpvWk1MQXZ4TUo5bnp6UFoxcFRlOGg1dmlCTjdMUjhOMVNEN1cwc2JB?oc=5",
-      "date": "2026-11-16",
-      "topic": "development",
-      "source": "공식 도메인 탐색 · gg.go.kr",
       "new": false
     }
   ],
@@ -12905,16 +12990,6 @@
       "sqm": 17.61,
       "floor": "11",
       "dealId": "법인"
-    },
-    {
-      "region": "인천 미추홀구",
-      "code": "28177",
-      "apt": "힐스테이트학익",
-      "date": "2026-12-07",
-      "price": 57000,
-      "sqm": 73.98,
-      "floor": "34",
-      "dealId": "개인"
     },
     {
       "region": "인천 미추홀구",
@@ -24835,6 +24910,16 @@
       "sqm": 71.38,
       "floor": "20",
       "dealId": "개인"
+    },
+    {
+      "region": "경기 평택시",
+      "code": "41220",
+      "apt": "건영캐스빌",
+      "date": "2026-12-03",
+      "price": 17750,
+      "sqm": 84.95,
+      "floor": "4",
+      "dealId": "개인"
     }
   ],
   "market": [
@@ -26571,7 +26656,7 @@
       "region": "서울 동작구",
       "metro": "서울",
       "code": "11590",
-      "count": 190,
+      "count": 189,
       "months": [
         {
           "month": "2026-12",
@@ -26629,7 +26714,7 @@
         },
         {
           "month": "2026-10",
-          "count": 122,
+          "count": 121,
           "bands": [
             {
               "band": "60㎡ 미만",
@@ -26638,8 +26723,8 @@
             },
             {
               "band": "60~84㎡",
-              "count": 61,
-              "median": 166500
+              "count": 60,
+              "median": 166250
             },
             {
               "band": "85~114㎡",
@@ -27299,11 +27384,11 @@
       "region": "인천 미추홀구",
       "metro": "인천",
       "code": "28177",
-      "count": 512,
+      "count": 511,
       "months": [
         {
           "month": "2026-12",
-          "count": 48,
+          "count": 47,
           "bands": [
             {
               "band": "60㎡ 미만",
@@ -27312,8 +27397,8 @@
             },
             {
               "band": "60~84㎡",
-              "count": 23,
-              "median": 37000
+              "count": 22,
+              "median": 36250
             },
             {
               "band": "85~114㎡",
@@ -27383,7 +27468,7 @@
           "complete": true
         }
       ],
-      "currentMonthCount": 48,
+      "currentMonthCount": 47,
       "complete": true
     },
     {
@@ -28664,11 +28749,11 @@
       "region": "경기 광주시",
       "metro": "경기",
       "code": "41610",
-      "count": 603,
+      "count": 602,
       "months": [
         {
           "month": "2026-12",
-          "count": 40,
+          "count": 39,
           "bands": [
             {
               "band": "60㎡ 미만",
@@ -28677,8 +28762,8 @@
             },
             {
               "band": "60~84㎡",
-              "count": 30,
-              "median": 48600
+              "count": 29,
+              "median": 48500
             },
             {
               "band": "85~114㎡",
@@ -28748,7 +28833,7 @@
           "complete": true
         }
       ],
-      "currentMonthCount": 40,
+      "currentMonthCount": 39,
       "complete": true
     },
     {
@@ -32031,7 +32116,7 @@
       "region": "경기 화성시 만세구",
       "metro": "경기",
       "code": "41591",
-      "count": 214,
+      "count": 213,
       "months": [
         {
           "month": "2026-12",
@@ -32062,7 +32147,7 @@
         },
         {
           "month": "2026-11",
-          "count": 79,
+          "count": 78,
           "bands": [
             {
               "band": "60㎡ 미만",
@@ -32071,7 +32156,7 @@
             },
             {
               "band": "60~84㎡",
-              "count": 65,
+              "count": 64,
               "median": 38000
             },
             {
@@ -32122,7 +32207,7 @@
       "region": "경기 화성시 효행구",
       "metro": "경기",
       "code": "41593",
-      "count": 405,
+      "count": 404,
       "months": [
         {
           "month": "2026-12",
@@ -32153,7 +32238,7 @@
         },
         {
           "month": "2026-11",
-          "count": 185,
+          "count": 184,
           "bands": [
             {
               "band": "60㎡ 미만",
@@ -32162,8 +32247,8 @@
             },
             {
               "band": "60~84㎡",
-              "count": 119,
-              "median": 42800
+              "count": 118,
+              "median": 42350
             },
             {
               "band": "85~114㎡",
@@ -32392,7 +32477,7 @@
       "complete": true
     }
   ],
-  "market_as_of": "2026-12-12",
+  "market_as_of": "2026-12-13",
   "signals": [
     {
       "region": "서초구",
@@ -32415,23 +32500,23 @@
   ],
   "health": [
     {
-      "name": "국토교통부 철도·광역교통 탐색 (10건)",
+      "name": "국토교통부 철도·광역교통 탐색 (9건)",
       "ok": true
     },
     {
-      "name": "국가철도공단 주요사업 발표 탐색 (7건)",
+      "name": "국가철도공단 주요사업 발표 탐색 (8건)",
       "ok": true
     },
     {
-      "name": "경기도 철도·정비사업 발표 탐색 (17건)",
+      "name": "경기도 철도·정비사업 발표 탐색 (20건)",
       "ok": true
     },
     {
-      "name": "인천시 철도·도시정비 발표 탐색 (27건)",
+      "name": "인천시 철도·도시정비 발표 탐색 (23건)",
       "ok": true
     },
     {
-      "name": "서울시 정비사업 발표 탐색 (17건)",
+      "name": "서울시 정비사업 발표 탐색 (16건)",
       "ok": true
     },
     {
@@ -32443,15 +32528,15 @@
       "ok": true
     },
     {
-      "name": "국토교통부 공식자료 탐색 (8건)",
+      "name": "국토교통부 공식자료 탐색 (7건)",
       "ok": true
     },
     {
-      "name": "서울시 도시계획 공식자료 탐색 (25건)",
+      "name": "서울시 도시계획 공식자료 탐색 (27건)",
       "ok": true
     },
     {
-      "name": "은행연합회 공식자료 탐색 (4건)",
+      "name": "은행연합회 공식자료 탐색 (3건)",
       "ok": true
     },
     {
@@ -32460,7 +32545,7 @@
       "requested": 249,
       "complete": 249,
       "failed": 0,
-      "total_trades": 38624,
+      "total_trades": 38619,
       "note": "최근 3개월 신고된 거래 기준. 거래취소·중복·신고지연 및 면적구성 차이 주의."
     }
   ],
