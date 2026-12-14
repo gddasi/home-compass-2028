@@ -1,6 +1,21 @@
 {
-  "updated_at": "2026-12-13",
+  "updated_at": "2026-12-14",
   "events": [
+    {
+      "id": "5f093627fc33b8c46c",
+      "category": "urban",
+      "title": "도지사님 경기도를 살려주십시오 3기신도시 - 경기도청원",
+      "date": "2026-12-13",
+      "source": "공식 도메인 탐색 · gg.go.kr",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNNFR3NXo5M2s4bk10NUp0RTh6SXo1bE82NDQtVVBJYXozNVhyWGU4aTdzNTZ0MVdlMkpYclhVRlc1S2JJeGRkcGZ5S3JCOXFZWkFIRVlYQ0k1M0ZTRlhSNTNrTEttaHFwMGppZDVqNElzTEp4U2RZQzNNQzhfVlRRVWZKdUJwd3BpVzFxY1ZMLUlyM1c4b0JrZExqX3VnQUIxS3dUS1cwSG96YlJOOXM4UXNvUWlzVFNkZ2Q4SmhUSXZCVWs?oc=5",
+      "stage_hint": "단계 미확인 (원문 확인 필요)",
+      "change_hint": false,
+      "region": "",
+      "metro": "경기",
+      "scope": "경기 전체·지역 미특정",
+      "region_exact": false,
+      "first_seen": "2026-12-14"
+    },
     {
       "id": "f42eff7a71e79f1492",
       "category": "rail",
@@ -17,6 +32,36 @@
       "first_seen": "2026-12-13"
     },
     {
+      "id": "af0b2ac1659221c335",
+      "category": "rail",
+      "title": "국가철도공단 - 국가철도공단",
+      "date": "2026-12-12",
+      "source": "공식 도메인 탐색 · kr.or.kr",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQTFJUSVpEeVZpd0htUTcxM2hyTUVjVEs3akdsUDFEUG1jLW1sekV0RWh6Q2VRWFdoYnREOTRRS24tU19SZE9HVzcwVWxMbjV6TXpQWV92d2lTZlhVZnZKcUdhNERnTWdrRThhZlZ5X3FGYkU2UXBFVi1zWmNYZ2VJeV9ReUc?oc=5",
+      "stage_hint": "단계 미확인 (원문 확인 필요)",
+      "change_hint": false,
+      "region": "",
+      "metro": "",
+      "scope": "지역 미특정·노선 전체 가능",
+      "region_exact": false,
+      "first_seen": "2026-12-14"
+    },
+    {
+      "id": "7d96ee0cb1485a58b4",
+      "category": "rail",
+      "title": "국가철도공단 - 국가철도공단",
+      "date": "2026-12-12",
+      "source": "공식 도메인 탐색 · kr.or.kr",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQY3BINlcwYkxEYjlJRXFBNUZTZENTTUk2Yzdjdzl3S2lFd3Y2dnlabnJhQWNEUnR1TlI2T283SWljRmFTLUNyT3gtVW5ZUmlSTnF4T2dCdUlHZko4Vnc4LVNJS2E1UnJVUnFEbUVNSll3YlJleTlUa2hCV1F6emkzMl84Tm8?oc=5",
+      "stage_hint": "단계 미확인 (원문 확인 필요)",
+      "change_hint": false,
+      "region": "",
+      "metro": "",
+      "scope": "지역 미특정·노선 전체 가능",
+      "region_exact": false,
+      "first_seen": "2026-12-14"
+    },
+    {
       "id": "6edc0879fe311110c9",
       "category": "rail",
       "title": "국가철도공단 - 국가철도공단",
@@ -30,6 +75,36 @@
       "scope": "지역 미특정·노선 전체 가능",
       "region_exact": false,
       "first_seen": "2026-12-13"
+    },
+    {
+      "id": "51129563de0f0b948a",
+      "category": "rail",
+      "title": "파나마？페루？브라질 방문…스마트시티？도시철도？수자원 분야 협력 확대 - 국토교통부",
+      "date": "2026-12-12",
+      "source": "공식 도메인 탐색 · molit.go.kr",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1LeVVlRWE0WXVOM192SkRRZWwwMThxTDhyWjMwYTQwN2d5RjdwVExDSVZtek5hcVVQdTFkZFkxeXhsMmRwcXBjdG1XV01Fa2laN19HN2ZiQjIzUjVDak5kbk1iaFNLLW5VXzBKcFhQbzNYVTg?oc=5",
+      "stage_hint": "단계 미확인 (원문 확인 필요)",
+      "change_hint": false,
+      "region": "",
+      "metro": "",
+      "scope": "지역 미특정·노선 전체 가능",
+      "region_exact": false,
+      "first_seen": "2026-12-14"
+    },
+    {
+      "id": "07c08cb3b318f95755",
+      "category": "rail",
+      "title": "국가철도공단 - 국가철도공단",
+      "date": "2026-12-12",
+      "source": "공식 도메인 탐색 · kr.or.kr",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNbnhhbFU0WVViVkpFbTIxOUlPWTRkWWlqX3J4NVh0ZzhJcjQ5Nk8xZlF3a0VUTWtraXBmOXR3ZmJOUWY5c2QxLU5ZQU9HZzdTblRsS3U0eTFNaE9ZM3ZGNlZYMWRCRjNlbmZyTmdFUWt0Zm5mSHlKQ2VaaUVBRnBzanl4MlA?oc=5",
+      "stage_hint": "단계 미확인 (원문 확인 필요)",
+      "change_hint": false,
+      "region": "",
+      "metro": "",
+      "scope": "지역 미특정·노선 전체 가능",
+      "region_exact": false,
+      "first_seen": "2026-12-14"
     },
     {
       "id": "f80a5080d03a2414d9",
@@ -345,6 +420,21 @@
       "scope": "경기 전체·지역 미특정",
       "region_exact": false,
       "first_seen": "2026-12-08"
+    },
+    {
+      "id": "b6f48af7fb04d955ff",
+      "category": "rail",
+      "title": "도시철도 정거장 건축공사 과정의 이해 개정판 - 인천광역시 ebook",
+      "date": "2026-12-07",
+      "source": "공식 도메인 탐색 · incheon.go.kr",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNcHdpQWUzSWlIakdpQmRFS2dNY2JhNjFnRUZaTHVJOW1DNEM5VTN6TUxzd2lmQVBobldPRkg1ekdlR21ndVFRTGZtSm5vWVg4WFN5ZXdpcUFsYnEySHlMVTZvbm1ZRU1Ld0ZOYTMwMWFJNzFoXzJXaWhwVzQ0WXZ0YWRyV2sxOVdpNWlrY1RrTnRPbzAyVlNHUWdJTTZLZEhBZDE0QkxBT3AyVlMwVHllZGZKQzk?oc=5",
+      "stage_hint": "단계 미확인 (원문 확인 필요)",
+      "change_hint": false,
+      "region": "",
+      "metro": "인천",
+      "scope": "인천 전체·지역 미특정",
+      "region_exact": false,
+      "first_seen": "2026-12-14"
     },
     {
       "id": "9f8b6ff84d5e000da4",
