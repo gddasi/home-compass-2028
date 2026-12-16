@@ -1,6 +1,36 @@
 {
-  "updated_at": "2026-12-15",
+  "updated_at": "2026-12-16",
   "events": [
+    {
+      "id": "fc57679fa9273c42d9",
+      "category": "rail",
+      "title": "국가철도공단 - 국가철도공단",
+      "date": "2026-12-15",
+      "source": "공식 도메인 탐색 · kr.or.kr",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5sc0h1X3NJSlpubThYcElIa1RmVm4tS01GU0w0YmhYWFBmeHBLM3JnNG00TUFpV052Ti04NU91MDFoMnVkc0hQNmU2N1gycUQ5SGE4eEZWQ04xSHZBU2M1cXNEYTF3Ui1vYTR0MmVkTWpId091SVltQUxBWQ?oc=5",
+      "stage_hint": "단계 미확인 (원문 확인 필요)",
+      "change_hint": false,
+      "region": "",
+      "metro": "",
+      "scope": "지역 미특정·노선 전체 가능",
+      "region_exact": false,
+      "first_seen": "2026-12-16"
+    },
+    {
+      "id": "368bf8e2dc907aaa6d",
+      "category": "urban",
+      "title": "비산먼지 억제조치도 없이 작업…경기도, 3기 신도시 등 대형공사장 불법행위 적발 - 경기도뉴스포털",
+      "date": "2026-12-15",
+      "source": "공식 도메인 탐색 · gg.go.kr",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQZ1o5Q1pZSTEzNXRKRWV1aUg5X1BiaTNIY3lXeWVRNDBOamk5bFV3SHlrS3p3YU8tdzg2SUZwN0JicFExNnktNXJYb3JlTFZ2TDRmVk9ya0VUOGowd0hWNTF4UUpqN2poUkNhT1BmZFN6czBWTEdhcVFJeG5ZZVM0b0xBQXg?oc=5",
+      "stage_hint": "단계 미확인 (원문 확인 필요)",
+      "change_hint": false,
+      "region": "",
+      "metro": "경기",
+      "scope": "경기 전체·지역 미특정",
+      "region_exact": false,
+      "first_seen": "2026-12-16"
+    },
     {
       "id": "5f093627fc33b8c46c",
       "category": "urban",
@@ -240,6 +270,21 @@
       "scope": "경기 전체·지역 미특정",
       "region_exact": false,
       "first_seen": "2026-12-12"
+    },
+    {
+      "id": "35bd493988a0a2b0e1",
+      "category": "urban",
+      "title": "[경기 주택정책 브리프 ③] 3기 신도시, 주택 공급만큼 기반시설 확충 시급 - 경기도뉴스포털",
+      "date": "2026-12-11",
+      "source": "공식 도메인 탐색 · gg.go.kr",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPWnVyMndEY2Z2VElHVTFEMVFzcmp0M29yZExhOFdqbVloaUQta2lCb01qWXQzVjJCeHRUZVl2ZHh4d0tNaTdpNjdlSlBCLXlvMGlmdlRnNlJHYklENURsVUo1aF9fM1FuM3cyLW1rVWRFZFZIdThVNERRdkx6Zm1XcF9JdTdKblBUZC1XWA?oc=5",
+      "stage_hint": "단계 미확인 (원문 확인 필요)",
+      "change_hint": false,
+      "region": "",
+      "metro": "경기",
+      "scope": "경기 전체·지역 미특정",
+      "region_exact": false,
+      "first_seen": "2026-12-16"
     },
     {
       "id": "24e6675bd979a6c349",
@@ -1755,6 +1800,21 @@
       "scope": "경기 전체·지역 미특정",
       "region_exact": false,
       "first_seen": "2026-11-24"
+    },
+    {
+      "id": "c8905bc69dee24ce82",
+      "category": "rail",
+      "title": "서울지방철도특별사법경찰대 - 국토교통부",
+      "date": "2026-11-23",
+      "source": "공식 도메인 탐색 · molit.go.kr",
+      "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxOcnhwRjJnMXF3SnlYNWxqQ2tVcDlrblRPNTZpaEFRRzctMWl1cWRtdFFMWlI2czl0Q0tlOUJQOFpIWWFRSXRvTXNfV2doNTVzZzhZSzkxRTU4ZV9QZjFkTC0wTVgyNG40SlBIYUk1akV4NnczcEJzV01aeHRRaDFoMUZydW9IMi1TMVNHdnZMUUw2SlNiUmg3NGtra05iVllqbU10YkpIUU5naXk3NllEa1RmNUpPYWJJb0JDWVBTcFFWNVVxVk0xWU4yM1ZwZHNWUGZxN05oWElKRjh0bVNtMFIzelBKMDVnWGk4ZTlfcU4wWjZyYmY2MW4xaHRDSkFJc01ZbkdHUjJQR3FWN29RVFlaOEN5c2JSd0NFeGFnd19CTU5jbER4LUxueUpMdw?oc=5",
+      "stage_hint": "단계 미확인 (원문 확인 필요)",
+      "change_hint": false,
+      "region": "",
+      "metro": "서울",
+      "scope": "서울 전체·지역 미특정",
+      "region_exact": false,
+      "first_seen": "2026-12-16"
     },
     {
       "id": "b797ecec84b17dfa02",
