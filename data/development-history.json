@@ -1,6 +1,51 @@
 {
-  "updated_at": "2026-12-16",
+  "updated_at": "2026-12-17",
   "events": [
+    {
+      "id": "967686db153a708c3f",
+      "category": "renewal",
+      "title": "재개발사업 입안제안 동의서 연번부여에 따른 대상구역 공개[(가칭)병방 1구역] - 인천광역시 추정분담금 정보시스템 - 인천광역시 추정분담금 정보시스템",
+      "date": "2026-12-16",
+      "source": "공식 도메인 탐색 · incheon.go.kr",
+      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPZS1SLVhkeUo4WjVnMjd2Mkw1c2JLWm9pZ210QmJSdXFwb1piR0o2SHFWQk5RX1JPSlhTakFfQ3VWUHR4eERmbmFlWENtV2tDTTZIOFNtZFdHMjcxdnkwOC1VZGxLeFZ2dDZudjNBdDVMR3JKSjQ0Vll2M1BlYVFXRklKSXFHTVpURkx3d1VzMGdXUFB2MS1IWDl5b0ZRQ1JBeFE3NzJxd2VEUGZrX29TNUFTVHV4MHV5V3ZSclFRT1FDTUVmd1FaMVVNcHVNWTZzQ0RhaFhIYUprY1R4MFphY2pLQTI4ZzN4cWo5Vm92dm9pSUZwSGpFaW12R0xIWjl4dTlkV2ZtOHU?oc=5",
+      "stage_hint": "단계 미확인 (원문 확인 필요)",
+      "change_hint": false,
+      "region": "",
+      "metro": "인천",
+      "scope": "인천 전체·지역 미특정",
+      "region_exact": false,
+      "first_seen": "2026-12-17"
+    },
+    {
+      "id": "3d094bb995e82aa8cf",
+      "category": "renewal",
+      "title": "공릉동 240-143 일원 소규모재건축정비사업 - 정비사업 정보몽땅",
+      "date": "2026-12-16",
+      "source": "공식 도메인 탐색 · seoul.go.kr",
+      "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxPUHdMWjY1ZFFKVmJURUJTLXJUazQ1X0ZBY3ZRWFBiX0tZM3VYbUg0RmlSU0JTckVXNnI1Yk5fVFlPelhuV3FwZktVM1JxSndkcFViX3drbXE3eEpwYlZmaHVPSU9nektrdmppT0R4TnFlTTlYbkRJVG1sOWdRZzVYTmxkV1d4NHpQR3BFWFc1U28wT0NTMk5hVTI2ekh3YmpUMWhHOHpOSEdRN1pDbmJDeFBYY1JyVUFKalRyV2RUTjlsaVhsWHBqNzNNdlgxb3RlemtIQ1Zjd2hJWnhiRUlCd0U0NTF3d0Nwa1ZYeENmalQxTUFIRjUzRGhwYUY4SVB5SFhNNjZHNWl5Y2x2OFEtLVhNVVFxS0NRczl3T0VSS2pKT2owaFBzMHF3N2ZBWWlIdnl3SmZFSFMzc3Z1WHc?oc=5",
+      "stage_hint": "단계 미확인 (원문 확인 필요)",
+      "change_hint": false,
+      "region": "",
+      "metro": "",
+      "scope": "지역 미특정·노선 전체 가능",
+      "region_exact": false,
+      "first_seen": "2026-12-17"
+    },
+    {
+      "id": "083c70c919d7b9d08e",
+      "category": "renewal",
+      "title": "인천시, 노후계획도시 정비사업 총괄계획가(MP) 내년 1월부터 운영 - 인천광역시",
+      "date": "2026-12-16",
+      "source": "공식 도메인 탐색 · incheon.go.kr",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQR2ZGNzZMX2VNcWJQa3RXa3lkdlBUVUxKb3BDN05Pc2JyWmpSMWFTZ2Q1dGtlNnVSTnJUakxraHdRcFZzanB1NXo0cnFLMEphRUs3QUNteGNZZmhVTjhvRW1pVHBMbFBXdVdTRjVxS09nR3Vjc05jQWZLdWx0cnlpQ24wSzF3YzlOOHRCUQ?oc=5",
+      "stage_hint": "단계 미확인 (원문 확인 필요)",
+      "change_hint": false,
+      "region": "",
+      "metro": "인천",
+      "scope": "인천 전체·지역 미특정",
+      "region_exact": false,
+      "first_seen": "2026-12-17"
+    },
     {
       "id": "fc57679fa9273c42d9",
       "category": "rail",
@@ -17,6 +62,36 @@
       "first_seen": "2026-12-16"
     },
     {
+      "id": "4e417b8b8885053913",
+      "category": "rail",
+      "title": "홈>열린마당>민관정 협의체 | 도시철도건설본부 - 인천광역시",
+      "date": "2026-12-15",
+      "source": "공식 도메인 탐색 · incheon.go.kr",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1IWFhOV2xDLU02NTFqRmVCWmRiMVVUMHpNU0FPZFdYUW1mMmh5MXpvclk1MHRrOXRuN3NWVGpkRzhCNWMtbm01c3VVc3NZYUZtU3FsOFpTUVRKVzQ3UFNCQg?oc=5",
+      "stage_hint": "단계 미확인 (원문 확인 필요)",
+      "change_hint": false,
+      "region": "",
+      "metro": "인천",
+      "scope": "인천 전체·지역 미특정",
+      "region_exact": false,
+      "first_seen": "2026-12-17"
+    },
+    {
+      "id": "4398730ef921d38e43",
+      "category": "renewal",
+      "title": "소형주택 공급 시 공원·녹지 기준 완화, 방화·방풍시설 등 방재시설 매입 절차 간소화 등 정비사업 지원 강화 - 국토교통부",
+      "date": "2026-12-15",
+      "source": "뉴스 검색 · molit.go.kr",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9rU2ZJX25RTURQelJtWmV4YXJ2Rmc0RnBCNkN6N3Q5R2cxSUxGX3BXZ2Q0QXJjb3FGNS1hUm1TRlE5TENYRFo5S3ZLN1hOc1phREh4bnBkWXlNTmdnS1RvZXJEWXdNdVJtcGYxY3g1ejY3Q0JpN3dJ?oc=5",
+      "stage_hint": "단계 미확인 (원문 확인 필요)",
+      "change_hint": false,
+      "region": "",
+      "metro": "",
+      "scope": "지역 미특정·노선 전체 가능",
+      "region_exact": false,
+      "first_seen": "2026-12-17"
+    },
+    {
       "id": "368bf8e2dc907aaa6d",
       "category": "urban",
       "title": "비산먼지 억제조치도 없이 작업…경기도, 3기 신도시 등 대형공사장 불법행위 적발 - 경기도뉴스포털",
@@ -30,6 +105,36 @@
       "scope": "경기 전체·지역 미특정",
       "region_exact": false,
       "first_seen": "2026-12-16"
+    },
+    {
+      "id": "3642a2ffe528eaf510",
+      "category": "renewal",
+      "title": "2026년 제10회 정비사업 통합심의위원회 개최 결과 공개 - 인천광역시 추정분담금 정보시스템 - 인천광역시 추정분담금 정보시스템",
+      "date": "2026-12-15",
+      "source": "공식 도메인 탐색 · incheon.go.kr",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQWmhpTHJ3c1ZfZzNMME9zd3hiZTFKa0xFTGhRaEREV25rS1hTMU5xZUw4aS1LWFhBVFpGd0J6QnMzdldXMVljTVFQM3BzSHQ3SkF3SmwwbjdiZE1Vb0lKWmRTRUlfcHpUWkh4YS05X2N6ZEFDMkhHOXk4WTZ1S3dyaXFHbkFyNi1Zck8ycjZxSWFoTjN0YUM3aDRwdUUzakpvcDMwREhDVnlMTHlzU3B4djVab3UwUUpDNTByRmJ4cGpSUVYt?oc=5",
+      "stage_hint": "단계 미확인 (원문 확인 필요)",
+      "change_hint": false,
+      "region": "",
+      "metro": "인천",
+      "scope": "인천 전체·지역 미특정",
+      "region_exact": false,
+      "first_seen": "2026-12-17"
+    },
+    {
+      "id": "105a526f04d84c7b41",
+      "category": "rail",
+      "title": "인천시, 제5차 국가철도망 계획에 ‘5대 핵심 철도망’반영 총력전 - 인천광역시",
+      "date": "2026-12-15",
+      "source": "공식 도메인 탐색 · incheon.go.kr",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBJR1RZU0JsX3loR0hsOFRPaG80bDJBNHVHY0dJN2wyYkY1UXhZVllYai1QMDNCMWx3OVBrNS1WVlRjSXFtZ3FEeFR5Mk9rZFE3cXRhaTVRbUg4dThOTXN3emZJZUhsZWtYc0k2OUtFUFZWLXVacEE?oc=5",
+      "stage_hint": "단계 미확인 (원문 확인 필요)",
+      "change_hint": false,
+      "region": "",
+      "metro": "인천",
+      "scope": "인천 전체·지역 미특정",
+      "region_exact": false,
+      "first_seen": "2026-12-17"
     },
     {
       "id": "5f093627fc33b8c46c",
@@ -285,6 +390,21 @@
       "scope": "경기 전체·지역 미특정",
       "region_exact": false,
       "first_seen": "2026-12-16"
+    },
+    {
+      "id": "5f6e9eea24edb3a5a2",
+      "category": "renewal",
+      "title": "인천항 내항 1·8부두 재개발사업 착공식 안내 - 인천광역시",
+      "date": "2026-12-10",
+      "source": "공식 도메인 탐색 · incheon.go.kr",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9uZHg0ckZJX0xnZjRkdVJpN2htRVg2UHI3QUEyWmp1bVRrd0I1QWI1SjkyV2hIaTZ6UTJIYlNDUVA4V2hTNG5KZ1FxZ1FRa2Q1M1U4Sjd6OXA0ZzRBcUFhdzluSWRYRTRJcGVNXzk0S3c?oc=5",
+      "stage_hint": "제목에 '착공·공사' 관련 표현",
+      "change_hint": false,
+      "region": "",
+      "metro": "인천",
+      "scope": "인천 전체·지역 미특정",
+      "region_exact": false,
+      "first_seen": "2026-12-17"
     },
     {
       "id": "24e6675bd979a6c349",
