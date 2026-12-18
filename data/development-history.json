@@ -1,6 +1,51 @@
 {
-  "updated_at": "2026-12-17",
+  "updated_at": "2026-12-18",
   "events": [
+    {
+      "id": "7ce46d446572b4a4ab",
+      "category": "rail",
+      "title": "3종 철도건널목이 무엇인가요? - KOREA NATIONAL RAILWAY",
+      "date": "2026-12-17",
+      "source": "공식 도메인 탐색 · kr.or.kr",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1jNlZyRi1WdnhZU0FldVoyR3FjRnpWNHBPdGR4R1p3d3NTbXNsWl92aXdGclhJb04xeXZjQUxUYUpzNVhjWWRWLVJkaWM0U005NC04TXFBVW9uSWdTTnNxSWJGWGp4d3lyVFpHUjliUlB0ZzhZeWtPVFpTcmxvdw?oc=5",
+      "stage_hint": "단계 미확인 (원문 확인 필요)",
+      "change_hint": false,
+      "region": "",
+      "metro": "",
+      "scope": "지역 미특정·노선 전체 가능",
+      "region_exact": false,
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "6d026590f000dbb307",
+      "category": "rail",
+      "title": "(상세) - [보도] 국가철도공단, 고속철도 열차제어시스템 개량 위한 기술검증 추진 - 국가철도공단",
+      "date": "2026-12-17",
+      "source": "공식 도메인 탐색 · kr.or.kr",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBYak03NVZmbFY2N25BTFZzaGtfYkUycll1SjZpV05fOHVCZWxTcUpGTW9TNVVLNDU3aFNTOVFnQzdOUlY4NC13cXhEYUI4QS04NG4xOEhjdUlkTlRnX0ZMc1NBemZ6OFE0TFR0dTU5amItMVJC?oc=5",
+      "stage_hint": "단계 미확인 (원문 확인 필요)",
+      "change_hint": false,
+      "region": "",
+      "metro": "",
+      "scope": "지역 미특정·노선 전체 가능",
+      "region_exact": false,
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "4f12a1eb7bc9be137c",
+      "category": "renewal",
+      "title": "상도 주택재개발정비사업조합(상도 214) - 정비사업 정보몽땅",
+      "date": "2026-12-17",
+      "source": "뉴스 검색 · seoul.go.kr",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE52Z1JXbndxc0QtdmJVRS1FR3ktNGtKTnpQNE9TVUF3aHo4VlVZelppMDdxTGF0NXp0MW5iUEd1TTFaTnFJN1QxbWwxbnR2V3owYlJtRkR1MEZOeEdCRGE4aXhES2MweDNNZnEw?oc=5",
+      "stage_hint": "단계 미확인 (원문 확인 필요)",
+      "change_hint": false,
+      "region": "",
+      "metro": "",
+      "scope": "지역 미특정·노선 전체 가능",
+      "region_exact": false,
+      "first_seen": "2026-12-18"
+    },
     {
       "id": "967686db153a708c3f",
       "category": "renewal",
@@ -15,6 +60,36 @@
       "scope": "인천 전체·지역 미특정",
       "region_exact": false,
       "first_seen": "2026-12-17"
+    },
+    {
+      "id": "839cd5368ff62534d7",
+      "category": "rail",
+      "title": "도시철도 정거장 건축공사 과정의 이해 개정판 - 인천광역시 ebook",
+      "date": "2026-12-16",
+      "source": "공식 도메인 탐색 · incheon.go.kr",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNa3NyYVJGUk1qQnVhRTcyQmNCckVZeXZ1eUNBLVhMVTN2UnhaNzBEbVlvakVfWHR1MEJJS3ZvdDlPRzF0NmRNNWRLOHZBNWNaUlVOdGQ2X1lzTndHcHl2bEc5REJkbUFzVFpuaE9OUmNhMlpKRk5Ea1ZRaTdIWENKOFpyQ3hrUDlmZnpMUGI1WDJPWjUxZjVaVWhyRUtSdGc3Q3lYOWFhM3pXaHJUOExrLV9MOVU?oc=5",
+      "stage_hint": "단계 미확인 (원문 확인 필요)",
+      "change_hint": false,
+      "region": "",
+      "metro": "인천",
+      "scope": "인천 전체·지역 미특정",
+      "region_exact": false,
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "831d0cb74c3489b942",
+      "category": "rail",
+      "title": "포천시, 철도건설기금 운용심의위원 위촉 - 경기도뉴스포털",
+      "date": "2026-12-16",
+      "source": "공식 도메인 탐색 · gg.go.kr",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNQnRVS0Y5MFRma3hiay1rcTg2VXJEV2pZMWpfVl9UTm15WWRjWVlMTkVKLUNVZXlPTnkwNUJLVHZkVTdzbE5wVENFbTBEbi1kT0E0dUpIeWJQTzVpYVpMN2hnQTZRSFFKeE1IQUZDX19lWm9zdXh2bFRsT2ViTkdLQlA0Y29EZw?oc=5",
+      "stage_hint": "단계 미확인 (원문 확인 필요)",
+      "change_hint": false,
+      "region": "경기 포천시",
+      "metro": "경기",
+      "scope": "경기 포천시",
+      "region_exact": true,
+      "first_seen": "2026-12-18"
     },
     {
       "id": "3d094bb995e82aa8cf",
@@ -1307,6 +1382,21 @@
       "first_seen": "2026-12-05"
     },
     {
+      "id": "edfb861e414cf870ab",
+      "category": "renewal",
+      "title": "홍제4 주택정비형 재개발 정비구역 - 정비사업 정보몽땅",
+      "date": "2026-12-02",
+      "source": "공식 도메인 탐색 · seoul.go.kr",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPcW43blMwbHFTNjdVSUxuNEtVUFNhUVo4azI2eGhHN21Id0RGbzJnLVdKVXZYa2R6RlVIQkNnYndtWkdPQkRhYVZLcmFiWHJWZ2pyUHdYS3BOVk1RdUJ2UDI1MWZ5MDFsUjh0NTdVYmhGSVJXdU51QXc5d09ZV1FyblE4VkZQaEFnaWFvRFlQLVIwOHA2Q3RZclQyYkpWNzIzWlU3Mi1KMFdtaTNWbkU5Mk5Ddjdydw?oc=5",
+      "stage_hint": "단계 미확인 (원문 확인 필요)",
+      "change_hint": false,
+      "region": "",
+      "metro": "",
+      "scope": "지역 미특정·노선 전체 가능",
+      "region_exact": false,
+      "first_seen": "2026-12-18"
+    },
+    {
       "id": "aa7711cb7d2e0e9c89",
       "category": "rail",
       "title": "홈>열린마당>질문과답변(이전게시판) | 도시철도건설본부 - 인천광역시",
@@ -1545,6 +1635,21 @@
       "scope": "지역 미특정·노선 전체 가능",
       "region_exact": false,
       "first_seen": "2026-12-02"
+    },
+    {
+      "id": "16fc3cd30131982ab0",
+      "category": "rail",
+      "title": "(기획) 검단 중심 철도망 확충 … 인천 서북부 교통환경 바뀐다. - 인천광역시",
+      "date": "2026-11-27",
+      "source": "공식 도메인 탐색 · incheon.go.kr",
+      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQZWJpRk5pYndDdnJYUTBOSkp1MjVBdEdINTYxazV6MFhzbTJUSk5lUXdQUTEtdTBEeFlaYVYtZmw0OG9WTDlhc2lhaGtKV2lSbGVWRkJNUnlzbm12Q0dobEFxd3dTZXhSM05ta1hPblFpU1liTjlvdllkZmFHUVRwLXlYWlJhRGZWMTFqQVpXT19FUnhPS1dpWnFzTDdTUWVUdjV6VFdadzBZRFRMRUpYcE5VWktfOTU4UWxjSV91ZmpUWmhncVQ0R0xyY3A5dWRiR0Jyck1WRFJWWHpJbXBsVnQ3bzBkaFBjbU1wYXR1SGwySzJ4MDVWZFFXQ3p0RHVVLTdmSHJ3?oc=5",
+      "stage_hint": "단계 미확인 (원문 확인 필요)",
+      "change_hint": false,
+      "region": "",
+      "metro": "인천",
+      "scope": "인천 전체·지역 미특정",
+      "region_exact": false,
+      "first_seen": "2026-12-18"
     },
     {
       "id": "0e37b4d9d61704b5ab",
