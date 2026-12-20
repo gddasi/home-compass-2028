@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19",
+  "updated_at": "2026-12-20",
   "events": [
     {
       "id": "f58abfcf2c13798554",
@@ -15,6 +15,36 @@
       "scope": "인천 전체·지역 미특정",
       "region_exact": false,
       "first_seen": "2026-12-19"
+    },
+    {
+      "id": "e5a722c9ffc3be9e7f",
+      "category": "renewal",
+      "title": "정비사업의 임대주택 및 주택규모별 건설비율 행정규칙(훈령·예규·고시) 상세보기 - 국토교통부",
+      "date": "2026-12-18",
+      "source": "뉴스 검색 · molit.go.kr",
+      "url": "https://news.google.com/rss/articles/CBMiggNBVV95cUxOdERfTGxucm9nUGI4bHA3Nl9NLTZXU3dRUDgySVc0Ulp5OTZuTlpsTG9QZFh3dG5QUlVCb2VVZ3M3RGxfYUo0R2RxZVZqMWZqREtoemNiMWFSZ2o1VEZXNXJsN3hwWDBpdF9oUkZtYmdEQTJkZWpKcTN6WTdDQkNXRWt4cExaZXowVjZOUHBGQUNVTm1iWDlucE16VDBsU0VCX29VWUFJVy1kblN2ajdaeGRtamtHYlUwcG52SjdaSU42ZmtzdE9XNjBoa3kyUzExQk1EYnh1c3N4NUk2NzlERGFhMktuNUdSYWRnM2lOekhKWEpMYkRPVjdCanZOaGQ3RHh3QmVaaDluc19oM1p6cjR4a2FZMTNqaWlJVXZJVF9manl3WmlPN2tRdldMV0VhRzBBS0pJeEZWdGg5QWJDRjd0a1MyN1ZEUEVrOWlCOHNaY3FsYTJTLUV4MlFUVFB0M0ZDR0p2MERrWkpaT04wckt0SlgtZGp6WXpLcTBjc29ZZw?oc=5",
+      "stage_hint": "단계 미확인 (원문 확인 필요)",
+      "change_hint": false,
+      "region": "",
+      "metro": "",
+      "scope": "지역 미특정·노선 전체 가능",
+      "region_exact": false,
+      "first_seen": "2026-12-20"
+    },
+    {
+      "id": "9378db56d15114bd86",
+      "category": "renewal",
+      "title": "광주시, ‘도시재생 및 소규모주택정비사업 설명회’ 개최 - 경기도뉴스포털",
+      "date": "2026-12-18",
+      "source": "공식 도메인 탐색 · gg.go.kr",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOaHV6Z2p6bHVuVGtVMFBBNU0xem8xVDUtaU5ORTFLSEdaZ0hFOXVjdWFlNl95NnBNTW9yTjVrX0tLMzcwLU9Rc05qVUV3cUU3U0o0QUdtOTZ6OW1hVC04QkhOMUJ6X3NJSDZ3cWQzVlE2OF9KOXRiV015NU1UakZ4SDMwM1Y?oc=5",
+      "stage_hint": "제목에 '계획·심의' 관련 표현",
+      "change_hint": false,
+      "region": "경기 광주시",
+      "metro": "경기",
+      "scope": "경기 광주시",
+      "region_exact": true,
+      "first_seen": "2026-12-20"
     },
     {
       "id": "8ddff1092377f346eb",
@@ -47,6 +77,21 @@
       "first_seen": "2026-12-19"
     },
     {
+      "id": "4a635d6fff9ab31ec7",
+      "category": "rail",
+      "title": "경기도, 정부와 철도안전정보 공동활용. 별도 시스템 구축 예산 219억 절감 - 경기도뉴스포털",
+      "date": "2026-12-18",
+      "source": "공식 도메인 탐색 · gg.go.kr",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQS1VtUVdSWUE4Q2xtYWU5bHF0NEQ1a0kwb2lrU2MxZXFPdkMwMXpkelpzcWs5elQ3dVNJdnJlWUJhRE1iVzgxc3VoVjlhT1FYVmtBeFFMUGI3dTRpQzRvUEtZTDJfVXFZQ2U2VllMVS03V2FvMi1rX0h5Rm5rdUlKZXA1V0cxaWk2cy1JQnF4OHY5cTl6MXo5alRZamE4TXVyTFViSVlaMC1WSXk1NHpwOWtlTkpNd0FleVIzUkthNzY5cnZ4UFB0d3pnNWNBYVVJMGVmNTdwdjc?oc=5",
+      "stage_hint": "단계 미확인 (원문 확인 필요)",
+      "change_hint": false,
+      "region": "",
+      "metro": "경기",
+      "scope": "경기 전체·지역 미특정",
+      "region_exact": false,
+      "first_seen": "2026-12-20"
+    },
+    {
       "id": "2f258b84aa155ad99e",
       "category": "rail",
       "title": "국가철도공단 - 국가철도공단",
@@ -60,6 +105,21 @@
       "scope": "지역 미특정·노선 전체 가능",
       "region_exact": false,
       "first_seen": "2026-12-19"
+    },
+    {
+      "id": "292e7496f21f6ab8f2",
+      "category": "renewal",
+      "title": "소규모정비사업 > 모아타운 - 서울도시공간포털",
+      "date": "2026-12-18",
+      "source": "공식 도메인 탐색 · seoul.go.kr",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOcWtnNllmWGJ2MnZFVjUwb3dDRU85eW51Z3dwZTBOa3VuMTVkZ0pfellzY3BPUHZRdjRSNjdPYlkzWWVPOW5XTDN1c0FHbXRpUTE4UE9STWRWcENWVjhQR0NxcHBDMzFweW9ZMDZSVWZJQzA1aUo4MXg3WlFLWDlFZFZlZkkycTFrNldVNk1CUmI?oc=5",
+      "stage_hint": "단계 미확인 (원문 확인 필요)",
+      "change_hint": false,
+      "region": "",
+      "metro": "서울",
+      "scope": "서울 전체·지역 미특정",
+      "region_exact": false,
+      "first_seen": "2026-12-20"
     },
     {
       "id": "250797de0837ac9cf3",
@@ -242,6 +302,21 @@
       "first_seen": "2026-12-18"
     },
     {
+      "id": "cf9d63b8e10672df7e",
+      "category": "rail",
+      "title": "국가철도공단 - 국가철도공단",
+      "date": "2026-12-16",
+      "source": "공식 도메인 탐색 · kr.or.kr",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNRy1nd3pGTFdaaXoyMHBFY21WQjdFT0JYZDFfRHNYREFzRWg4MW92dWtCMlRtcnZIazBqcnduMlVRVWhkcEtsenFnT0tuNUYxRHppVjdEYkc1TElWcUJ4Y0Z2bjREMTVjLTJJNndtSnUwQmlsSkFIbjRoNDg3bXZOQ2JQZjk?oc=5",
+      "stage_hint": "단계 미확인 (원문 확인 필요)",
+      "change_hint": false,
+      "region": "",
+      "metro": "",
+      "scope": "지역 미특정·노선 전체 가능",
+      "region_exact": false,
+      "first_seen": "2026-12-20"
+    },
+    {
       "id": "967686db153a708c3f",
       "category": "renewal",
       "title": "재개발사업 입안제안 동의서 연번부여에 따른 대상구역 공개[(가칭)병방 1구역] - 인천광역시 추정분담금 정보시스템 - 인천광역시 추정분담금 정보시스템",
@@ -300,6 +375,36 @@
       "scope": "지역 미특정·노선 전체 가능",
       "region_exact": false,
       "first_seen": "2026-12-17"
+    },
+    {
+      "id": "3c0d4f85f888abf3db",
+      "category": "renewal",
+      "title": "방송출연 - 재개발 재건축 관련 - 온라인 시장실",
+      "date": "2026-12-16",
+      "source": "공식 도메인 탐색 · seoul.go.kr",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOZFdNdjA2TEZNblh0QlRpaFhqWU5icm1ONGNLcW1hV2RYWHJwMjRfOWloaUZSUDJKWE9NREx1ajFqanRfcjVZbWpYaDRKdEZnR1V0ckZOZnNBSU1ERENxbkwxMEVoZkxaSVpDT1M4a09aMFRQVUJBWHNyLWRwUktuSzdOaw?oc=5",
+      "stage_hint": "단계 미확인 (원문 확인 필요)",
+      "change_hint": false,
+      "region": "",
+      "metro": "",
+      "scope": "지역 미특정·노선 전체 가능",
+      "region_exact": false,
+      "first_seen": "2026-12-20"
+    },
+    {
+      "id": "16e647fe42946f2530",
+      "category": "rail",
+      "title": "국가철도공단 - 국가철도공단",
+      "date": "2026-12-16",
+      "source": "공식 도메인 탐색 · kr.or.kr",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQT0FEZzc2bTBSbktMNkU4Sjg0bmNacXJHcHExcVJCazlLOTZKYTBqNzNfcGZPT0JscFZwcHZaMENqak1kaEdsNmN1RVk2blMwTUpmbTVGS3NhTFRYWGlnbHR6ZlZuWkg2UXEyWHFGWnltOU9Nd0xGZGhxR1BXUWFCdkNINVg?oc=5",
+      "stage_hint": "단계 미확인 (원문 확인 필요)",
+      "change_hint": false,
+      "region": "",
+      "metro": "",
+      "scope": "지역 미특정·노선 전체 가능",
+      "region_exact": false,
+      "first_seen": "2026-12-20"
     },
     {
       "id": "083c70c919d7b9d08e",
@@ -1547,6 +1652,21 @@
       "first_seen": "2026-12-05"
     },
     {
+      "id": "bb7bce3b4575db9eaa",
+      "category": "renewal",
+      "title": "22일부터 「소규모주택정비법」 하위법령 개정안 입법예고 - 국토교통부",
+      "date": "2026-12-03",
+      "source": "뉴스 검색 · molit.go.kr",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5nczZjbzRPVS1OZUxJb3VISEU0RnB4SUVqc3BNM0ZUTHE1cE00QVRQM3c5eDJXbkp3Uzl1cTlQa0ZYdDc1UVJ5bEx5MEpnMnlYYnMtSzVKVUVlNUxXbHdqb25uOEZNdHRtYnBTVDY3MHhweXM?oc=5",
+      "stage_hint": "단계 미확인 (원문 확인 필요)",
+      "change_hint": false,
+      "region": "",
+      "metro": "",
+      "scope": "지역 미특정·노선 전체 가능",
+      "region_exact": false,
+      "first_seen": "2026-12-20"
+    },
+    {
       "id": "6761d86eeb152df1e4",
       "category": "rail",
       "title": "도시철도 정거장 건축공사 과정의 이해 개정판 - 인천광역시 ebook",
@@ -1905,6 +2025,21 @@
       "scope": "인천 전체·지역 미특정",
       "region_exact": false,
       "first_seen": "2026-11-28"
+    },
+    {
+      "id": "d96063617012442cf7",
+      "category": "rail",
+      "title": "(상세) - [보도] 충청본부, 충청권 철도 재해예방 공사 본격 착수 - 국가철도공단",
+      "date": "2026-11-26",
+      "source": "공식 도메인 탐색 · kr.or.kr",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1WdHlSQ2Z6TFJia3RwdVl2VEswRHdzY1A1SHU1RTZ5aWFYVGQtcHF1TENHcE5YRGtSVWpTMXRFejBzN0tkanA2SlF5T29MY3Jqb3NMQkZnRjkyZ1o5dVJqdFEzamJKX0I4S1IyLVpKTQ?oc=5",
+      "stage_hint": "단계 미확인 (원문 확인 필요)",
+      "change_hint": false,
+      "region": "",
+      "metro": "",
+      "scope": "지역 미특정·노선 전체 가능",
+      "region_exact": false,
+      "first_seen": "2026-12-20"
     },
     {
       "id": "d844b263581b811114",
