@@ -1,6 +1,36 @@
 {
-  "updated_at": "2026-12-21",
+  "updated_at": "2026-12-22",
   "events": [
+    {
+      "id": "5c304b9861829b0cca",
+      "category": "rail",
+      "title": "경기도, 29일 GTX와 경기남부광역철도 등 국가철도망 사업 도민설명회 개최 - 경기도뉴스포털",
+      "date": "2026-12-22",
+      "source": "공식 도메인 탐색 · gg.go.kr",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNbThWcUVNWG9xLTh5aFlFSjI5RmdZVXp3dF9mUXI0VVdpREtYOTVHUmxWbmFqcWFpYWFxTTV4SjQ3YTFuT0Z0VnV6NkdlQjF3cFlqNUdweUNITDBaMndDWnJQWGNqbjBfZzRZU0JWcGEzLXRnNm5MMnFMampqcDVMN1FULWM?oc=5",
+      "stage_hint": "제목에 '계획·심의' 관련 표현",
+      "change_hint": false,
+      "region": "",
+      "metro": "경기",
+      "scope": "경기 전체·지역 미특정",
+      "region_exact": false,
+      "first_seen": "2026-12-22"
+    },
+    {
+      "id": "3a968901ad72ca9309",
+      "category": "urban",
+      "title": "김포 고촌아라신도시 반대청원 - 경기도청원",
+      "date": "2026-12-21",
+      "source": "공식 도메인 탐색 · gg.go.kr",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBHN0V4ZlN5RkVuVk5Tcy1wblk3OHNwcmdhMENzckVyMzRLTHFYMGJvdUNlZ3RMN2xzcU9YeFlLdTRhU3h6YUc5dk5MelBvQ0xRdVZsaW1WV2RYdGNQUW41OEQ2NEg?oc=5",
+      "stage_hint": "단계 미확인 (원문 확인 필요)",
+      "change_hint": false,
+      "region": "",
+      "metro": "경기",
+      "scope": "경기 전체·지역 미특정",
+      "region_exact": false,
+      "first_seen": "2026-12-22"
+    },
     {
       "id": "39c075f788ecf34582",
       "category": "rail",
@@ -15,6 +45,21 @@
       "scope": "서울 전체·지역 미특정",
       "region_exact": false,
       "first_seen": "2026-12-21"
+    },
+    {
+      "id": "10c846366fff4b37ba",
+      "category": "renewal",
+      "title": "산본 13구역 예비사업시행자(LH) 지정, 후속 정비사업 추진 첫걸음 - 경기도뉴스포털",
+      "date": "2026-12-21",
+      "source": "공식 도메인 탐색 · gg.go.kr",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOcWVkanVuOEtlWUZOZUl6Vmk1SnNodnJTN01fNTByb0JEQ3hncHVkejFVVnRpM2s3OGtXaXB3akFxUmZUNEZxUWZmYkFIVWRsOFdrSkU2a0pjbHhkQ1pNeEJYbXdUR090d1dvTWp0SkVDSk5ITUVuR21lczlYaVRhcEllSGtBUQ?oc=5",
+      "stage_hint": "단계 미확인 (원문 확인 필요)",
+      "change_hint": false,
+      "region": "",
+      "metro": "경기",
+      "scope": "경기 전체·지역 미특정",
+      "region_exact": false,
+      "first_seen": "2026-12-22"
     },
     {
       "id": "fb49117eacce6f88d0",
@@ -62,6 +107,21 @@
       "first_seen": "2026-12-21"
     },
     {
+      "id": "c234e08a43741cb755",
+      "category": "rail",
+      "title": "국가철도공단 - 국가철도공단",
+      "date": "2026-12-20",
+      "source": "공식 도메인 탐색 · kr.or.kr",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQZXpPdmVfMkVJaG9aT2NyUUw2VGZvcmJKMlg3eUxXLS1faUxiME1nVmVYekFUSTRNNEZtclZXSmZlRTk2dXNaNG9mYkFqdXlhVUplRmJ4aXpRTlN6cmVtbDYxUTdGLVAxM3pmS084bC1GcWZTNW5GcExQSkstc0tPLWRjWDk?oc=5",
+      "stage_hint": "단계 미확인 (원문 확인 필요)",
+      "change_hint": false,
+      "region": "",
+      "metro": "",
+      "scope": "지역 미특정·노선 전체 가능",
+      "region_exact": false,
+      "first_seen": "2026-12-22"
+    },
+    {
       "id": "4fd5e022ecb1a7776a",
       "category": "rail",
       "title": "공고명 사전규격공고(부산~양산~울산 광역철도 건설사업 재해영향성 검토) - 국토교통부",
@@ -90,6 +150,21 @@
       "scope": "지역 미특정·노선 전체 가능",
       "region_exact": false,
       "first_seen": "2026-12-21"
+    },
+    {
+      "id": "2f04bb1d55442b3a29",
+      "category": "urban",
+      "title": "수원호매실 보금자리주택지구 지구계획변경 승인 행정규칙(훈령·예규·고시) 상세보기 - 국토교통부",
+      "date": "2026-12-20",
+      "source": "뉴스 검색 · molit.go.kr",
+      "url": "https://news.google.com/rss/articles/CBMigANBVV95cUxNUVV6czQxLWx3ZzRRazkzeXVabkRMYWlwMHJWclo3SWxXankxTFVyWm1LbXk1UEQ0N1NLcGFBR1RYdHBacmgtUnFSTVc4dzNpNE9XZkQtNmtFN3BrVWtjc1YtMU9Iclk2UmFCSVBGclVZdmVqZHVTUVFsNFdBOHVONnpUUWowZ2loQUJCT19WanVleE5JN1J0R2J1MjAxUTVsalgweTQtcWRReFRqclBHTlltM3NwZzQ3MWx6VW4zWHEzMEpnNXBrQ3I1SlhXbFZWTmgxY0xlMnlnb0dqTV9JeTh6eV9YZGZFQ2NDSDZCOGtSYlVCaDFPTjV1Z25vVHJvOTJvWkpHLTdPZUJDNElKRzdEYmI3dDR0NklmOVhzOVczMWhHSVdrZXQ0Z3ljYzQtQVRab0FzYlhxSW56U3hLMmkzQ0NjOVd0UUdoSjFQai14aUJwUmhyOERQWENFOGkyQUh3OGxMQTg2Z0JEOGN2aTBQLWxGdDBPVHZkWTFzUHo?oc=5",
+      "stage_hint": "제목에 '지연·변경' 관련 표현",
+      "change_hint": true,
+      "region": "",
+      "metro": "",
+      "scope": "지역 미특정·노선 전체 가능",
+      "region_exact": false,
+      "first_seen": "2026-12-22"
     },
     {
       "id": "07ce2a471a91f0c673",
@@ -152,6 +227,21 @@
       "first_seen": "2026-12-20"
     },
     {
+      "id": "d350c7dbe1a1d2b807",
+      "category": "renewal",
+      "title": "[신속통합기획] 신속통합기획 매뉴얼(실무 이용자 영상 가이드) - 라이브서울",
+      "date": "2026-12-18",
+      "source": "공식 도메인 탐색 · seoul.go.kr",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE56U3lOWUQwSDVFRERIYVQ5ODlmcXN0UzNiMWJhZXJnVnNOYzhORHhIZUdqOUtWdkliWV9COElsQ3dMcWFKX3Q5Ujh5WkJlOThJdFRjd3F5bFkxdDAwYVl1WUlRdm1XT3Bz?oc=5",
+      "stage_hint": "단계 미확인 (원문 확인 필요)",
+      "change_hint": false,
+      "region": "",
+      "metro": "서울",
+      "scope": "서울 전체·지역 미특정",
+      "region_exact": false,
+      "first_seen": "2026-12-22"
+    },
+    {
       "id": "9378db56d15114bd86",
       "category": "renewal",
       "title": "광주시, ‘도시재생 및 소규모주택정비사업 설명회’ 개최 - 경기도뉴스포털",
@@ -195,6 +285,21 @@
       "scope": "인천 전체·지역 미특정",
       "region_exact": false,
       "first_seen": "2026-12-19"
+    },
+    {
+      "id": "6343918b5d83ba1136",
+      "category": "rail",
+      "title": "(상세) - [보도] 국가철도공단, 노사 공동 무료 ‘1:1 법률상담’ 운영 확대 - 국가철도공단",
+      "date": "2026-12-18",
+      "source": "공식 도메인 탐색 · kr.or.kr",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5CS2RJQVNzNUFNVV9VSGM2a3U2aHBiSnVGRUZLVkt6X29BWFZFMjhVTml1X3Q5SklyM2VETnlHMW5NWVNES0NGcGRrQkdneS1ocUs2ZnVmQjVGNjN6OVBud0E0SkdMcmJmcGNaNnV4Sk1BM1JYaEZwUExn?oc=5",
+      "stage_hint": "단계 미확인 (원문 확인 필요)",
+      "change_hint": false,
+      "region": "",
+      "metro": "",
+      "scope": "지역 미특정·노선 전체 가능",
+      "region_exact": false,
+      "first_seen": "2026-12-22"
     },
     {
       "id": "4a635d6fff9ab31ec7",
@@ -255,6 +360,21 @@
       "scope": "서울 전체·지역 미특정",
       "region_exact": false,
       "first_seen": "2026-12-20"
+    },
+    {
+      "id": "256c4d42f3fd511b60",
+      "category": "rail",
+      "title": "(상세) - [보도] 국가철도공단, 구리도시공사와 손잡고 철도정보 서비스 확대 - 국가철도공단",
+      "date": "2026-12-18",
+      "source": "공식 도메인 탐색 · kr.or.kr",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOaWxXVllVLVVaQkJES1FMUzVkSXBCOWZVTlNDU09QQl9qSW1CM1BTbEV0Tl92ZmE4YnhVVFh2RlVUTjhqRFR4Z1QwRk96Wkh0ZW13MjJOb2VkOVc0VHRPaGlRVC1qUldrOFo3NV9VcDdVS3VZUWdNMVlPLUttdFVKeXp6bGlJTk81N0lkbG1BbFhEakhuaEhTQzZxX044YXM?oc=5",
+      "stage_hint": "단계 미확인 (원문 확인 필요)",
+      "change_hint": false,
+      "region": "",
+      "metro": "",
+      "scope": "지역 미특정·노선 전체 가능",
+      "region_exact": false,
+      "first_seen": "2026-12-22"
     },
     {
       "id": "250797de0837ac9cf3",
