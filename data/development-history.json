@@ -1,6 +1,51 @@
 {
-  "updated_at": "2026-12-26",
+  "updated_at": "2026-12-27",
   "events": [
+    {
+      "id": "d421fc60fefa04de53",
+      "category": "rail",
+      "title": "포천시, 철도정책 세미나 개최 - 경기도뉴스포털",
+      "date": "2026-12-25",
+      "source": "공식 도메인 탐색 · gg.go.kr",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPdjg4UU41clpMNjR3WUI0bVlRQlg2VEw3SFlFWnRoTjFHeU00bG5JQTV2cVZpUUt1WFpHaVdMWm0yNWxpVjhnZVBSUk9TaDlxazNqN19BM25SU2tscUpEamxhUmlwNkNRNzFfV1RscVlHLVZ0TUZCaExBdDVsY1Vnd1dGMjQ?oc=5",
+      "stage_hint": "단계 미확인 (원문 확인 필요)",
+      "change_hint": false,
+      "region": "경기 포천시",
+      "metro": "경기",
+      "scope": "경기 포천시",
+      "region_exact": true,
+      "first_seen": "2026-12-27"
+    },
+    {
+      "id": "cb537b229a1dada017",
+      "category": "rail",
+      "title": "도시철도 정거장 건축공사 과정의 이해 - 인천광역시 ebook",
+      "date": "2026-12-25",
+      "source": "공식 도메인 탐색 · incheon.go.kr",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPMDVGajUxWVFmenBBMW1GbHNaYm5FRUIwRWpWXzh6T0JKVDNnSE9maTRmc0NMTkVLNFdZYXI4RkVuUUZNYTdyU0lXWlF1M051MzMwUjZuVVJGZ0t4bG5zNXpXNjdlZzIwZkRHUjFSLWplTmNqT0dOSm9KNnM2anR3bzAtQ1VlR2tGZ1MtNlNlZmNhNEV5VWNMMTA3X00wNFlUbnVZS2tWYkZLVGNsSW1VLVlUU3I?oc=5",
+      "stage_hint": "단계 미확인 (원문 확인 필요)",
+      "change_hint": false,
+      "region": "",
+      "metro": "인천",
+      "scope": "인천 전체·지역 미특정",
+      "region_exact": false,
+      "first_seen": "2026-12-27"
+    },
+    {
+      "id": "aef36170c27fa0257c",
+      "category": "rail",
+      "title": "도시철도 정거장 건축공사 과정의 이해 - 인천광역시 ebook",
+      "date": "2026-12-25",
+      "source": "공식 도메인 탐색 · incheon.go.kr",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOUVNCcW9KUHFNOGVLWG10MDU4WUxQOUg0R052N09YV0JTNzRWQ1hRNFJYeFEyUlNSM0wyQk5OT0dneWJsYnFNdHJBcXVZQzhUcFd2UUZvZ19hLWhrM3NVaEhiS3hHcUhsVWxWVF9JM0NHUnBnNDhqR09nSlBMMW53Q3FSMmJCU0M1ZzJmbzhaZnA4NkNNSW1aYWowZmZJZ2Q2QVBIRUZSbGtyQmlyNEx1amk1Qi0?oc=5",
+      "stage_hint": "단계 미확인 (원문 확인 필요)",
+      "change_hint": false,
+      "region": "",
+      "metro": "인천",
+      "scope": "인천 전체·지역 미특정",
+      "region_exact": false,
+      "first_seen": "2026-12-27"
+    },
     {
       "id": "d91fca08972d3a98fe",
       "category": "rail",
@@ -465,6 +510,21 @@
       "scope": "지역 미특정·노선 전체 가능",
       "region_exact": false,
       "first_seen": "2026-12-22"
+    },
+    {
+      "id": "6f2d9a5c9fd8928f6b",
+      "category": "renewal",
+      "title": "서울시, 신속통합기획 주택재개발 후보지 8곳 추가선정 > 보도자료 | 서울특별시 - 서울특별시",
+      "date": "2026-12-19",
+      "source": "공식 도메인 탐색 · seoul.go.kr",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9ZYWdNdUpuN2JwMmFHVlg3QlFMSVh4RVVBVkFCaW41dzAwX29ZVTZrS3VXQTFQTmRDd3F2d2xsMDdBTzBLdkVGVUJ3U1pSQmY4OGV0aDhncXpETnJaN2hFRU9xbERRdEMtQ0JjdEpKREdCbWZ3?oc=5",
+      "stage_hint": "단계 미확인 (원문 확인 필요)",
+      "change_hint": false,
+      "region": "",
+      "metro": "서울",
+      "scope": "서울 전체·지역 미특정",
+      "region_exact": false,
+      "first_seen": "2026-12-27"
     },
     {
       "id": "040bfb7a2f21b70427",
