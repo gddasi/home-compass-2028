@@ -1,7 +1,58 @@
 {
   "development": {
-    "generated_at": "2026-12-27",
+    "generated_at": "2026-12-28",
     "events": [
+      {
+        "id": "ea25118dad27fe7f43",
+        "category": "rail",
+        "title": "「경의중앙선 이용 불편 해소 개선방안」 마련…3개 분야 11개 핵심과제 추진, 출퇴근시간대 배차간격 단축, 홈대합실 설치, 실시간 열차정보 안내로 이용환경 개선 - 국토교통부",
+        "date": "2026-12-27",
+        "source": "뉴스 검색 · molit.go.kr",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5ieHpRb3hiZEdueDZqdkd4WWNCb3RqTVFPbFZ6Yld0QVBQcUt1TUl6OWpyOUFTd3F4OE1MXzJmWjFGVUJ2Yk5oVlFUR3ZDM2ZNVHJrVXAxZWIwWFhTblltemhfVGRaSF8zUVdkSU9WX1NWUzZNbm04?oc=5",
+        "stage_hint": "단계 미확인 (원문 확인 필요)",
+        "change_hint": false,
+        "region": "",
+        "metro": "",
+        "scope": "지역 미특정·노선 전체 가능",
+        "region_exact": false,
+        "first_seen": "2026-12-28",
+        "is_new": true,
+        "status_verified": false
+      },
+      {
+        "id": "961deab192c497afc8",
+        "category": "renewal",
+        "title": "2026년 제12차 도시계획위원회 신속통합기획 정비사업 등 수권분과위원회 개최결과 보고 - 정보소통광장",
+        "date": "2026-12-27",
+        "source": "공식 도메인 탐색 · seoul.go.kr",
+        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBWQWtFVy1jTGVWNE5iRm5aTnFwd2tKbldZMVdGNXRGdUc1Xy1FWkZVTVV4U3N3Q1VYVllwVkZNQTB4RFdNWW9rTDM5TGtWcHBnY2dZdkZSM20?oc=5",
+        "stage_hint": "제목에 '계획·심의' 관련 표현",
+        "change_hint": false,
+        "region": "",
+        "metro": "",
+        "scope": "지역 미특정·노선 전체 가능",
+        "region_exact": false,
+        "first_seen": "2026-12-28",
+        "is_new": true,
+        "status_verified": false
+      },
+      {
+        "id": "802aca0b864097df7f",
+        "category": "rail",
+        "title": "도시철도 정거장 건축공사 과정의 이해 - 인천광역시 ebook",
+        "date": "2026-12-27",
+        "source": "공식 도메인 탐색 · incheon.go.kr",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNMTVnRDBWU1otUTRja0c4YnlPNVB5LWhLR1NUTWtHNjJmNE9mY19velVGRGt2NE5teTJldzJlVFFsY01OU3JwYXBYdFRtZ1VUS2Z2WWxVUXpqYXlXaUlvX3RiNkJoNDBHNFpmZm9lUHk0YnVsVmw3SVFWb3J1RlNEYk11Vnp3Y3hlVkcxNzd1Rk9vdUEwRFpaMktnRkRxWFVJc2pEZGx4V2dvLUdwaUZxanMwa3E?oc=5",
+        "stage_hint": "단계 미확인 (원문 확인 필요)",
+        "change_hint": false,
+        "region": "",
+        "metro": "인천",
+        "scope": "인천 전체·지역 미특정",
+        "region_exact": false,
+        "first_seen": "2026-12-28",
+        "is_new": true,
+        "status_verified": false
+      },
       {
         "id": "d421fc60fefa04de53",
         "category": "rail",
@@ -16,7 +67,7 @@
         "scope": "경기 포천시",
         "region_exact": true,
         "first_seen": "2026-12-27",
-        "is_new": true,
+        "is_new": false,
         "status_verified": false
       },
       {
@@ -33,7 +84,7 @@
         "scope": "인천 전체·지역 미특정",
         "region_exact": false,
         "first_seen": "2026-12-27",
-        "is_new": true,
+        "is_new": false,
         "status_verified": false
       },
       {
@@ -50,7 +101,7 @@
         "scope": "인천 전체·지역 미특정",
         "region_exact": false,
         "first_seen": "2026-12-27",
-        "is_new": true,
+        "is_new": false,
         "status_verified": false
       },
       {
@@ -102,6 +153,23 @@
         "region_exact": false,
         "first_seen": "2026-12-26",
         "is_new": false,
+        "status_verified": false
+      },
+      {
+        "id": "df5761ebaeb509a533",
+        "category": "urban",
+        "title": "산업·경제·인프라·연구개발·정책 등 174개 기관 지방이전 추진, 혁신도시 집적 배치, 5극3특 성장엔진과 연계한 지역 특화산업 육성, ‘27년 하반기 이전 착수... 이전기관·종사자 지원 강화 및 정주여건 확충 - 국토교통부",
+        "date": "2026-12-23",
+        "source": "뉴스 검색 · molit.go.kr",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1YdlJOVDNOLVAtVEVuNnA1VHJDUDBfNHZzZGozQnlGNmlfMjNTY3FnMHJENHFlbzdXSUF3WnJKWmhRYW53ZlBxMHBPVE5CdFVscTlmaE5MajVqbGhaLWpUalNTNHRvbjFKTjgyMVAzOWlRWE43ZWc4?oc=5",
+        "stage_hint": "단계 미확인 (원문 확인 필요)",
+        "change_hint": false,
+        "region": "",
+        "metro": "",
+        "scope": "지역 미특정·노선 전체 가능",
+        "region_exact": false,
+        "first_seen": "2026-12-28",
+        "is_new": true,
         "status_verified": false
       },
       {
@@ -340,6 +408,23 @@
         "region_exact": false,
         "first_seen": "2026-12-23",
         "is_new": false,
+        "status_verified": false
+      },
+      {
+        "id": "15bb3996916c514263",
+        "category": "urban",
+        "title": "도지사님 경기도를 살려주십시오 3기신도시 - 경기도청원",
+        "date": "2026-12-22",
+        "source": "공식 도메인 탐색 · gg.go.kr",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPMmg2MzNpZ3VCN01VSFJnT3RLQ09JbnNPMXhpRm9yZlpUbVN3Q05ZWFA2Y2VldHAtcWp4dUpQbmJjNWM1c2RSa0NSbnpGdEhyVDRvQl9SUnpNYk0zTUpYNHVJaDB1U25YTTdlbWZEN0xhV0l1VDlYTmF1bTNTNUt2djBCTTRPQ3M?oc=5",
+        "stage_hint": "단계 미확인 (원문 확인 필요)",
+        "change_hint": false,
+        "region": "",
+        "metro": "경기",
+        "scope": "경기 전체·지역 미특정",
+        "region_exact": false,
+        "first_seen": "2026-12-28",
+        "is_new": true,
         "status_verified": false
       },
       {
@@ -594,7 +679,7 @@
         "scope": "서울 전체·지역 미특정",
         "region_exact": false,
         "first_seen": "2026-12-27",
-        "is_new": true,
+        "is_new": false,
         "status_verified": false
       },
       {
@@ -4166,100 +4251,60 @@
         "first_seen": "2026-11-24",
         "is_new": false,
         "status_verified": false
-      },
-      {
-        "id": "f3094586845bad0e18",
-        "category": "rail",
-        "title": "(상세) - [보도] 국가철도공단, SNS 기자단에 스마트 철도관제 기술 선보여 - 국가철도공단",
-        "date": "2026-11-12",
-        "source": "공식 도메인 탐색 · kr.or.kr",
-        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE54dHB1R0xWUWlJdVQwTWd5MmJXSm9tdWpiQ0FxRFN0SWdtcHVKU3dNWUdWOVdWbzEtak5LZjVNbjhtaF90M1BZM3BfTHJaRDQtQlpnMklvUGJpSzVJRGZUV2VSekFTSDVYUnFoUlBtYWY0eXU5?oc=5",
-        "stage_hint": "단계 미확인 (원문 확인 필요)",
-        "change_hint": false,
-        "region": "",
-        "metro": "",
-        "scope": "지역 미특정·노선 전체 가능",
-        "region_exact": false,
-        "first_seen": "2026-11-29",
-        "is_new": false,
-        "status_verified": false
-      },
-      {
-        "id": "ee959128f0f557bc2e",
-        "category": "rail",
-        "title": "서울도시철도7호선 청라국제도시 연장 건설공사 인천시-건설사업관리단·시공사 간담회 - 인천광역시",
-        "date": "2026-11-12",
-        "source": "공식 도메인 탐색 · incheon.go.kr",
-        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1SUUtNM1JHSEVSMmdMck92cHJ6MFV5Z2FkUmdHbUtnUEZLSFNKVE15bXAwVjV1NmxIN1FLUEF3TU9lbF9rMDREZWI1X2dTRDZNaW8zNkxHd0ZINGM?oc=5",
-        "stage_hint": "단계 미확인 (원문 확인 필요)",
-        "change_hint": false,
-        "region": "",
-        "metro": "인천",
-        "scope": "인천 전체·지역 미특정",
-        "region_exact": false,
-        "first_seen": "2026-11-24",
-        "is_new": false,
-        "status_verified": false
-      },
-      {
-        "id": "cc5b4e6314439fdfdb",
-        "category": "rail",
-        "title": "(상세) - [보도] GTX본부, 경인선 인천전철변전소 신설 주민설명회 개최 - 국가철도공단",
-        "date": "2026-11-12",
-        "source": "공식 도메인 탐색 · kr.or.kr",
-        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9ZcGFXeEs5bUJveEZhZE1fNHRNeFhvaTVnbnJaaFNldEFfS0VoOUF6a1RScklhRGFHX2g4TVNKSHBnYTgxVTg2eGU5Nm5Bcml0TVdOTVBYeXAwX19jdmptOWVsaXZReFJjRkdXLVRvajJHeUtH?oc=5",
-        "stage_hint": "제목에 '계획·심의' 관련 표현",
-        "change_hint": false,
-        "region": "",
-        "metro": "인천",
-        "scope": "인천 전체·지역 미특정",
-        "region_exact": false,
-        "first_seen": "2026-11-29",
-        "is_new": false,
-        "status_verified": false
-      },
-      {
-        "id": "4e3b1c7360ae0be047",
-        "category": "rail",
-        "title": "(상세) - [분기용 PC침목 가변형 체결장치] 철도시설 성능검증위원회 (3차, 종합결과보고서) 심의결과 - 국가철도공단",
-        "date": "2026-11-12",
-        "source": "공식 도메인 탐색 · kr.or.kr",
-        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE8tNFVzcjRKSmYtOFVJcS04NG8wRUtsVjNVX2JpSjc5UDlXbWdfQ3dTX00wT1l0Q3EtckY3Z0hXUmdiN1duay0xVzB2cGhDYXBNdWtqa05NUm12RFE4RklabWl3Skg3RXZhMlpYLW9ObmVYQ3YyQ2xVeVFYQQ?oc=5",
-        "stage_hint": "단계 미확인 (원문 확인 필요)",
-        "change_hint": false,
-        "region": "",
-        "metro": "",
-        "scope": "지역 미특정·노선 전체 가능",
-        "region_exact": false,
-        "first_seen": "2026-12-05",
-        "is_new": false,
-        "status_verified": false
-      },
-      {
-        "id": "bb792394d81c62332d",
-        "category": "rail",
-        "title": "수도권광역급행철도 GTX-B 본사 인천 송도 확정 - 인천광역시",
-        "date": "2026-11-11",
-        "source": "공식 도메인 탐색 · incheon.go.kr",
-        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOcXB1NmtwTnBjc3BnaWJHRzFWMjM4cGpoeHB4RWNNaUI3TVpuejh0eWVXam83NS02VTU0a3M2eHZpbGxjMzJoMGxLY1JsT1M4QVg0bDAxS2gyZmhJMWpZa2tndjBCVkVtN29CNFgweTUyWXdnZGNRS1hDVktPQVRMSGJteXRfQQ?oc=5",
-        "stage_hint": "단계 미확인 (원문 확인 필요)",
-        "change_hint": false,
-        "region": "",
-        "metro": "인천",
-        "scope": "인천 전체·지역 미특정",
-        "region_exact": false,
-        "first_seen": "2026-11-25",
-        "is_new": false,
-        "status_verified": false
       }
     ],
-    "total_events": 339,
-    "new_count": 4,
+    "total_events": 344,
+    "new_count": 5,
     "change_count": 9,
     "method": "공식기관 도메인 관련 발표 제목 자동탐색. 제목의 단계·일정 표현은 검증 전 신호이며 실제 추진 단계·개통 예정일을 확정하지 않습니다."
   },
-  "generated_at": "2026-12-27 05:34 UTC",
+  "generated_at": "2026-12-28 06:09 UTC",
   "news": [
+    {
+      "id": "1611ae771c4e234dc3",
+      "title": "[민선 9기 첫해 결산] ① 교통·주거 - 경기도뉴스포털",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZW41MDc5Y1JSREx1ZFZLbXphY0RacTJVTWtJMVhMT09VM05ZcjEtTVpXV1BkSWlLbWdJRGZWbnRpX3hvUnBIclhYbzNqZk02a1lja0pMa0dabWVsd2tVWUJHcGpUckZuTHFtX3Y0NDloTVN4MDdlcThXUmdrTlBlamdqX2pzSFZtbVFmOVB5WndTOE1pWWVXZVVIOG1OQWJ0bXJ3b1NyUkJ4UzB3c0tz?oc=5",
+      "date": "2026-12-28",
+      "topic": "development",
+      "source": "공식 도메인 탐색 · gg.go.kr",
+      "new": true
+    },
+    {
+      "id": "802aca0b864097df7f",
+      "title": "도시철도 정거장 건축공사 과정의 이해 - 인천광역시 ebook",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNMTVnRDBWU1otUTRja0c4YnlPNVB5LWhLR1NUTWtHNjJmNE9mY19velVGRGt2NE5teTJldzJlVFFsY01OU3JwYXBYdFRtZ1VUS2Z2WWxVUXpqYXlXaUlvX3RiNkJoNDBHNFpmZm9lUHk0YnVsVmw3SVFWb3J1RlNEYk11Vnp3Y3hlVkcxNzd1Rk9vdUEwRFpaMktnRkRxWFVJc2pEZGx4V2dvLUdwaUZxanMwa3E?oc=5",
+      "date": "2026-12-27",
+      "topic": "development",
+      "source": "공식 도메인 탐색 · incheon.go.kr",
+      "new": true
+    },
+    {
+      "id": "961deab192c497afc8",
+      "title": "2026년 제12차 도시계획위원회 신속통합기획 정비사업 등 수권분과위원회 개최결과 보고 - 정보소통광장",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBWQWtFVy1jTGVWNE5iRm5aTnFwd2tKbldZMVdGNXRGdUc1Xy1FWkZVTVV4U3N3Q1VYVllwVkZNQTB4RFdNWW9rTDM5TGtWcHBnY2dZdkZSM20?oc=5",
+      "date": "2026-12-27",
+      "topic": "development",
+      "source": "공식 도메인 탐색 · seoul.go.kr",
+      "new": true
+    },
+    {
+      "id": "ea25118dad27fe7f43",
+      "title": "「경의중앙선 이용 불편 해소 개선방안」 마련…3개 분야 11개 핵심과제 추진, 출퇴근시간대 배차간격 단축, 홈대합실 설치, 실시간 열차정보 안내로 이용환경 개선 - 국토교통부",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5ieHpRb3hiZEdueDZqdkd4WWNCb3RqTVFPbFZ6Yld0QVBQcUt1TUl6OWpyOUFTd3F4OE1MXzJmWjFGVUJ2Yk5oVlFUR3ZDM2ZNVHJrVXAxZWIwWFhTblltemhfVGRaSF8zUVdkSU9WX1NWUzZNbm04?oc=5",
+      "date": "2026-12-27",
+      "topic": "housing",
+      "source": "뉴스 검색 · molit.go.kr",
+      "new": true
+    },
+    {
+      "id": "7a981bd664e77d6d3a",
+      "title": "보도자료 - 국토교통부",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE90VnQ1Z0FTRjE5YkhsTmVaRURLZ25LLWI4QVg4UnRuV2FNcWNVNDMzanV0YVUtWnhudUN0VUlSbHo4WnptZXZyRUplUC1uYjdsSXh4cGtya0hYS2I5ai1fUlNXU0lJRzZweDZGTWoyVHRFX3BENXRN?oc=5",
+      "date": "2026-12-27",
+      "topic": "housing",
+      "source": "뉴스 검색 · molit.go.kr",
+      "new": true
+    },
     {
       "id": "d421fc60fefa04de53",
       "title": "포천시, 철도정책 세미나 개최 - 경기도뉴스포털",
@@ -4267,7 +4312,7 @@
       "date": "2026-12-25",
       "topic": "development",
       "source": "공식 도메인 탐색 · gg.go.kr",
-      "new": true
+      "new": false
     },
     {
       "id": "cb537b229a1dada017",
@@ -4276,7 +4321,7 @@
       "date": "2026-12-25",
       "topic": "development",
       "source": "공식 도메인 탐색 · incheon.go.kr",
-      "new": true
+      "new": false
     },
     {
       "id": "aef36170c27fa0257c",
@@ -4285,7 +4330,7 @@
       "date": "2026-12-25",
       "topic": "development",
       "source": "공식 도메인 탐색 · incheon.go.kr",
-      "new": true
+      "new": false
     },
     {
       "id": "a7aae27a0f7467af16",
@@ -4324,6 +4369,15 @@
       "new": false
     },
     {
+      "id": "113beb4a590ea10df2",
+      "title": "(공지)(알리미)'장애인 주택 특별공급 알리미' 2026년 서비스 종료 및 2027년 연장신청 재안내(~ 12월 31일) - 분야별 정보",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBwd3Zxd2FXMk5kTFcyU1BvNk52MWludkNxbnFMck5hUU1RRlRXeXQ0aS1oMkdTYkE1WjlXWnppSF9fZWMzenpQcExaMGRRZXVHUnVrNlBHU0RReEx2?oc=5",
+      "date": "2026-12-24",
+      "topic": "development",
+      "source": "뉴스 검색 · seoul.go.kr",
+      "new": true
+    },
+    {
       "id": "a696a541f8a47de7cd",
       "title": "(일정변경)(#서초구)’디에이치 반포124′ 서울시 장애인 특별공급 기관추천 일정 4차 변경 안내 - 분야별 정보",
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5wZXNVY01FZ1dESVptemJkR2tHMjJVMWlEZk1IbFo2QkFzQWpNUkdxQ04wWTZpaXVlTm9yVGVjdFVZWDE1S05xWVJaX2t3THpDaV9MU1dQT0JsY0w1?oc=5",
@@ -4339,7 +4393,7 @@
       "date": "2026-12-24",
       "topic": "development",
       "source": "뉴스 검색 · seoul.go.kr",
-      "new": true
+      "new": false
     },
     {
       "id": "962186d7b5bf91d982",
@@ -4387,13 +4441,31 @@
       "new": false
     },
     {
+      "id": "df5761ebaeb509a533",
+      "title": "산업·경제·인프라·연구개발·정책 등 174개 기관 지방이전 추진, 혁신도시 집적 배치, 5극3특 성장엔진과 연계한 지역 특화산업 육성, ‘27년 하반기 이전 착수... 이전기관·종사자 지원 강화 및 정주여건 확충 - 국토교통부",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1YdlJOVDNOLVAtVEVuNnA1VHJDUDBfNHZzZGozQnlGNmlfMjNTY3FnMHJENHFlbzdXSUF3WnJKWmhRYW53ZlBxMHBPVE5CdFVscTlmaE5MajVqbGhaLWpUalNTNHRvbjFKTjgyMVAzOWlRWE43ZWc4?oc=5",
+      "date": "2026-12-23",
+      "topic": "housing",
+      "source": "뉴스 검색 · molit.go.kr",
+      "new": true
+    },
+    {
+      "id": "1ea2d059acdba4a374",
+      "title": "밤 깊어도 귀갓길 걱정 無! 서울의 심야 교통 정보 모음 - 서울특별시",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE0zX1hLUWR2eFd3SnNkN205SlFoc1cyY0gtckE3aUE5QzVBM1NYbk9ybzVoZ05PYVB0N0xWM3NMVnVBVVUyTHd2bGtyRXZSWUtJQ2VET09IN1I?oc=5",
+      "date": "2026-12-23",
+      "topic": "development",
+      "source": "뉴스 검색 · seoul.go.kr",
+      "new": true
+    },
+    {
       "id": "8816f0dfa271bbf937",
       "title": "(추천명단)(#양주)’지웰 엘리움 양주 덕계역’ 서울시 장애인 특별공급 기관추천 명단 - 분야별 정보",
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE05Z19ZMDRoTHgzd1NFZHVFc08yaVlPNFNhbXB0dTBtTy10UkVvVUNUX21mNWc0QWRaNVd2amxWTWg4a1oxMnRVQWF2SlNKUDlKS0JKNWh2VS03QlRY?oc=5",
       "date": "2026-12-23",
       "topic": "development",
       "source": "뉴스 검색 · seoul.go.kr",
-      "new": true
+      "new": false
     },
     {
       "id": "e90573249e894604be",
@@ -4441,6 +4513,15 @@
       "new": false
     },
     {
+      "id": "15bb3996916c514263",
+      "title": "도지사님 경기도를 살려주십시오 3기신도시 - 경기도청원",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPMmg2MzNpZ3VCN01VSFJnT3RLQ09JbnNPMXhpRm9yZlpUbVN3Q05ZWFA2Y2VldHAtcWp4dUpQbmJjNWM1c2RSa0NSbnpGdEhyVDRvQl9SUnpNYk0zTUpYNHVJaDB1U25YTTdlbWZEN0xhV0l1VDlYTmF1bTNTNUt2djBCTTRPQ3M?oc=5",
+      "date": "2026-12-22",
+      "topic": "development",
+      "source": "공식 도메인 탐색 · gg.go.kr",
+      "new": true
+    },
+    {
       "id": "581f21029bded8b9a9",
       "title": "GTX D 경기도안 이행요청 - 경기도청원",
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBGRUJPeVJsSUd2QUdBa19BOXc0Um9DdzdfQ1RSVTRidEpZSFJNOUEzOTM2MzE4YkMtcXFVb20tOU5Vc29wbEJDb1NRRDcxZWxZYXN0X1p3TElXVllJaTJXZkxMMjJMQnRhQkhZTmREU2Vidw?oc=5",
@@ -4477,13 +4558,22 @@
       "new": false
     },
     {
+      "id": "86c1e06a3d1fe3d90b",
+      "title": "(일정변경)(#서초구)’디에이치 반포124′ 서울시 장애인 특별공급 기관추천 일정 3차 변경 안내 - 분야별 정보",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5fR29yckJkeXJDS3JfdmhNT25GeS0tQi1BcW9DdlNGN1ZnaHA3R0dqNEE0NzZBQnA2bXgxbl9Bd2gzWjZsLUZHeVlKMUFsa2lsWXhQRDRfekdraTJp?oc=5",
+      "date": "2026-12-22",
+      "topic": "development",
+      "source": "뉴스 검색 · seoul.go.kr",
+      "new": false
+    },
+    {
       "id": "bda6219e8209f583d7",
       "title": "(새소식2026-145)(#강북구)'북서울 하늘채 시그니프 5BL' 서울시 장애인 특별공급 기관추천 안내 - 분야별 정보",
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBCMEVWakluX0MxaDNuOVAzd0dFaGZjTk9qcVJxVUhXNGJlbjRmVzQzNXhqZXJBb2lqWmhMUFB4TXhlNXlOdFJUbDVuRkRPYlhrSzdBcFREYVZqX0t1?oc=5",
       "date": "2026-12-22",
       "topic": "development",
       "source": "뉴스 검색 · seoul.go.kr",
-      "new": true
+      "new": false
     },
     {
       "id": "41961096ffdd226868",
@@ -4543,15 +4633,6 @@
       "id": "40c79a02ad8e011578",
       "title": "정비사업전문관리업자 행정처분 사전통지 공시송달 공고[서울특별시 공고 제2026-3514] > 고시공고 - 서울특별시",
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5Sa00yMVVvWklPRWluYTFHNFFIell3RFRCX0w1dmh6UWpEaTV0anRhZFJJTmxNbWdGc1ItWnpiZ1ZVMXFFYWFFVlMxS09hRXpIOGRBOXprTlRJc29yclBoQWRvdEpxTDA?oc=5",
-      "date": "2026-12-22",
-      "topic": "development",
-      "source": "뉴스 검색 · seoul.go.kr",
-      "new": false
-    },
-    {
-      "id": "86c1e06a3d1fe3d90b",
-      "title": "(일정변경)(#서초구)’디에이치 반포124′ 서울시 장애인 특별공급 기관추천 일정 3차 변경 안내 - 분야별 정보",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5fR29yckJkeXJDS3JfdmhNT25GeS0tQi1BcW9DdlNGN1ZnaHA3R0dqNEE0NzZBQnA2bXgxbl9Bd2gzWjZsLUZHeVlKMUFsa2lsWXhQRDRfekdraTJp?oc=5",
       "date": "2026-12-22",
       "topic": "development",
       "source": "뉴스 검색 · seoul.go.kr",
@@ -4744,7 +4825,7 @@
       "date": "2026-12-19",
       "topic": "development",
       "source": "공식 도메인 탐색 · seoul.go.kr",
-      "new": true
+      "new": false
     },
     {
       "id": "040bfb7a2f21b70427",
@@ -5980,6 +6061,15 @@
       "new": false
     },
     {
+      "id": "bf8218e167323f8c83",
+      "title": "국토교통부에서 알려드립니다 - 국토교통부",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE42SW5ORjJodE9CT1paazR0bEY3N3c5U0JNNkhUdjBLdEM0TW9GSkg5aVNiaG9HN0VRZVphb3BDYlU4b1E4TFgxaXdBQXg3Z2tEcFFpLWJubFZBY1JQUkppeDBnS2xVUm50?oc=5",
+      "date": "2026-12-10",
+      "topic": "housing",
+      "source": "뉴스 검색 · molit.go.kr",
+      "new": true
+    },
+    {
       "id": "46966d9aa9010bbef8",
       "title": "보도자료 - 국토교통부",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE53TXdjYWRhdGg4SS1tay1hTTM4Q3R5TUZpWUFaT3d0LU5QRU9SYXBnLWdWbm0wU1NabU0td2phUy1NaWhHeHhtcmgxR0p3cVJTU05ZRVc1WGR0UW9GRTJQLXAxNjNSQl9w?oc=5",
@@ -6160,15 +6250,6 @@
       "new": false
     },
     {
-      "id": "e3f1736754bd0c1bba",
-      "title": "홍보영상 - 상세 | 대도시권광역교통위원회 - 국토교통부",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOVUNzdzMxek41cXBTSk53WWVCaVhKbDZiY2NpcUJtSmN2Z0U3NllfQV8zbDMzcXZQQUFzYmQ1bmVFYkd1NllWbWV6aXRRUk44YTdqSzdrbzJSR0xoaTdoZEw4YnhsWkp3VERaQ0s0YlNLU1ZRb3JtTVpwZ2V1T1JZY1BUYVMxMktUemNJUUhMNDlZdjA1RWc4c3ZEZ2Y?oc=5",
-      "date": "2026-12-08",
-      "topic": "development",
-      "source": "공식 도메인 탐색 · molit.go.kr",
-      "new": false
-    },
-    {
       "id": "fb184173561a7dbbb6",
       "title": "교통소식 자세히 보기 - 경기도교통정보센터",
       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOLUNoZmZkWElzU2FnWUx0UlVMckFEcFY5cEs3dzI2T0lqUC1nOWp2MlJaQTlSRHBGdU5wR1F2cjJtSzlYLUx1TFVOWTUxdzFKMXpDM0t4TFdCWVJwU3B1TEZ1dGw1UnJReEVrMVJ2ZXFyemZ0dHJRaEd2cGNJRFFsTWNDOTJGMEhfYlBmSjk5VnlFOEZ3dEtRdFhqdWtmNmlLcVNBeldtTDlBWGloMGh4YmRELURIRGllSEZMNTNnaUg1UlBFU1JN?oc=5",
@@ -6193,6 +6274,15 @@
       "date": "2026-12-08",
       "topic": "development",
       "source": "뉴스 검색 · seoul.go.kr",
+      "new": false
+    },
+    {
+      "id": "e3f1736754bd0c1bba",
+      "title": "홍보영상 - 상세 | 대도시권광역교통위원회 - 국토교통부",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOVUNzdzMxek41cXBTSk53WWVCaVhKbDZiY2NpcUJtSmN2Z0U3NllfQV8zbDMzcXZQQUFzYmQ1bmVFYkd1NllWbWV6aXRRUk44YTdqSzdrbzJSR0xoaTdoZEw4YnhsWkp3VERaQ0s0YlNLU1ZRb3JtTVpwZ2V1T1JZY1BUYVMxMktUemNJUUhMNDlZdjA1RWc4c3ZEZ2Y?oc=5",
+      "date": "2026-12-08",
+      "topic": "development",
+      "source": "공식 도메인 탐색 · molit.go.kr",
       "new": false
     },
     {
@@ -6583,21 +6673,21 @@
       "new": false
     },
     {
-      "id": "07a90847fce777a37f",
-      "title": "도시관리계획>도시계획조회(결정고시) - 서울도시공간포털",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNZE5kTHZZZmZLdGFDTGRicjgySkxxYi1xT1pLR1UybTR0VFlweVg2aWFNT0hOWXJzMXFLcFd2Y2FodDViQlA2YlJsTDI0Ri12dXFxV2FfaWJfZHVpVWFZS0x1eWxrclV5WWNFTkJlTXdUNk9xdlJwWTQ5TWs2bnhUQkE1QmxmOGpicEE?oc=5",
-      "date": "2026-12-06",
-      "topic": "development",
-      "source": "뉴스 검색 · seoul.go.kr",
-      "new": false
-    },
-    {
       "id": "0a82dc8247a0360ac1",
       "title": "도시철도 정거장 건축공사 과정의 이해 - 인천광역시 ebook",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNMFV1THNrZS1rdmdqQU9zZE1udXM5cjJHMGJxM3RidTdwa3lFWFVPY253N3F3UlpsSDh0VEJGZjR0dWlEZVNGNFJvNnhKZ0dDdWJncGdDQzNSSWo3ZlhzUFdxWk5xaHRKZUlsSjB3NVBueDJaZFJMV1hGYThGNS1fRUQ2QThla2czR25ZNGdGS05UZUxja2JFdElMOG81T0hnU2dEVjV0UXVJTkVHMWRLVDN3?oc=5",
       "date": "2026-12-06",
       "topic": "development",
       "source": "공식 도메인 탐색 · incheon.go.kr",
+      "new": false
+    },
+    {
+      "id": "07a90847fce777a37f",
+      "title": "도시관리계획>도시계획조회(결정고시) - 서울도시공간포털",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNZE5kTHZZZmZLdGFDTGRicjgySkxxYi1xT1pLR1UybTR0VFlweVg2aWFNT0hOWXJzMXFLcFd2Y2FodDViQlA2YlJsTDI0Ri12dXFxV2FfaWJfZHVpVWFZS0x1eWxrclV5WWNFTkJlTXdUNk9xdlJwWTQ5TWs2bnhUQkE1QmxmOGpicEE?oc=5",
+      "date": "2026-12-06",
+      "topic": "development",
+      "source": "뉴스 검색 · seoul.go.kr",
       "new": false
     },
     {
@@ -6727,21 +6817,21 @@
       "new": false
     },
     {
-      "id": "4455adedd6ed71af9e",
-      "title": "‘제5차 국가철도망 구축계획(’26~‘35)(안)’에는 주요 병목구간 개선, 5극3특 국토균형발전을 - 국토교통부",
-      "url": "https://news.google.com/rss/articles/CBMi6gZBVV95cUxNRFRTQU05QU15NkpUQTU0ZlVVdUxxRGNHOXlCc0VpWEdHX1RVWlJ6a3hZREhBa3JYOHI2VThUMHJab1VKeklnaTRZejZpR1Q1UVBTQk9YeVJ3dThjMzZhWHVQT3FVc2xOTkktc0NLMmFkZU9zVFNJV2RaV2l4LXMybmxrSEkxSHpxZXZBRTRxY0dqbkNONUdTaEVhSDc1OVJqYzFhakpHaEQzVHRUaGtvWFlPSzhGcjM1SUM3NU16VHAxdFdfa3hfRHhIRVRoTEdyVTFSR0R0V3FhVElkWmI0N0lva1BYdnFWeGJTWm82bmxaRm9Hc3pnbVZVekVBaXdqaXNpR2d4aUQ0X01yVHhfNjVDUEVPZjRETXdTdS1VaUtySllrLWpRcE9LWXpTejlRYk01dXZhLUFpY2Z1N1lrMkw2V2FjM21QX2pzS2VZRFJnd0UxZlNsN0dwalQtVU9QWEdtT01EZUhaS3Fudkh5dUUtQmstdExobGhmbWdfVWliU3F6YVZCblZUMy1hZUdFRUJkSzVYREpZaV9BaVVhWnZJZUFodDRXekE4YjJQcDlITmVzT2c1ZFlqN2dmUTNSZEM2YkI0cnZoM1lxaTlXbUpLMlZBVTZueFM2dy1kRnF0aEh0cFAzRXJhaXBfeFpFaVd2OUEtak1aOTJiaERsT2I1TFBPQzZ6ZWVaek1adERaYlptUXV0dm8yZDVueUlCYUNMRFAyOFhDVXBGdGRRd2VUbTg1V05ZUXNJS0lGUlVPVGg0S1daUWI2bG9XX2JrQXJrWnlNa0RSaWhEOFFCLU1URUU1V3A4SHZncmxtRjhVdEJaNUphQm9JeVNMSE8zQUVkSVgtbkNoTkZJNGx0dnBWSXowT2RzNHpPdWhubTBucEs3U1NPeWFxeFpnNmxqWDdqd3Z6X1hiWnQxeEJXX0JZOWtDYWxOMVZZU2V1b29ZY0xaMmQyYlRzejNrNnVPaUhIUGpQNS1qbWU2U2dlX3VXTEZCMmJYeF9DdV9iWGdNYkEtbkh3d1hLdWpZb0Zjc0Q1Q2hGWTIyX3p1dWV5ck00NVBGNVF5VDVTbWliUVoxQ3ZVTFZzb2E5ZzFIdGtFemFjczVzZHh4YjI4ck1tRDdDcGtkN0lGU1d5Wkh6d0g0cHZxRTZuMUd3?oc=5",
-      "date": "2026-12-05",
-      "topic": "development",
-      "source": "공식 도메인 탐색 · molit.go.kr",
-      "new": false
-    },
-    {
       "id": "51b0142f8e5853e0e6",
       "title": "수도권광역급행철도(GTX) B노선 추가정거장 건설, 중앙투자심사 통과 - 인천광역시",
       "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOc21xOFdLMnpWbDRGRXRWeFRzYVFwa2lmZGRNdlJ0NnNQTnFkUi1tWVRYRlpFV0NBZ2MxRmZiR3lQTTdVMjFIMmNhemlPQmtjbDdHQ2Q5ZG1OM09pY0xjMnNwazRMSnVLYmZyVml3RWdUT0VfbEtDUUowRlAxVG9CTmdRYzhTZk1Jb3J0TF9ERGxVWGZ5dlYtdGRZRS1GeHowaGg1Y3NpOWdHdVAwbkRqMHdwN3ZOdXNsU1RwaGdpQ29hemp2Z1AtdjAtLW8xa3p1bHhjVWN2ckRsdHg4RW95cGRXVUNUallkVFh4c2dlYw?oc=5",
       "date": "2026-12-05",
       "topic": "development",
       "source": "공식 도메인 탐색 · incheon.go.kr",
+      "new": false
+    },
+    {
+      "id": "4455adedd6ed71af9e",
+      "title": "‘제5차 국가철도망 구축계획(’26~‘35)(안)’에는 주요 병목구간 개선, 5극3특 국토균형발전을 - 국토교통부",
+      "url": "https://news.google.com/rss/articles/CBMi6gZBVV95cUxNRFRTQU05QU15NkpUQTU0ZlVVdUxxRGNHOXlCc0VpWEdHX1RVWlJ6a3hZREhBa3JYOHI2VThUMHJab1VKeklnaTRZejZpR1Q1UVBTQk9YeVJ3dThjMzZhWHVQT3FVc2xOTkktc0NLMmFkZU9zVFNJV2RaV2l4LXMybmxrSEkxSHpxZXZBRTRxY0dqbkNONUdTaEVhSDc1OVJqYzFhakpHaEQzVHRUaGtvWFlPSzhGcjM1SUM3NU16VHAxdFdfa3hfRHhIRVRoTEdyVTFSR0R0V3FhVElkWmI0N0lva1BYdnFWeGJTWm82bmxaRm9Hc3pnbVZVekVBaXdqaXNpR2d4aUQ0X01yVHhfNjVDUEVPZjRETXdTdS1VaUtySllrLWpRcE9LWXpTejlRYk01dXZhLUFpY2Z1N1lrMkw2V2FjM21QX2pzS2VZRFJnd0UxZlNsN0dwalQtVU9QWEdtT01EZUhaS3Fudkh5dUUtQmstdExobGhmbWdfVWliU3F6YVZCblZUMy1hZUdFRUJkSzVYREpZaV9BaVVhWnZJZUFodDRXekE4YjJQcDlITmVzT2c1ZFlqN2dmUTNSZEM2YkI0cnZoM1lxaTlXbUpLMlZBVTZueFM2dy1kRnF0aEh0cFAzRXJhaXBfeFpFaVd2OUEtak1aOTJiaERsT2I1TFBPQzZ6ZWVaek1adERaYlptUXV0dm8yZDVueUlCYUNMRFAyOFhDVXBGdGRRd2VUbTg1V05ZUXNJS0lGUlVPVGg0S1daUWI2bG9XX2JrQXJrWnlNa0RSaWhEOFFCLU1URUU1V3A4SHZncmxtRjhVdEJaNUphQm9JeVNMSE8zQUVkSVgtbkNoTkZJNGx0dnBWSXowT2RzNHpPdWhubTBucEs3U1NPeWFxeFpnNmxqWDdqd3Z6X1hiWnQxeEJXX0JZOWtDYWxOMVZZU2V1b29ZY0xaMmQyYlRzejNrNnVPaUhIUGpQNS1qbWU2U2dlX3VXTEZCMmJYeF9DdV9iWGdNYkEtbkh3d1hLdWpZb0Zjc0Q1Q2hGWTIyX3p1dWV5ck00NVBGNVF5VDVTbWliUVoxQ3ZVTFZzb2E5ZzFIdGtFemFjczVzZHh4YjI4ck1tRDdDcGtkN0lGU1d5Wkh6d0g0cHZxRTZuMUd3?oc=5",
+      "date": "2026-12-05",
+      "topic": "development",
+      "source": "공식 도메인 탐색 · molit.go.kr",
       "new": false
     },
     {
@@ -7049,99 +7139,49 @@
       "topic": "development",
       "source": "공식 도메인 탐색 · kr.or.kr",
       "new": false
-    },
-    {
-      "id": "bece8aa0f1ff86dfe0",
-      "title": "“경기남부광역철도 등 숙원사업 29개가 국가철도망에 반영됐습니다!”…추 지사의 100조 원 확대 건의 결실 - 경기도뉴스포털",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPTlZMZGg4UEJfVDlabVNKZmFrakZzZ29zbjFERFFEZWlOcjhET0pJcjFvbDY0Q255b1g5R2htVzhOT1EtX3ZHdVFmVmNHSG9WY05jT2FLN0RZSzBzT0NJdFJnc0pnMFhWeUIzRTZkd0lWX1ZZbzhtbENkUjVKdlR0VHN3MTZOYURMU0xvRg?oc=5",
-      "date": "2026-12-04",
-      "topic": "development",
-      "source": "공식 도메인 탐색 · gg.go.kr",
-      "new": false
-    },
-    {
-      "id": "d5c1475ea5501078a8",
-      "title": "양주시, ‘GTX-C 노선 양주역 정차 사전타당성 조사 용역 중간보고회’ 개최 - 경기도뉴스포털",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNeWhINW1hWUxZcVVWbGktWXA1d1I0YUVudUtJbjhxaFlIV3JYOXU5UEVGMFVIZ1BlTlV4UGhvYzlQX013aHFhcmRXV1NQdnhFYlh3M1ZvVzRWSFFDandQQ2xqRXJlbG5TZkI5SVZtSUtSWFFOYmFWSUc0QW45bWJtWnZNdHUydw?oc=5",
-      "date": "2026-12-03",
-      "topic": "development",
-      "source": "공식 도메인 탐색 · gg.go.kr",
-      "new": false
-    },
-    {
-      "id": "bb7bce3b4575db9eaa",
-      "title": "22일부터 「소규모주택정비법」 하위법령 개정안 입법예고 - 국토교통부",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5nczZjbzRPVS1OZUxJb3VISEU0RnB4SUVqc3BNM0ZUTHE1cE00QVRQM3c5eDJXbkp3Uzl1cTlQa0ZYdDc1UVJ5bEx5MEpnMnlYYnMtSzVKVUVlNUxXbHdqb25uOEZNdHRtYnBTVDY3MHhweXM?oc=5",
-      "date": "2026-12-03",
-      "topic": "housing",
-      "source": "뉴스 검색 · molit.go.kr",
-      "new": false
-    },
-    {
-      "id": "57e66f79bfa3b96c30",
-      "title": "도시관리계획>도시계획조회(결정고시) - 서울도시공간포털",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOTVItY0VjYXlZNUFjRk16OWVPSmlOMHNTbWx5cGZudlJVZUR2SW5KSzNMdkxRZXRoc2NpN0pLTmR6aGEzMzdJUDhKQk5fTHdPZ3VkRnl5eTVTV0Nva21ZTzlvalhnaDl6eGJkSjdSUmU3YkFzVVhDdk94c0JabXA2Y1BVZlVwT25TX0E?oc=5",
-      "date": "2026-12-03",
-      "topic": "development",
-      "source": "뉴스 검색 · seoul.go.kr",
-      "new": false
-    },
-    {
-      "id": "e5b0e9f039b74f7feb",
-      "title": "중계본동 주택재개발정비구역 공동주택 국제지명설계공모 - PROJECT SEOUL",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1tSGZ4bGkyUWo3UlQ0ZUx4LXJOcVk4eGdxeUROMW51eGJ3RThCVTNKcUhqWGx5Q3dhck94ajJZcjFhekptRlh1T01ZZXZMWmVnaVJiOE9EREk3cHZaUjFpVmtVX2l0c2hKcy1zVjRvTjVNaWc?oc=5",
-      "date": "2026-12-03",
-      "topic": "development",
-      "source": "공식 도메인 탐색 · seoul.go.kr",
-      "new": false
-    },
-    {
-      "id": "73aaf816ca909a911b",
-      "title": "청년미래적금 금리 비교 - 소비자포털 - 전국은행연합회 - 소비자포털",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBRa3J1eXdJYkh1cnRmNEVveVlDUm5jVE14MkVCSHpEV25ib2ZVSlFXRVVUU2xaRmw4Z2VJcE90NWJuVlhXNEh5Um5ZLWY1UU1DRzJ2d2hrSlc0eXRsbl9BVkh3amVVNXBFRXVMMWFR?oc=5",
-      "date": "2026-12-03",
-      "topic": "bank",
-      "source": "뉴스 검색 · kfb.or.kr",
-      "new": false
-    },
-    {
-      "id": "28ee524ad5c743ff25",
-      "title": "청년안심주택 - 공동체주택플랫폼",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQUVJiNzNDdWdRZXZnLVBLOWV4Q1pVOEZUcjBBSVJvV05TN190N1hUX2YyMjhyQk5US3JqeFlXZTFyVW15SW16T1ZMdC1JOHA3Z3F5TzgzWFZjMGZVakJCWkxGMElsNmdFYWdDSTJVckNKZm8waHVwbkdoVnFENDZ5TWxtOG96VUFLM1pBNmotaU1wT3BFY2luRmwxTUU?oc=5",
-      "date": "2026-12-03",
-      "topic": "development",
-      "source": "뉴스 검색 · seoul.go.kr",
-      "new": false
-    },
-    {
-      "id": "96e3aac54e44e9ddb6",
-      "title": "참고 · 설명자료 - 국토교통부",
-      "url": "https://news.google.com/rss/articles/CBMi_wJBVV95cUxQeWtiRkxSVlBjS1BrcHhZX0oxRVEtblFRMndNbC1RX2toOXZEaTJ0ZnpDamwtWlc0bndhRHZSMW00VWtVZXp1d1Jvc3J1Sm44bjVjWUViS2I2U2hZWDVpYVdkY2M4eXF6V09BX0JidkNQYjE0MUNFWm1pTHhGZE1fTC05bG5nY3QyYW16LXJFcW8ybFQ1LUdtT29pRHZZTDE5emRJaDZfSDdzVVpfdlZrQWxncHlGY2Z6UTF4Szk4aFdVRzBBeFM4cXlSUF96X2Fybm5Qc01pbjBnNGFqdHZfNlJ1X0k3OGQ1TmpxRXR4Ym1JWWFyczcwUFI4RU9jT2tBZ1lkMnl5QTJuMkh5alB5aXJ0VGxNdW1oaFRzNG1TeW1BWXQtdTl2SHlfemJ4LTUycGVjMHROWU9HY0FjN2FvTDFfSmpvQ24xVUNEc0ZFSDR1RkVqTXZSazF6UG84MldtZkh1YzBrVHlLR2V5MEJsZDdmWVFTMVB5bmtIX1ZLTQ?oc=5",
-      "date": "2026-12-03",
-      "topic": "development",
-      "source": "공식 도메인 탐색 · molit.go.kr",
-      "new": false
-    },
-    {
-      "id": "3c14a14cd65cf287cd",
-      "title": "“경기도 아파트 전세 매물 1년 새 33% 감소… 집값 안정 대책, 임대시장 영향도 살펴야” - 경기도뉴스포털",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOWjZmbXF1TUtWajJZLWZQTkE2ak1FdTFZRC1GUXJVNktWNWlNRG5zZXRwczNvWGlSbmNoS1hxREg0VFZ5MGYzUy1JVE5SZWdweVVGc3NBOS1qYkZ4X0pPcmwzWDIzRlFldUhYZFVVMVhta29RdjZ4SnlCa0gzWmRDVlVoTlc?oc=5",
-      "date": "2026-12-03",
-      "topic": "development",
-      "source": "공식 도메인 탐색 · gg.go.kr",
-      "new": false
-    },
-    {
-      "id": "1cdaebf3c226d12d6f",
-      "title": "3일 광역교통개선대책 추진상황 점검… 주요 교통시설 적기 구축 당부, 벌말로 확장 사업현장 방문, 공사 지연 및 주민불편 최소화 강조 - 국토교통부",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5BUWEwSTRRcWQ5ZWYyaEtyZ21pLTJ6YmxFbDhVTFhlZUNfOVN6eXRfNmlJcmlHX01JckxDS0RMSHJZeWE2WFJkQTIteTRTZmVfVjJqTnd4WTNKWnlESGU3TTZkV2tkMXB4RnhfaFRpTXIxSDJHWEhF?oc=5",
-      "date": "2026-12-03",
-      "topic": "housing",
-      "source": "뉴스 검색 · molit.go.kr",
-      "new": false
     }
   ],
   "trades": [
+    {
+      "region": "경기 수원시 권선구",
+      "code": "41113",
+      "apt": "청구1차",
+      "date": "2026-12-27",
+      "price": 28000,
+      "sqm": 59.97,
+      "floor": "11",
+      "dealId": "개인"
+    },
+    {
+      "region": "경기 수원시 권선구",
+      "code": "41113",
+      "apt": "동성",
+      "date": "2026-12-26",
+      "price": 46500,
+      "sqm": 84.97,
+      "floor": "6",
+      "dealId": "개인"
+    },
+    {
+      "region": "경기 수원시 권선구",
+      "code": "41113",
+      "apt": "코오롱하늘채",
+      "date": "2026-12-26",
+      "price": 59000,
+      "sqm": 59.94,
+      "floor": "13",
+      "dealId": "개인"
+    },
+    {
+      "region": "경기 수원시 권선구",
+      "code": "41113",
+      "apt": "대원레스피아",
+      "date": "2026-12-25",
+      "price": 34000,
+      "sqm": 84.93,
+      "floor": "14",
+      "dealId": "개인"
+    },
     {
       "region": "인천 부평구",
       "code": "28237",
@@ -7510,6 +7550,26 @@
       "price": 21000,
       "sqm": 59.56,
       "floor": "2",
+      "dealId": "개인"
+    },
+    {
+      "region": "경기 수원시 권선구",
+      "code": "41113",
+      "apt": "삼익1",
+      "date": "2026-12-24",
+      "price": 44500,
+      "sqm": 84.92,
+      "floor": "12",
+      "dealId": "개인"
+    },
+    {
+      "region": "경기 수원시 권선구",
+      "code": "41113",
+      "apt": "수원역센트럴타운",
+      "date": "2026-12-24",
+      "price": 38000,
+      "sqm": 39.91,
+      "floor": "15",
       "dealId": "개인"
     },
     {
@@ -8795,11 +8855,31 @@
     {
       "region": "경기 수원시 팔달구",
       "code": "41115",
+      "apt": "화서역블루밍푸른숲",
+      "date": "2026-12-23",
+      "price": 69900,
+      "sqm": 84.94,
+      "floor": "7",
+      "dealId": "개인"
+    },
+    {
+      "region": "경기 수원시 팔달구",
+      "code": "41115",
       "apt": "성원쌍떼빌",
       "date": "2026-12-23",
       "price": 22000,
       "sqm": 59.55,
       "floor": "13",
+      "dealId": "개인"
+    },
+    {
+      "region": "경기 수원시 팔달구",
+      "code": "41115",
+      "apt": "월드메르디앙",
+      "date": "2026-12-23",
+      "price": 94000,
+      "sqm": 189.96,
+      "floor": "16",
       "dealId": "개인"
     },
     {
@@ -10645,6 +10725,16 @@
     {
       "region": "경기 수원시 팔달구",
       "code": "41115",
+      "apt": "수원역푸르지오자이",
+      "date": "2026-12-22",
+      "price": 109500,
+      "sqm": 84.99,
+      "floor": "12",
+      "dealId": "개인"
+    },
+    {
+      "region": "경기 수원시 팔달구",
+      "code": "41115",
       "apt": "영광",
       "date": "2026-12-22",
       "price": 49700,
@@ -12243,36 +12333,6 @@
       "dealId": "개인"
     },
     {
-      "region": "서울 강서구",
-      "code": "11500",
-      "apt": "방화3차우림필유",
-      "date": "2026-12-21",
-      "price": 68000,
-      "sqm": 59.89,
-      "floor": "5",
-      "dealId": "개인"
-    },
-    {
-      "region": "서울 강서구",
-      "code": "11500",
-      "apt": "유림노르웨이숲(919-1)",
-      "date": "2026-12-21",
-      "price": 58000,
-      "sqm": 64.05,
-      "floor": "8",
-      "dealId": "개인"
-    },
-    {
-      "region": "서울 강서구",
-      "code": "11500",
-      "apt": "한강동아",
-      "date": "2026-12-21",
-      "price": 119000,
-      "sqm": 84.96,
-      "floor": "3",
-      "dealId": "개인"
-    },
-    {
       "region": "서울 강동구",
       "code": "11740",
       "apt": "지원G델타아파트",
@@ -13110,6 +13170,26 @@
       "price": 4700,
       "sqm": 25.12,
       "floor": "17",
+      "dealId": "개인"
+    },
+    {
+      "region": "경기 수원시 팔달구",
+      "code": "41115",
+      "apt": "수원센트럴아이파크자이",
+      "date": "2026-12-21",
+      "price": 39250,
+      "sqm": 39.77,
+      "floor": "13",
+      "dealId": "개인"
+    },
+    {
+      "region": "경기 수원시 팔달구",
+      "code": "41115",
+      "apt": "수원역푸르지오자이",
+      "date": "2026-12-21",
+      "price": 83000,
+      "sqm": 59.99,
+      "floor": "8",
       "dealId": "개인"
     },
     {
@@ -15353,36 +15433,6 @@
       "dealId": "개인"
     },
     {
-      "region": "서울 강서구",
-      "code": "11500",
-      "apt": "더트루엘마곡HQ",
-      "date": "2026-12-19",
-      "price": 69900,
-      "sqm": 48.33,
-      "floor": "14",
-      "dealId": "법인"
-    },
-    {
-      "region": "서울 강서구",
-      "code": "11500",
-      "apt": "삼성꽃마을",
-      "date": "2026-12-19",
-      "price": 82500,
-      "sqm": 84.41,
-      "floor": "12",
-      "dealId": "개인"
-    },
-    {
-      "region": "서울 강서구",
-      "code": "11500",
-      "apt": "태진한솔",
-      "date": "2026-12-19",
-      "price": 139000,
-      "sqm": 104.82,
-      "floor": "6",
-      "dealId": "개인"
-    },
-    {
       "region": "서울 강동구",
       "code": "11740",
       "apt": "성내동대성",
@@ -17440,6 +17490,16 @@
       "price": 40000,
       "sqm": 49.59,
       "floor": "12",
+      "dealId": "개인"
+    },
+    {
+      "region": "경기 수원시 권선구",
+      "code": "41113",
+      "apt": "세양청마루",
+      "date": "2026-12-19",
+      "price": 34300,
+      "sqm": 84.46,
+      "floor": "10",
       "dealId": "개인"
     },
     {
@@ -19683,16 +19743,6 @@
       "dealId": "개인"
     },
     {
-      "region": "서울 강서구",
-      "code": "11500",
-      "apt": "계명아파트다동",
-      "date": "2026-12-18",
-      "price": 45500,
-      "sqm": 79.01,
-      "floor": "7",
-      "dealId": "개인"
-    },
-    {
       "region": "서울 강북구",
       "code": "11305",
       "apt": "수유프리미어엠",
@@ -21783,1326 +21833,6 @@
       "dealId": "개인"
     },
     {
-      "region": "서울 마포구",
-      "code": "11440",
-      "apt": "제로투엔시티성산",
-      "date": "2026-12-17",
-      "price": 28653,
-      "sqm": 21.94,
-      "floor": "2",
-      "dealId": "법인"
-    },
-    {
-      "region": "서울 마포구",
-      "code": "11440",
-      "apt": "제로투엔시티성산",
-      "date": "2026-12-17",
-      "price": 28653,
-      "sqm": 21.94,
-      "floor": "2",
-      "dealId": "법인"
-    },
-    {
-      "region": "서울 마포구",
-      "code": "11440",
-      "apt": "제로투엔시티성산",
-      "date": "2026-12-17",
-      "price": 28653,
-      "sqm": 21.94,
-      "floor": "2",
-      "dealId": "법인"
-    },
-    {
-      "region": "서울 마포구",
-      "code": "11440",
-      "apt": "제로투엔시티성산",
-      "date": "2026-12-17",
-      "price": 28653,
-      "sqm": 21.94,
-      "floor": "2",
-      "dealId": "법인"
-    },
-    {
-      "region": "서울 마포구",
-      "code": "11440",
-      "apt": "제로투엔시티성산",
-      "date": "2026-12-17",
-      "price": 28653,
-      "sqm": 21.94,
-      "floor": "2",
-      "dealId": "법인"
-    },
-    {
-      "region": "서울 마포구",
-      "code": "11440",
-      "apt": "제로투엔시티성산",
-      "date": "2026-12-17",
-      "price": 28653,
-      "sqm": 21.94,
-      "floor": "2",
-      "dealId": "법인"
-    },
-    {
-      "region": "서울 마포구",
-      "code": "11440",
-      "apt": "제로투엔시티성산",
-      "date": "2026-12-17",
-      "price": 28653,
-      "sqm": 21.94,
-      "floor": "2",
-      "dealId": "법인"
-    },
-    {
-      "region": "서울 마포구",
-      "code": "11440",
-      "apt": "제로투엔시티성산",
-      "date": "2026-12-17",
-      "price": 28653,
-      "sqm": 21.94,
-      "floor": "2",
-      "dealId": "법인"
-    },
-    {
-      "region": "서울 마포구",
-      "code": "11440",
-      "apt": "제로투엔시티성산",
-      "date": "2026-12-17",
-      "price": 28653,
-      "sqm": 21.94,
-      "floor": "2",
-      "dealId": "법인"
-    },
-    {
-      "region": "서울 마포구",
-      "code": "11440",
-      "apt": "제로투엔시티성산",
-      "date": "2026-12-17",
-      "price": 28653,
-      "sqm": 21.94,
-      "floor": "2",
-      "dealId": "법인"
-    },
-    {
-      "region": "서울 마포구",
-      "code": "11440",
-      "apt": "제로투엔시티성산",
-      "date": "2026-12-17",
-      "price": 28653,
-      "sqm": 21.94,
-      "floor": "2",
-      "dealId": "법인"
-    },
-    {
-      "region": "서울 마포구",
-      "code": "11440",
-      "apt": "제로투엔시티성산",
-      "date": "2026-12-17",
-      "price": 28653,
-      "sqm": 21.94,
-      "floor": "2",
-      "dealId": "법인"
-    },
-    {
-      "region": "서울 마포구",
-      "code": "11440",
-      "apt": "제로투엔시티성산",
-      "date": "2026-12-17",
-      "price": 31149,
-      "sqm": 23.35,
-      "floor": "2",
-      "dealId": "법인"
-    },
-    {
-      "region": "서울 마포구",
-      "code": "11440",
-      "apt": "제로투엔시티성산",
-      "date": "2026-12-17",
-      "price": 31267,
-      "sqm": 23.68,
-      "floor": "2",
-      "dealId": "법인"
-    },
-    {
-      "region": "서울 마포구",
-      "code": "11440",
-      "apt": "제로투엔시티성산",
-      "date": "2026-12-17",
-      "price": 29366,
-      "sqm": 23.27,
-      "floor": "2",
-      "dealId": "법인"
-    },
-    {
-      "region": "서울 마포구",
-      "code": "11440",
-      "apt": "제로투엔시티성산",
-      "date": "2026-12-17",
-      "price": 29366,
-      "sqm": 23.27,
-      "floor": "2",
-      "dealId": "법인"
-    },
-    {
-      "region": "서울 마포구",
-      "code": "11440",
-      "apt": "제로투엔시티성산",
-      "date": "2026-12-17",
-      "price": 28372,
-      "sqm": 21.94,
-      "floor": "2",
-      "dealId": "법인"
-    },
-    {
-      "region": "서울 마포구",
-      "code": "11440",
-      "apt": "제로투엔시티성산",
-      "date": "2026-12-17",
-      "price": 28372,
-      "sqm": 21.94,
-      "floor": "2",
-      "dealId": "법인"
-    },
-    {
-      "region": "서울 마포구",
-      "code": "11440",
-      "apt": "제로투엔시티성산",
-      "date": "2026-12-17",
-      "price": 28372,
-      "sqm": 21.94,
-      "floor": "2",
-      "dealId": "법인"
-    },
-    {
-      "region": "서울 마포구",
-      "code": "11440",
-      "apt": "제로투엔시티성산",
-      "date": "2026-12-17",
-      "price": 28372,
-      "sqm": 21.94,
-      "floor": "2",
-      "dealId": "법인"
-    },
-    {
-      "region": "서울 마포구",
-      "code": "11440",
-      "apt": "제로투엔시티성산",
-      "date": "2026-12-17",
-      "price": 28917,
-      "sqm": 21.94,
-      "floor": "3",
-      "dealId": "법인"
-    },
-    {
-      "region": "서울 마포구",
-      "code": "11440",
-      "apt": "제로투엔시티성산",
-      "date": "2026-12-17",
-      "price": 28917,
-      "sqm": 21.94,
-      "floor": "3",
-      "dealId": "법인"
-    },
-    {
-      "region": "서울 마포구",
-      "code": "11440",
-      "apt": "제로투엔시티성산",
-      "date": "2026-12-17",
-      "price": 28917,
-      "sqm": 21.94,
-      "floor": "3",
-      "dealId": "법인"
-    },
-    {
-      "region": "서울 마포구",
-      "code": "11440",
-      "apt": "제로투엔시티성산",
-      "date": "2026-12-17",
-      "price": 28917,
-      "sqm": 21.94,
-      "floor": "3",
-      "dealId": "법인"
-    },
-    {
-      "region": "서울 마포구",
-      "code": "11440",
-      "apt": "제로투엔시티성산",
-      "date": "2026-12-17",
-      "price": 28917,
-      "sqm": 21.94,
-      "floor": "3",
-      "dealId": "법인"
-    },
-    {
-      "region": "서울 마포구",
-      "code": "11440",
-      "apt": "제로투엔시티성산",
-      "date": "2026-12-17",
-      "price": 28917,
-      "sqm": 21.94,
-      "floor": "3",
-      "dealId": "법인"
-    },
-    {
-      "region": "서울 마포구",
-      "code": "11440",
-      "apt": "제로투엔시티성산",
-      "date": "2026-12-17",
-      "price": 28917,
-      "sqm": 21.94,
-      "floor": "3",
-      "dealId": "법인"
-    },
-    {
-      "region": "서울 마포구",
-      "code": "11440",
-      "apt": "제로투엔시티성산",
-      "date": "2026-12-17",
-      "price": 28917,
-      "sqm": 21.94,
-      "floor": "3",
-      "dealId": "법인"
-    },
-    {
-      "region": "서울 마포구",
-      "code": "11440",
-      "apt": "제로투엔시티성산",
-      "date": "2026-12-17",
-      "price": 28917,
-      "sqm": 21.94,
-      "floor": "3",
-      "dealId": "법인"
-    },
-    {
-      "region": "서울 마포구",
-      "code": "11440",
-      "apt": "제로투엔시티성산",
-      "date": "2026-12-17",
-      "price": 28917,
-      "sqm": 21.94,
-      "floor": "3",
-      "dealId": "법인"
-    },
-    {
-      "region": "서울 마포구",
-      "code": "11440",
-      "apt": "제로투엔시티성산",
-      "date": "2026-12-17",
-      "price": 28917,
-      "sqm": 21.94,
-      "floor": "3",
-      "dealId": "법인"
-    },
-    {
-      "region": "서울 마포구",
-      "code": "11440",
-      "apt": "제로투엔시티성산",
-      "date": "2026-12-17",
-      "price": 28917,
-      "sqm": 21.94,
-      "floor": "3",
-      "dealId": "법인"
-    },
-    {
-      "region": "서울 마포구",
-      "code": "11440",
-      "apt": "제로투엔시티성산",
-      "date": "2026-12-17",
-      "price": 31485,
-      "sqm": 23.35,
-      "floor": "3",
-      "dealId": "법인"
-    },
-    {
-      "region": "서울 마포구",
-      "code": "11440",
-      "apt": "제로투엔시티성산",
-      "date": "2026-12-17",
-      "price": 31551,
-      "sqm": 23.68,
-      "floor": "3",
-      "dealId": "법인"
-    },
-    {
-      "region": "서울 마포구",
-      "code": "11440",
-      "apt": "제로투엔시티성산",
-      "date": "2026-12-17",
-      "price": 29664,
-      "sqm": 23.27,
-      "floor": "3",
-      "dealId": "법인"
-    },
-    {
-      "region": "서울 마포구",
-      "code": "11440",
-      "apt": "제로투엔시티성산",
-      "date": "2026-12-17",
-      "price": 29664,
-      "sqm": 23.27,
-      "floor": "3",
-      "dealId": "법인"
-    },
-    {
-      "region": "서울 마포구",
-      "code": "11440",
-      "apt": "제로투엔시티성산",
-      "date": "2026-12-17",
-      "price": 28653,
-      "sqm": 21.94,
-      "floor": "3",
-      "dealId": "법인"
-    },
-    {
-      "region": "서울 마포구",
-      "code": "11440",
-      "apt": "제로투엔시티성산",
-      "date": "2026-12-17",
-      "price": 28653,
-      "sqm": 21.94,
-      "floor": "3",
-      "dealId": "법인"
-    },
-    {
-      "region": "서울 마포구",
-      "code": "11440",
-      "apt": "제로투엔시티성산",
-      "date": "2026-12-17",
-      "price": 28653,
-      "sqm": 21.94,
-      "floor": "3",
-      "dealId": "법인"
-    },
-    {
-      "region": "서울 마포구",
-      "code": "11440",
-      "apt": "제로투엔시티성산",
-      "date": "2026-12-17",
-      "price": 28653,
-      "sqm": 21.94,
-      "floor": "3",
-      "dealId": "법인"
-    },
-    {
-      "region": "서울 마포구",
-      "code": "11440",
-      "apt": "제로투엔시티성산",
-      "date": "2026-12-17",
-      "price": 29514,
-      "sqm": 21.94,
-      "floor": "3",
-      "dealId": "법인"
-    },
-    {
-      "region": "서울 마포구",
-      "code": "11440",
-      "apt": "제로투엔시티성산",
-      "date": "2026-12-17",
-      "price": 29514,
-      "sqm": 21.94,
-      "floor": "3",
-      "dealId": "법인"
-    },
-    {
-      "region": "서울 마포구",
-      "code": "11440",
-      "apt": "제로투엔시티성산",
-      "date": "2026-12-17",
-      "price": 29514,
-      "sqm": 21.94,
-      "floor": "3",
-      "dealId": "법인"
-    },
-    {
-      "region": "서울 마포구",
-      "code": "11440",
-      "apt": "제로투엔시티성산",
-      "date": "2026-12-17",
-      "price": 29215,
-      "sqm": 21.94,
-      "floor": "4",
-      "dealId": "법인"
-    },
-    {
-      "region": "서울 마포구",
-      "code": "11440",
-      "apt": "제로투엔시티성산",
-      "date": "2026-12-17",
-      "price": 29215,
-      "sqm": 21.94,
-      "floor": "4",
-      "dealId": "법인"
-    },
-    {
-      "region": "서울 마포구",
-      "code": "11440",
-      "apt": "제로투엔시티성산",
-      "date": "2026-12-17",
-      "price": 29215,
-      "sqm": 21.94,
-      "floor": "4",
-      "dealId": "법인"
-    },
-    {
-      "region": "서울 마포구",
-      "code": "11440",
-      "apt": "제로투엔시티성산",
-      "date": "2026-12-17",
-      "price": 29215,
-      "sqm": 21.94,
-      "floor": "4",
-      "dealId": "법인"
-    },
-    {
-      "region": "서울 마포구",
-      "code": "11440",
-      "apt": "제로투엔시티성산",
-      "date": "2026-12-17",
-      "price": 29215,
-      "sqm": 21.94,
-      "floor": "4",
-      "dealId": "법인"
-    },
-    {
-      "region": "서울 마포구",
-      "code": "11440",
-      "apt": "제로투엔시티성산",
-      "date": "2026-12-17",
-      "price": 29215,
-      "sqm": 21.94,
-      "floor": "4",
-      "dealId": "법인"
-    },
-    {
-      "region": "서울 마포구",
-      "code": "11440",
-      "apt": "제로투엔시티성산",
-      "date": "2026-12-17",
-      "price": 29215,
-      "sqm": 21.94,
-      "floor": "4",
-      "dealId": "법인"
-    },
-    {
-      "region": "서울 마포구",
-      "code": "11440",
-      "apt": "제로투엔시티성산",
-      "date": "2026-12-17",
-      "price": 29215,
-      "sqm": 21.94,
-      "floor": "4",
-      "dealId": "법인"
-    },
-    {
-      "region": "서울 마포구",
-      "code": "11440",
-      "apt": "제로투엔시티성산",
-      "date": "2026-12-17",
-      "price": 29215,
-      "sqm": 21.94,
-      "floor": "4",
-      "dealId": "법인"
-    },
-    {
-      "region": "서울 마포구",
-      "code": "11440",
-      "apt": "제로투엔시티성산",
-      "date": "2026-12-17",
-      "price": 29215,
-      "sqm": 21.94,
-      "floor": "4",
-      "dealId": "법인"
-    },
-    {
-      "region": "서울 마포구",
-      "code": "11440",
-      "apt": "제로투엔시티성산",
-      "date": "2026-12-17",
-      "price": 29215,
-      "sqm": 21.94,
-      "floor": "4",
-      "dealId": "법인"
-    },
-    {
-      "region": "서울 마포구",
-      "code": "11440",
-      "apt": "제로투엔시티성산",
-      "date": "2026-12-17",
-      "price": 29215,
-      "sqm": 21.94,
-      "floor": "4",
-      "dealId": "법인"
-    },
-    {
-      "region": "서울 마포구",
-      "code": "11440",
-      "apt": "제로투엔시티성산",
-      "date": "2026-12-17",
-      "price": 31784,
-      "sqm": 23.35,
-      "floor": "4",
-      "dealId": "법인"
-    },
-    {
-      "region": "서울 마포구",
-      "code": "11440",
-      "apt": "제로투엔시티성산",
-      "date": "2026-12-17",
-      "price": 31873,
-      "sqm": 23.68,
-      "floor": "4",
-      "dealId": "법인"
-    },
-    {
-      "region": "서울 마포구",
-      "code": "11440",
-      "apt": "제로투엔시티성산",
-      "date": "2026-12-17",
-      "price": 29962,
-      "sqm": 23.27,
-      "floor": "4",
-      "dealId": "법인"
-    },
-    {
-      "region": "서울 마포구",
-      "code": "11440",
-      "apt": "제로투엔시티성산",
-      "date": "2026-12-17",
-      "price": 29962,
-      "sqm": 23.27,
-      "floor": "4",
-      "dealId": "법인"
-    },
-    {
-      "region": "서울 마포구",
-      "code": "11440",
-      "apt": "제로투엔시티성산",
-      "date": "2026-12-17",
-      "price": 28917,
-      "sqm": 21.94,
-      "floor": "4",
-      "dealId": "법인"
-    },
-    {
-      "region": "서울 마포구",
-      "code": "11440",
-      "apt": "제로투엔시티성산",
-      "date": "2026-12-17",
-      "price": 28917,
-      "sqm": 21.94,
-      "floor": "4",
-      "dealId": "법인"
-    },
-    {
-      "region": "서울 마포구",
-      "code": "11440",
-      "apt": "제로투엔시티성산",
-      "date": "2026-12-17",
-      "price": 28917,
-      "sqm": 21.94,
-      "floor": "4",
-      "dealId": "법인"
-    },
-    {
-      "region": "서울 마포구",
-      "code": "11440",
-      "apt": "제로투엔시티성산",
-      "date": "2026-12-17",
-      "price": 28917,
-      "sqm": 21.94,
-      "floor": "4",
-      "dealId": "법인"
-    },
-    {
-      "region": "서울 마포구",
-      "code": "11440",
-      "apt": "제로투엔시티성산",
-      "date": "2026-12-17",
-      "price": 28917,
-      "sqm": 21.94,
-      "floor": "4",
-      "dealId": "법인"
-    },
-    {
-      "region": "서울 마포구",
-      "code": "11440",
-      "apt": "제로투엔시티성산",
-      "date": "2026-12-17",
-      "price": 28917,
-      "sqm": 21.94,
-      "floor": "4",
-      "dealId": "법인"
-    },
-    {
-      "region": "서울 마포구",
-      "code": "11440",
-      "apt": "제로투엔시티성산",
-      "date": "2026-12-17",
-      "price": 28917,
-      "sqm": 21.94,
-      "floor": "4",
-      "dealId": "법인"
-    },
-    {
-      "region": "서울 마포구",
-      "code": "11440",
-      "apt": "제로투엔시티성산",
-      "date": "2026-12-17",
-      "price": 29215,
-      "sqm": 21.94,
-      "floor": "5",
-      "dealId": "법인"
-    },
-    {
-      "region": "서울 마포구",
-      "code": "11440",
-      "apt": "제로투엔시티성산",
-      "date": "2026-12-17",
-      "price": 29215,
-      "sqm": 21.94,
-      "floor": "5",
-      "dealId": "법인"
-    },
-    {
-      "region": "서울 마포구",
-      "code": "11440",
-      "apt": "제로투엔시티성산",
-      "date": "2026-12-17",
-      "price": 29215,
-      "sqm": 21.94,
-      "floor": "5",
-      "dealId": "법인"
-    },
-    {
-      "region": "서울 마포구",
-      "code": "11440",
-      "apt": "제로투엔시티성산",
-      "date": "2026-12-17",
-      "price": 29215,
-      "sqm": 21.94,
-      "floor": "5",
-      "dealId": "법인"
-    },
-    {
-      "region": "서울 마포구",
-      "code": "11440",
-      "apt": "제로투엔시티성산",
-      "date": "2026-12-17",
-      "price": 29215,
-      "sqm": 21.94,
-      "floor": "5",
-      "dealId": "법인"
-    },
-    {
-      "region": "서울 마포구",
-      "code": "11440",
-      "apt": "제로투엔시티성산",
-      "date": "2026-12-17",
-      "price": 29215,
-      "sqm": 21.94,
-      "floor": "5",
-      "dealId": "법인"
-    },
-    {
-      "region": "서울 마포구",
-      "code": "11440",
-      "apt": "제로투엔시티성산",
-      "date": "2026-12-17",
-      "price": 29215,
-      "sqm": 21.94,
-      "floor": "5",
-      "dealId": "법인"
-    },
-    {
-      "region": "서울 마포구",
-      "code": "11440",
-      "apt": "제로투엔시티성산",
-      "date": "2026-12-17",
-      "price": 29215,
-      "sqm": 21.94,
-      "floor": "5",
-      "dealId": "법인"
-    },
-    {
-      "region": "서울 마포구",
-      "code": "11440",
-      "apt": "제로투엔시티성산",
-      "date": "2026-12-17",
-      "price": 29215,
-      "sqm": 21.94,
-      "floor": "5",
-      "dealId": "법인"
-    },
-    {
-      "region": "서울 마포구",
-      "code": "11440",
-      "apt": "제로투엔시티성산",
-      "date": "2026-12-17",
-      "price": 29215,
-      "sqm": 21.94,
-      "floor": "5",
-      "dealId": "법인"
-    },
-    {
-      "region": "서울 마포구",
-      "code": "11440",
-      "apt": "제로투엔시티성산",
-      "date": "2026-12-17",
-      "price": 29215,
-      "sqm": 21.94,
-      "floor": "5",
-      "dealId": "법인"
-    },
-    {
-      "region": "서울 마포구",
-      "code": "11440",
-      "apt": "제로투엔시티성산",
-      "date": "2026-12-17",
-      "price": 29215,
-      "sqm": 21.94,
-      "floor": "5",
-      "dealId": "법인"
-    },
-    {
-      "region": "서울 마포구",
-      "code": "11440",
-      "apt": "제로투엔시티성산",
-      "date": "2026-12-17",
-      "price": 31784,
-      "sqm": 23.35,
-      "floor": "5",
-      "dealId": "법인"
-    },
-    {
-      "region": "서울 마포구",
-      "code": "11440",
-      "apt": "제로투엔시티성산",
-      "date": "2026-12-17",
-      "price": 30241,
-      "sqm": 23.27,
-      "floor": "5",
-      "dealId": "법인"
-    },
-    {
-      "region": "서울 마포구",
-      "code": "11440",
-      "apt": "제로투엔시티성산",
-      "date": "2026-12-17",
-      "price": 29962,
-      "sqm": 23.27,
-      "floor": "5",
-      "dealId": "법인"
-    },
-    {
-      "region": "서울 마포구",
-      "code": "11440",
-      "apt": "제로투엔시티성산",
-      "date": "2026-12-17",
-      "price": 28917,
-      "sqm": 21.94,
-      "floor": "5",
-      "dealId": "법인"
-    },
-    {
-      "region": "서울 마포구",
-      "code": "11440",
-      "apt": "제로투엔시티성산",
-      "date": "2026-12-17",
-      "price": 28917,
-      "sqm": 21.94,
-      "floor": "5",
-      "dealId": "법인"
-    },
-    {
-      "region": "서울 마포구",
-      "code": "11440",
-      "apt": "제로투엔시티성산",
-      "date": "2026-12-17",
-      "price": 28917,
-      "sqm": 21.94,
-      "floor": "5",
-      "dealId": "법인"
-    },
-    {
-      "region": "서울 마포구",
-      "code": "11440",
-      "apt": "제로투엔시티성산",
-      "date": "2026-12-17",
-      "price": 28917,
-      "sqm": 21.94,
-      "floor": "5",
-      "dealId": "법인"
-    },
-    {
-      "region": "서울 마포구",
-      "code": "11440",
-      "apt": "제로투엔시티성산",
-      "date": "2026-12-17",
-      "price": 28917,
-      "sqm": 21.94,
-      "floor": "5",
-      "dealId": "법인"
-    },
-    {
-      "region": "서울 마포구",
-      "code": "11440",
-      "apt": "제로투엔시티성산",
-      "date": "2026-12-17",
-      "price": 28917,
-      "sqm": 21.94,
-      "floor": "5",
-      "dealId": "법인"
-    },
-    {
-      "region": "서울 마포구",
-      "code": "11440",
-      "apt": "제로투엔시티성산",
-      "date": "2026-12-17",
-      "price": 28917,
-      "sqm": 21.94,
-      "floor": "5",
-      "dealId": "법인"
-    },
-    {
-      "region": "서울 마포구",
-      "code": "11440",
-      "apt": "제로투엔시티성산",
-      "date": "2026-12-17",
-      "price": 29514,
-      "sqm": 21.94,
-      "floor": "6",
-      "dealId": "법인"
-    },
-    {
-      "region": "서울 마포구",
-      "code": "11440",
-      "apt": "제로투엔시티성산",
-      "date": "2026-12-17",
-      "price": 29514,
-      "sqm": 21.94,
-      "floor": "6",
-      "dealId": "법인"
-    },
-    {
-      "region": "서울 마포구",
-      "code": "11440",
-      "apt": "제로투엔시티성산",
-      "date": "2026-12-17",
-      "price": 29514,
-      "sqm": 21.94,
-      "floor": "6",
-      "dealId": "법인"
-    },
-    {
-      "region": "서울 마포구",
-      "code": "11440",
-      "apt": "제로투엔시티성산",
-      "date": "2026-12-17",
-      "price": 29514,
-      "sqm": 21.94,
-      "floor": "6",
-      "dealId": "법인"
-    },
-    {
-      "region": "서울 마포구",
-      "code": "11440",
-      "apt": "제로투엔시티성산",
-      "date": "2026-12-17",
-      "price": 29514,
-      "sqm": 21.94,
-      "floor": "6",
-      "dealId": "법인"
-    },
-    {
-      "region": "서울 마포구",
-      "code": "11440",
-      "apt": "제로투엔시티성산",
-      "date": "2026-12-17",
-      "price": 29514,
-      "sqm": 21.94,
-      "floor": "6",
-      "dealId": "법인"
-    },
-    {
-      "region": "서울 마포구",
-      "code": "11440",
-      "apt": "제로투엔시티성산",
-      "date": "2026-12-17",
-      "price": 29514,
-      "sqm": 21.94,
-      "floor": "6",
-      "dealId": "법인"
-    },
-    {
-      "region": "서울 마포구",
-      "code": "11440",
-      "apt": "제로투엔시티성산",
-      "date": "2026-12-17",
-      "price": 29514,
-      "sqm": 21.94,
-      "floor": "6",
-      "dealId": "법인"
-    },
-    {
-      "region": "서울 마포구",
-      "code": "11440",
-      "apt": "제로투엔시티성산",
-      "date": "2026-12-17",
-      "price": 29514,
-      "sqm": 21.94,
-      "floor": "6",
-      "dealId": "법인"
-    },
-    {
-      "region": "서울 마포구",
-      "code": "11440",
-      "apt": "제로투엔시티성산",
-      "date": "2026-12-17",
-      "price": 29514,
-      "sqm": 21.94,
-      "floor": "6",
-      "dealId": "법인"
-    },
-    {
-      "region": "서울 마포구",
-      "code": "11440",
-      "apt": "제로투엔시티성산",
-      "date": "2026-12-17",
-      "price": 29514,
-      "sqm": 21.94,
-      "floor": "6",
-      "dealId": "법인"
-    },
-    {
-      "region": "서울 마포구",
-      "code": "11440",
-      "apt": "제로투엔시티성산",
-      "date": "2026-12-17",
-      "price": 29514,
-      "sqm": 21.94,
-      "floor": "6",
-      "dealId": "법인"
-    },
-    {
-      "region": "서울 마포구",
-      "code": "11440",
-      "apt": "제로투엔시티성산",
-      "date": "2026-12-17",
-      "price": 32102,
-      "sqm": 23.35,
-      "floor": "6",
-      "dealId": "법인"
-    },
-    {
-      "region": "서울 마포구",
-      "code": "11440",
-      "apt": "제로투엔시티성산",
-      "date": "2026-12-17",
-      "price": 30539,
-      "sqm": 23.27,
-      "floor": "6",
-      "dealId": "법인"
-    },
-    {
-      "region": "서울 마포구",
-      "code": "11440",
-      "apt": "제로투엔시티성산",
-      "date": "2026-12-17",
-      "price": 30241,
-      "sqm": 23.27,
-      "floor": "6",
-      "dealId": "법인"
-    },
-    {
-      "region": "서울 마포구",
-      "code": "11440",
-      "apt": "제로투엔시티성산",
-      "date": "2026-12-17",
-      "price": 29215,
-      "sqm": 21.94,
-      "floor": "6",
-      "dealId": "법인"
-    },
-    {
-      "region": "서울 마포구",
-      "code": "11440",
-      "apt": "제로투엔시티성산",
-      "date": "2026-12-17",
-      "price": 29215,
-      "sqm": 21.94,
-      "floor": "6",
-      "dealId": "법인"
-    },
-    {
-      "region": "서울 마포구",
-      "code": "11440",
-      "apt": "제로투엔시티성산",
-      "date": "2026-12-17",
-      "price": 29215,
-      "sqm": 21.94,
-      "floor": "6",
-      "dealId": "법인"
-    },
-    {
-      "region": "서울 마포구",
-      "code": "11440",
-      "apt": "제로투엔시티성산",
-      "date": "2026-12-17",
-      "price": 29215,
-      "sqm": 21.94,
-      "floor": "6",
-      "dealId": "법인"
-    },
-    {
-      "region": "서울 마포구",
-      "code": "11440",
-      "apt": "제로투엔시티성산",
-      "date": "2026-12-17",
-      "price": 29215,
-      "sqm": 21.94,
-      "floor": "6",
-      "dealId": "법인"
-    },
-    {
-      "region": "서울 마포구",
-      "code": "11440",
-      "apt": "제로투엔시티성산",
-      "date": "2026-12-17",
-      "price": 29215,
-      "sqm": 21.94,
-      "floor": "6",
-      "dealId": "법인"
-    },
-    {
-      "region": "서울 마포구",
-      "code": "11440",
-      "apt": "제로투엔시티성산",
-      "date": "2026-12-17",
-      "price": 29215,
-      "sqm": 21.94,
-      "floor": "6",
-      "dealId": "법인"
-    },
-    {
-      "region": "서울 마포구",
-      "code": "11440",
-      "apt": "제로투엔시티성산",
-      "date": "2026-12-17",
-      "price": 28085,
-      "sqm": 21.4,
-      "floor": "7",
-      "dealId": "법인"
-    },
-    {
-      "region": "서울 마포구",
-      "code": "11440",
-      "apt": "제로투엔시티성산",
-      "date": "2026-12-17",
-      "price": 28085,
-      "sqm": 21.4,
-      "floor": "7",
-      "dealId": "법인"
-    },
-    {
-      "region": "서울 마포구",
-      "code": "11440",
-      "apt": "제로투엔시티성산",
-      "date": "2026-12-17",
-      "price": 28085,
-      "sqm": 21.4,
-      "floor": "7",
-      "dealId": "법인"
-    },
-    {
-      "region": "서울 마포구",
-      "code": "11440",
-      "apt": "제로투엔시티성산",
-      "date": "2026-12-17",
-      "price": 28085,
-      "sqm": 21.4,
-      "floor": "7",
-      "dealId": "법인"
-    },
-    {
-      "region": "서울 마포구",
-      "code": "11440",
-      "apt": "제로투엔시티성산",
-      "date": "2026-12-17",
-      "price": 28085,
-      "sqm": 21.4,
-      "floor": "7",
-      "dealId": "법인"
-    },
-    {
-      "region": "서울 마포구",
-      "code": "11440",
-      "apt": "제로투엔시티성산",
-      "date": "2026-12-17",
-      "price": 28085,
-      "sqm": 21.4,
-      "floor": "7",
-      "dealId": "법인"
-    },
-    {
-      "region": "서울 마포구",
-      "code": "11440",
-      "apt": "제로투엔시티성산",
-      "date": "2026-12-17",
-      "price": 28085,
-      "sqm": 21.4,
-      "floor": "7",
-      "dealId": "법인"
-    },
-    {
-      "region": "서울 마포구",
-      "code": "11440",
-      "apt": "제로투엔시티성산",
-      "date": "2026-12-17",
-      "price": 28085,
-      "sqm": 21.4,
-      "floor": "7",
-      "dealId": "법인"
-    },
-    {
-      "region": "서울 마포구",
-      "code": "11440",
-      "apt": "제로투엔시티성산",
-      "date": "2026-12-17",
-      "price": 28085,
-      "sqm": 21.4,
-      "floor": "7",
-      "dealId": "법인"
-    },
-    {
-      "region": "서울 마포구",
-      "code": "11440",
-      "apt": "제로투엔시티성산",
-      "date": "2026-12-17",
-      "price": 28085,
-      "sqm": 21.4,
-      "floor": "7",
-      "dealId": "법인"
-    },
-    {
-      "region": "서울 마포구",
-      "code": "11440",
-      "apt": "제로투엔시티성산",
-      "date": "2026-12-17",
-      "price": 28085,
-      "sqm": 21.4,
-      "floor": "7",
-      "dealId": "법인"
-    },
-    {
-      "region": "서울 마포구",
-      "code": "11440",
-      "apt": "제로투엔시티성산",
-      "date": "2026-12-17",
-      "price": 28085,
-      "sqm": 21.4,
-      "floor": "7",
-      "dealId": "법인"
-    },
-    {
-      "region": "서울 마포구",
-      "code": "11440",
-      "apt": "제로투엔시티성산",
-      "date": "2026-12-17",
-      "price": 27001,
-      "sqm": 20.35,
-      "floor": "7",
-      "dealId": "법인"
-    },
-    {
-      "region": "서울 마포구",
-      "code": "11440",
-      "apt": "제로투엔시티성산",
-      "date": "2026-12-17",
-      "price": 25914,
-      "sqm": 19.94,
-      "floor": "7",
-      "dealId": "법인"
-    },
-    {
-      "region": "서울 마포구",
-      "code": "11440",
-      "apt": "제로투엔시티성산",
-      "date": "2026-12-17",
-      "price": 25674,
-      "sqm": 19.94,
-      "floor": "7",
-      "dealId": "법인"
-    },
-    {
-      "region": "서울 마포구",
-      "code": "11440",
-      "apt": "제로투엔시티성산",
-      "date": "2026-12-17",
-      "price": 27538,
-      "sqm": 21.19,
-      "floor": "7",
-      "dealId": "법인"
-    },
-    {
-      "region": "서울 마포구",
-      "code": "11440",
-      "apt": "제로투엔시티성산",
-      "date": "2026-12-17",
-      "price": 28917,
-      "sqm": 21.94,
-      "floor": "7",
-      "dealId": "법인"
-    },
-    {
-      "region": "서울 마포구",
-      "code": "11440",
-      "apt": "제로투엔시티성산",
-      "date": "2026-12-17",
-      "price": 28917,
-      "sqm": 21.94,
-      "floor": "7",
-      "dealId": "법인"
-    },
-    {
-      "region": "서울 마포구",
-      "code": "11440",
-      "apt": "제로투엔시티성산",
-      "date": "2026-12-17",
-      "price": 28917,
-      "sqm": 21.94,
-      "floor": "7",
-      "dealId": "법인"
-    },
-    {
-      "region": "서울 마포구",
-      "code": "11440",
-      "apt": "제로투엔시티성산",
-      "date": "2026-12-17",
-      "price": 28917,
-      "sqm": 21.94,
-      "floor": "7",
-      "dealId": "법인"
-    },
-    {
-      "region": "서울 마포구",
-      "code": "11440",
-      "apt": "제로투엔시티성산",
-      "date": "2026-12-17",
-      "price": 27811,
-      "sqm": 21.4,
-      "floor": "7",
-      "dealId": "법인"
-    },
-    {
-      "region": "서울 마포구",
-      "code": "11440",
-      "apt": "제로투엔시티성산",
-      "date": "2026-12-17",
-      "price": 27811,
-      "sqm": 21.4,
-      "floor": "7",
-      "dealId": "법인"
-    },
-    {
       "region": "서울 동대문구",
       "code": "11230",
       "apt": "태솔에버빌3차",
@@ -23210,36 +21940,6 @@
       "price": 90000,
       "sqm": 84.99,
       "floor": "1",
-      "dealId": "개인"
-    },
-    {
-      "region": "서울 강서구",
-      "code": "11500",
-      "apt": "다우하임더프라임아파트",
-      "date": "2026-12-17",
-      "price": 75000,
-      "sqm": 82.02,
-      "floor": "7",
-      "dealId": "개인"
-    },
-    {
-      "region": "서울 강서구",
-      "code": "11500",
-      "apt": "동양",
-      "date": "2026-12-17",
-      "price": 15000,
-      "sqm": 57.72,
-      "floor": "6",
-      "dealId": "개인"
-    },
-    {
-      "region": "서울 강서구",
-      "code": "11500",
-      "apt": "우장산힐스테이트",
-      "date": "2026-12-17",
-      "price": 168500,
-      "sqm": 84.98,
-      "floor": "4",
       "dealId": "개인"
     },
     {
@@ -25141,6 +23841,1306 @@
       "sqm": 76.39,
       "floor": "8",
       "dealId": "개인"
+    },
+    {
+      "region": "인천 부평구",
+      "code": "28237",
+      "apt": "e편한세상부평그랑힐스",
+      "date": "2026-12-16",
+      "price": 52900,
+      "sqm": 59.58,
+      "floor": "12",
+      "dealId": "개인"
+    },
+    {
+      "region": "인천 부평구",
+      "code": "28237",
+      "apt": "우성1차2차(294-35)",
+      "date": "2026-12-16",
+      "price": 24650,
+      "sqm": 54.52,
+      "floor": "6",
+      "dealId": "개인"
+    },
+    {
+      "region": "인천 부평구",
+      "code": "28237",
+      "apt": "부개주공3",
+      "date": "2026-12-16",
+      "price": 33900,
+      "sqm": 59.56,
+      "floor": "8",
+      "dealId": "개인"
+    },
+    {
+      "region": "인천 미추홀구",
+      "code": "28177",
+      "apt": "광명8",
+      "date": "2026-12-16",
+      "price": 12700,
+      "sqm": 44.19,
+      "floor": "1",
+      "dealId": "개인"
+    },
+    {
+      "region": "인천 미추홀구",
+      "code": "28177",
+      "apt": "신비마을",
+      "date": "2026-12-16",
+      "price": 16200,
+      "sqm": 59.96,
+      "floor": "1",
+      "dealId": "개인"
+    },
+    {
+      "region": "인천 미추홀구",
+      "code": "28177",
+      "apt": "문원",
+      "date": "2026-12-16",
+      "price": 11500,
+      "sqm": 55.13,
+      "floor": "1",
+      "dealId": "개인"
+    },
+    {
+      "region": "인천 미추홀구",
+      "code": "28177",
+      "apt": "광명8",
+      "date": "2026-12-16",
+      "price": 12800,
+      "sqm": 48.6,
+      "floor": "5",
+      "dealId": "개인"
+    },
+    {
+      "region": "인천 미추홀구",
+      "code": "28177",
+      "apt": "관교한신휴플러스",
+      "date": "2026-12-16",
+      "price": 40900,
+      "sqm": 84.95,
+      "floor": "14",
+      "dealId": "개인"
+    },
+    {
+      "region": "인천 미추홀구",
+      "code": "28177",
+      "apt": "용현자이크레스트",
+      "date": "2026-12-16",
+      "price": 48000,
+      "sqm": 59.97,
+      "floor": "16",
+      "dealId": "개인"
+    },
+    {
+      "region": "인천 남동구",
+      "code": "28200",
+      "apt": "대동",
+      "date": "2026-12-16",
+      "price": 28000,
+      "sqm": 84.55,
+      "floor": "16",
+      "dealId": "개인"
+    },
+    {
+      "region": "인천 남동구",
+      "code": "28200",
+      "apt": "만수주공4단지",
+      "date": "2026-12-16",
+      "price": 24000,
+      "sqm": 66.38,
+      "floor": "12",
+      "dealId": "개인"
+    },
+    {
+      "region": "인천 남동구",
+      "code": "28200",
+      "apt": "삼우",
+      "date": "2026-12-16",
+      "price": 17000,
+      "sqm": 55.59,
+      "floor": "5",
+      "dealId": "개인"
+    },
+    {
+      "region": "인천 남동구",
+      "code": "28200",
+      "apt": "논현단풍마을트리플에듀",
+      "date": "2026-12-16",
+      "price": 39000,
+      "sqm": 84.55,
+      "floor": "19",
+      "dealId": "개인"
+    },
+    {
+      "region": "인천 남동구",
+      "code": "28200",
+      "apt": "태평2차",
+      "date": "2026-12-16",
+      "price": 21600,
+      "sqm": 59.96,
+      "floor": "7",
+      "dealId": "개인"
+    },
+    {
+      "region": "인천 남동구",
+      "code": "28200",
+      "apt": "구월아시아드선수촌5단지",
+      "date": "2026-12-16",
+      "price": 47000,
+      "sqm": 74.93,
+      "floor": "11",
+      "dealId": "개인"
+    },
+    {
+      "region": "인천 남동구",
+      "code": "28200",
+      "apt": "주공13단지(푸르내마을)",
+      "date": "2026-12-16",
+      "price": 29700,
+      "sqm": 59.57,
+      "floor": "15",
+      "dealId": "개인"
+    },
+    {
+      "region": "인천 남동구",
+      "code": "28200",
+      "apt": "서창퍼스트뷰(7단지)",
+      "date": "2026-12-16",
+      "price": 40000,
+      "sqm": 84.95,
+      "floor": "11",
+      "dealId": "개인"
+    },
+    {
+      "region": "인천 남동구",
+      "code": "28200",
+      "apt": "구월유승한내들퍼스티지",
+      "date": "2026-12-16",
+      "price": 57400,
+      "sqm": 84.35,
+      "floor": "23",
+      "dealId": "개인"
+    },
+    {
+      "region": "인천 계양구",
+      "code": "28245",
+      "apt": "금호어울림",
+      "date": "2026-12-16",
+      "price": 33900,
+      "sqm": 84.99,
+      "floor": "6",
+      "dealId": "개인"
+    },
+    {
+      "region": "인천 계양구",
+      "code": "28245",
+      "apt": "뉴서울5차",
+      "date": "2026-12-16",
+      "price": 32000,
+      "sqm": 84.42,
+      "floor": "4",
+      "dealId": "개인"
+    },
+    {
+      "region": "인천 검단구",
+      "code": "28290",
+      "apt": "원당LG자이(원당지구69BL1L)",
+      "date": "2026-12-16",
+      "price": 37000,
+      "sqm": 84.95,
+      "floor": "14",
+      "dealId": "개인"
+    },
+    {
+      "region": "인천 검단구",
+      "code": "28290",
+      "apt": "월드",
+      "date": "2026-12-16",
+      "price": 22700,
+      "sqm": 84.93,
+      "floor": "19",
+      "dealId": "개인"
+    },
+    {
+      "region": "인천 검단구",
+      "code": "28290",
+      "apt": "검단힐스테이트",
+      "date": "2026-12-16",
+      "price": 30100,
+      "sqm": 69.83,
+      "floor": "3",
+      "dealId": "개인"
+    },
+    {
+      "region": "인천 검단구",
+      "code": "28290",
+      "apt": "검단신도시푸르지오더베뉴",
+      "date": "2026-12-16",
+      "price": 72700,
+      "sqm": 84.98,
+      "floor": "19",
+      "dealId": "개인"
+    },
+    {
+      "region": "인천 검단구",
+      "code": "28290",
+      "apt": "검단오류역우방아이유쉘",
+      "date": "2026-12-16",
+      "price": 32000,
+      "sqm": 66.45,
+      "floor": "5",
+      "dealId": "개인"
+    },
+    {
+      "region": "서울 중랑구",
+      "code": "11260",
+      "apt": "용마동아",
+      "date": "2026-12-16",
+      "price": 64500,
+      "sqm": 84.87,
+      "floor": "9",
+      "dealId": "개인"
+    },
+    {
+      "region": "서울 은평구",
+      "code": "11380",
+      "apt": "갈현현대",
+      "date": "2026-12-16",
+      "price": 51000,
+      "sqm": 59.94,
+      "floor": "7",
+      "dealId": "개인"
+    },
+    {
+      "region": "서울 은평구",
+      "code": "11380",
+      "apt": "e편한세상백련산",
+      "date": "2026-12-16",
+      "price": 101000,
+      "sqm": 59.87,
+      "floor": "14",
+      "dealId": "개인"
+    },
+    {
+      "region": "서울 은평구",
+      "code": "11380",
+      "apt": "DMC아트포레자이",
+      "date": "2026-12-16",
+      "price": 125000,
+      "sqm": 59.9,
+      "floor": "16",
+      "dealId": "개인"
+    },
+    {
+      "region": "서울 영등포구",
+      "code": "11560",
+      "apt": "삼성래미안",
+      "date": "2026-12-16",
+      "price": 134500,
+      "sqm": 84.91,
+      "floor": "8",
+      "dealId": "개인"
+    },
+    {
+      "region": "서울 영등포구",
+      "code": "11560",
+      "apt": "신대림신동아파밀리에",
+      "date": "2026-12-16",
+      "price": 85000,
+      "sqm": 59.98,
+      "floor": "7",
+      "dealId": "개인"
+    },
+    {
+      "region": "서울 양천구",
+      "code": "11470",
+      "apt": "목동신시가지6",
+      "date": "2026-12-16",
+      "price": 330000,
+      "sqm": 142.39,
+      "floor": "5",
+      "dealId": "개인"
+    },
+    {
+      "region": "서울 송파구",
+      "code": "11710",
+      "apt": "문정가락현대1차",
+      "date": "2026-12-16",
+      "price": 200500,
+      "sqm": 123.61,
+      "floor": "8",
+      "dealId": "개인"
+    },
+    {
+      "region": "서울 성북구",
+      "code": "11290",
+      "apt": "정릉푸른마을동아",
+      "date": "2026-12-16",
+      "price": 76500,
+      "sqm": 59.4,
+      "floor": "12",
+      "dealId": "개인"
+    },
+    {
+      "region": "서울 성북구",
+      "code": "11290",
+      "apt": "돈암동 풍림아파트 101~105동",
+      "date": "2026-12-16",
+      "price": 72000,
+      "sqm": 59.64,
+      "floor": "2",
+      "dealId": "개인"
+    },
+    {
+      "region": "서울 성북구",
+      "code": "11290",
+      "apt": "래미안길음센터피스",
+      "date": "2026-12-16",
+      "price": 159000,
+      "sqm": 59.97,
+      "floor": "11",
+      "dealId": "개인"
+    },
+    {
+      "region": "서울 성북구",
+      "code": "11290",
+      "apt": "정릉풍림아이원",
+      "date": "2026-12-16",
+      "price": 79000,
+      "sqm": 84.09,
+      "floor": "5",
+      "dealId": "개인"
+    },
+    {
+      "region": "서울 성동구",
+      "code": "11200",
+      "apt": "텐즈힐(1단지)",
+      "date": "2026-12-16",
+      "price": 228500,
+      "sqm": 84.88,
+      "floor": "15",
+      "dealId": "개인"
+    },
+    {
+      "region": "서울 서대문구",
+      "code": "11410",
+      "apt": "두산",
+      "date": "2026-12-16",
+      "price": 78000,
+      "sqm": 84.84,
+      "floor": "5",
+      "dealId": "개인"
+    },
+    {
+      "region": "서울 서대문구",
+      "code": "11410",
+      "apt": "대림",
+      "date": "2026-12-16",
+      "price": 80500,
+      "sqm": 84.74,
+      "floor": "4",
+      "dealId": "개인"
+    },
+    {
+      "region": "서울 서대문구",
+      "code": "11410",
+      "apt": "DMC센트럴아이파크",
+      "date": "2026-12-16",
+      "price": 158000,
+      "sqm": 103.89,
+      "floor": "15",
+      "dealId": "개인"
+    },
+    {
+      "region": "서울 서대문구",
+      "code": "11410",
+      "apt": "극동",
+      "date": "2026-12-16",
+      "price": 60000,
+      "sqm": 84.92,
+      "floor": "5",
+      "dealId": "개인"
+    },
+    {
+      "region": "서울 동대문구",
+      "code": "11230",
+      "apt": "베라체캠퍼스",
+      "date": "2026-12-16",
+      "price": 23000,
+      "sqm": 24.32,
+      "floor": "4",
+      "dealId": "개인"
+    },
+    {
+      "region": "서울 동대문구",
+      "code": "11230",
+      "apt": "휘경해모로프레스티지",
+      "date": "2026-12-16",
+      "price": 126800,
+      "sqm": 59.77,
+      "floor": "7",
+      "dealId": "개인"
+    },
+    {
+      "region": "서울 동대문구",
+      "code": "11230",
+      "apt": "쌍용",
+      "date": "2026-12-16",
+      "price": 108800,
+      "sqm": 59.99,
+      "floor": "2",
+      "dealId": "개인"
+    },
+    {
+      "region": "서울 동대문구",
+      "code": "11230",
+      "apt": "장안현대",
+      "date": "2026-12-16",
+      "price": 97700,
+      "sqm": 95.39,
+      "floor": "8",
+      "dealId": "개인"
+    },
+    {
+      "region": "서울 동대문구",
+      "code": "11230",
+      "apt": "휘경동일하이빌",
+      "date": "2026-12-16",
+      "price": 99500,
+      "sqm": 85.0,
+      "floor": "4",
+      "dealId": "개인"
+    },
+    {
+      "region": "서울 도봉구",
+      "code": "11320",
+      "apt": "금호1",
+      "date": "2026-12-16",
+      "price": 27500,
+      "sqm": 36.36,
+      "floor": "11",
+      "dealId": "개인"
+    },
+    {
+      "region": "서울 도봉구",
+      "code": "11320",
+      "apt": "신동아아파트1",
+      "date": "2026-12-16",
+      "price": 80000,
+      "sqm": 112.49,
+      "floor": "9",
+      "dealId": "개인"
+    },
+    {
+      "region": "서울 도봉구",
+      "code": "11320",
+      "apt": "브라운스톤방학아파트",
+      "date": "2026-12-16",
+      "price": 73000,
+      "sqm": 84.9,
+      "floor": "10",
+      "dealId": "개인"
+    },
+    {
+      "region": "서울 노원구",
+      "code": "11350",
+      "apt": "상계주공10(고층)",
+      "date": "2026-12-16",
+      "price": 60000,
+      "sqm": 59.2,
+      "floor": "10",
+      "dealId": "개인"
+    },
+    {
+      "region": "서울 노원구",
+      "code": "11350",
+      "apt": "상계주공1(고층)",
+      "date": "2026-12-16",
+      "price": 42000,
+      "sqm": 32.39,
+      "floor": "5",
+      "dealId": "개인"
+    },
+    {
+      "region": "서울 노원구",
+      "code": "11350",
+      "apt": "태승훼미리아파트",
+      "date": "2026-12-16",
+      "price": 67500,
+      "sqm": 82.97,
+      "floor": "3",
+      "dealId": "개인"
+    },
+    {
+      "region": "서울 강동구",
+      "code": "11740",
+      "apt": "다성씨티아파트",
+      "date": "2026-12-16",
+      "price": 50000,
+      "sqm": 81.81,
+      "floor": "3",
+      "dealId": "개인"
+    },
+    {
+      "region": "서울 강남구",
+      "code": "11680",
+      "apt": "까치마을",
+      "date": "2026-12-16",
+      "price": 119000,
+      "sqm": 39.6,
+      "floor": "15",
+      "dealId": "개인"
+    },
+    {
+      "region": "경기 화성시 효행구",
+      "code": "41593",
+      "apt": "봉담자이라피네",
+      "date": "2026-12-16",
+      "price": 60000,
+      "sqm": 84.99,
+      "floor": "15",
+      "dealId": "개인"
+    },
+    {
+      "region": "경기 화성시 효행구",
+      "code": "41593",
+      "apt": "다온마을쌍용스윗닷홈",
+      "date": "2026-12-16",
+      "price": 26800,
+      "sqm": 84.59,
+      "floor": "7",
+      "dealId": "개인"
+    },
+    {
+      "region": "경기 화성시 효행구",
+      "code": "41593",
+      "apt": "한울마을신창비바패밀리1단지",
+      "date": "2026-12-16",
+      "price": 36000,
+      "sqm": 84.78,
+      "floor": "7",
+      "dealId": "개인"
+    },
+    {
+      "region": "경기 화성시 효행구",
+      "code": "41593",
+      "apt": "다온마을쌍용스윗닷홈",
+      "date": "2026-12-16",
+      "price": 26000,
+      "sqm": 84.59,
+      "floor": "2",
+      "dealId": "개인"
+    },
+    {
+      "region": "경기 화성시 효행구",
+      "code": "41593",
+      "apt": "다온마을쌍용스윗닷홈",
+      "date": "2026-12-16",
+      "price": 25300,
+      "sqm": 59.83,
+      "floor": "16",
+      "dealId": "개인"
+    },
+    {
+      "region": "경기 화성시 병점구",
+      "code": "41595",
+      "apt": "신동탄푸르지오",
+      "date": "2026-12-16",
+      "price": 47000,
+      "sqm": 84.93,
+      "floor": "8",
+      "dealId": "개인"
+    },
+    {
+      "region": "경기 화성시 병점구",
+      "code": "41595",
+      "apt": "안화동마을주공5단지",
+      "date": "2026-12-16",
+      "price": 42000,
+      "sqm": 84.87,
+      "floor": "18",
+      "dealId": "개인"
+    },
+    {
+      "region": "경기 화성시 병점구",
+      "code": "41595",
+      "apt": "삼성래미안2차",
+      "date": "2026-12-16",
+      "price": 37750,
+      "sqm": 84.99,
+      "floor": "9",
+      "dealId": "개인"
+    },
+    {
+      "region": "경기 화성시 병점구",
+      "code": "41595",
+      "apt": "병점역아이파크캐슬",
+      "date": "2026-12-16",
+      "price": 86500,
+      "sqm": 84.98,
+      "floor": "1",
+      "dealId": "개인"
+    },
+    {
+      "region": "경기 화성시 병점구",
+      "code": "41595",
+      "apt": "에스케이뷰파크",
+      "date": "2026-12-16",
+      "price": 87000,
+      "sqm": 84.98,
+      "floor": "3",
+      "dealId": "개인"
+    },
+    {
+      "region": "경기 화성시 병점구",
+      "code": "41595",
+      "apt": "e편한세상반월나노시티역",
+      "date": "2026-12-16",
+      "price": 83000,
+      "sqm": 75.89,
+      "floor": "8",
+      "dealId": "개인"
+    },
+    {
+      "region": "경기 화성시 병점구",
+      "code": "41595",
+      "apt": "신영통현대3차",
+      "date": "2026-12-16",
+      "price": 54500,
+      "sqm": 84.93,
+      "floor": "13",
+      "dealId": "개인"
+    },
+    {
+      "region": "경기 화성시 만세구",
+      "code": "41591",
+      "apt": "살구꽃마을대방노블랜드",
+      "date": "2026-12-16",
+      "price": 35500,
+      "sqm": 84.97,
+      "floor": "5",
+      "dealId": "개인"
+    },
+    {
+      "region": "경기 화성시 동탄구",
+      "code": "41597",
+      "apt": "시범한빛마을삼부르네상스",
+      "date": "2026-12-16",
+      "price": 97300,
+      "sqm": 84.69,
+      "floor": "11",
+      "dealId": "개인"
+    },
+    {
+      "region": "경기 화성시 동탄구",
+      "code": "41597",
+      "apt": "레이크힐 반도유보라 아이비파크 10.2",
+      "date": "2026-12-16",
+      "price": 65000,
+      "sqm": 96.79,
+      "floor": "3",
+      "dealId": "개인"
+    },
+    {
+      "region": "경기 화성시 동탄구",
+      "code": "41597",
+      "apt": "동탄 더 레이크 팰리스",
+      "date": "2026-12-16",
+      "price": 128000,
+      "sqm": 88.48,
+      "floor": "11",
+      "dealId": "개인"
+    },
+    {
+      "region": "경기 화성시 동탄구",
+      "code": "41597",
+      "apt": "서해더블루(90-2)",
+      "date": "2026-12-16",
+      "price": 62000,
+      "sqm": 110.5,
+      "floor": "32",
+      "dealId": "개인"
+    },
+    {
+      "region": "경기 화성시 동탄구",
+      "code": "41597",
+      "apt": "동탄금강펜테리움센트럴파크Ⅳ",
+      "date": "2026-12-16",
+      "price": 74500,
+      "sqm": 84.94,
+      "floor": "4",
+      "dealId": "개인"
+    },
+    {
+      "region": "경기 화성시 동탄구",
+      "code": "41597",
+      "apt": "더레이크시티부영6단지",
+      "date": "2026-12-16",
+      "price": 77000,
+      "sqm": 59.99,
+      "floor": "11",
+      "dealId": "개인"
+    },
+    {
+      "region": "경기 화성시 동탄구",
+      "code": "41597",
+      "apt": "레이크힐 반도유보라 아이비파크 10.2",
+      "date": "2026-12-16",
+      "price": 72500,
+      "sqm": 96.7,
+      "floor": "9",
+      "dealId": "개인"
+    },
+    {
+      "region": "경기 화성시 동탄구",
+      "code": "41597",
+      "apt": "동탄역시범예미지아파트",
+      "date": "2026-12-16",
+      "price": 135800,
+      "sqm": 84.8,
+      "floor": "3",
+      "dealId": "개인"
+    },
+    {
+      "region": "경기 하남시",
+      "code": "41450",
+      "apt": "하남",
+      "date": "2026-12-16",
+      "price": 29000,
+      "sqm": 40.8,
+      "floor": "8",
+      "dealId": "개인"
+    },
+    {
+      "region": "경기 포천시",
+      "code": "41650",
+      "apt": "석향마을대방노블랜드",
+      "date": "2026-12-16",
+      "price": 31900,
+      "sqm": 110.25,
+      "floor": "10",
+      "dealId": "개인"
+    },
+    {
+      "region": "경기 포천시",
+      "code": "41650",
+      "apt": "석향마을대방노블랜드",
+      "date": "2026-12-16",
+      "price": 32500,
+      "sqm": 110.25,
+      "floor": "5",
+      "dealId": "개인"
+    },
+    {
+      "region": "경기 포천시",
+      "code": "41650",
+      "apt": "포천용정대광로제비앙",
+      "date": "2026-12-16",
+      "price": 20000,
+      "sqm": 59.03,
+      "floor": "23",
+      "dealId": "개인"
+    },
+    {
+      "region": "경기 평택시",
+      "code": "41220",
+      "apt": "e편한세상비전센터포레",
+      "date": "2026-12-16",
+      "price": 41800,
+      "sqm": 74.36,
+      "floor": "9",
+      "dealId": "개인"
+    },
+    {
+      "region": "경기 평택시",
+      "code": "41220",
+      "apt": "고덕국제신도시헤스티블",
+      "date": "2026-12-16",
+      "price": 42000,
+      "sqm": 55.72,
+      "floor": "12",
+      "dealId": "개인"
+    },
+    {
+      "region": "경기 평택시",
+      "code": "41220",
+      "apt": "서광프리메라",
+      "date": "2026-12-16",
+      "price": 18000,
+      "sqm": 84.57,
+      "floor": "11",
+      "dealId": "개인"
+    },
+    {
+      "region": "경기 평택시",
+      "code": "41220",
+      "apt": "한라파인빌(구한라공조사원아파트)",
+      "date": "2026-12-16",
+      "price": 4800,
+      "sqm": 49.94,
+      "floor": "1",
+      "dealId": "개인"
+    },
+    {
+      "region": "경기 평택시",
+      "code": "41220",
+      "apt": "힐스테이트 평택 1차",
+      "date": "2026-12-16",
+      "price": 37400,
+      "sqm": 84.87,
+      "floor": "5",
+      "dealId": "법인"
+    },
+    {
+      "region": "경기 파주시",
+      "code": "41480",
+      "apt": "한빛마을2단지휴먼빌",
+      "date": "2026-12-16",
+      "price": 40000,
+      "sqm": 84.97,
+      "floor": "13",
+      "dealId": "개인"
+    },
+    {
+      "region": "경기 파주시",
+      "code": "41480",
+      "apt": "초롱꽃마을8단지중흥S클래스",
+      "date": "2026-12-16",
+      "price": 58000,
+      "sqm": 59.33,
+      "floor": "18",
+      "dealId": "개인"
+    },
+    {
+      "region": "경기 파주시",
+      "code": "41480",
+      "apt": "해솔마을3단지운정현대",
+      "date": "2026-12-16",
+      "price": 27000,
+      "sqm": 84.99,
+      "floor": "11",
+      "dealId": "개인"
+    },
+    {
+      "region": "경기 파주시",
+      "code": "41480",
+      "apt": "운정신도시 센트럴 푸르지오",
+      "date": "2026-12-16",
+      "price": 65500,
+      "sqm": 84.96,
+      "floor": "5",
+      "dealId": "개인"
+    },
+    {
+      "region": "경기 파주시",
+      "code": "41480",
+      "apt": "책향기마을11단지신동아파밀리에",
+      "date": "2026-12-16",
+      "price": 37500,
+      "sqm": 107.85,
+      "floor": "11",
+      "dealId": "개인"
+    },
+    {
+      "region": "경기 파주시",
+      "code": "41480",
+      "apt": "한빛마을4단지롯데캐슬Ⅱ",
+      "date": "2026-12-16",
+      "price": 44000,
+      "sqm": 60.18,
+      "floor": "4",
+      "dealId": "개인"
+    },
+    {
+      "region": "경기 파주시",
+      "code": "41480",
+      "apt": "운정중앙역이지더원",
+      "date": "2026-12-16",
+      "price": 81500,
+      "sqm": 121.06,
+      "floor": "9",
+      "dealId": "개인"
+    },
+    {
+      "region": "경기 이천시",
+      "code": "41500",
+      "apt": "이천라온팰리스",
+      "date": "2026-12-16",
+      "price": 31700,
+      "sqm": 84.84,
+      "floor": "12",
+      "dealId": "개인"
+    },
+    {
+      "region": "경기 의정부시",
+      "code": "41150",
+      "apt": "장암현대1",
+      "date": "2026-12-16",
+      "price": 38400,
+      "sqm": 84.67,
+      "floor": "18",
+      "dealId": "개인"
+    },
+    {
+      "region": "경기 의정부시",
+      "code": "41150",
+      "apt": "탑석드림캐슬",
+      "date": "2026-12-16",
+      "price": 25000,
+      "sqm": 49.86,
+      "floor": "5",
+      "dealId": "개인"
+    },
+    {
+      "region": "경기 의정부시",
+      "code": "41150",
+      "apt": "녹양힐스테이트",
+      "date": "2026-12-16",
+      "price": 28500,
+      "sqm": 59.98,
+      "floor": "6",
+      "dealId": "개인"
+    },
+    {
+      "region": "경기 의정부시",
+      "code": "41150",
+      "apt": "한국아파트",
+      "date": "2026-12-16",
+      "price": 30400,
+      "sqm": 59.89,
+      "floor": "8",
+      "dealId": "개인"
+    },
+    {
+      "region": "경기 의정부시",
+      "code": "41150",
+      "apt": "엘에이치휴스토리",
+      "date": "2026-12-16",
+      "price": 38500,
+      "sqm": 74.93,
+      "floor": "5",
+      "dealId": "개인"
+    },
+    {
+      "region": "경기 의정부시",
+      "code": "41150",
+      "apt": "e편한세상신곡파크비스타",
+      "date": "2026-12-16",
+      "price": 48000,
+      "sqm": 72.95,
+      "floor": "9",
+      "dealId": "개인"
+    },
+    {
+      "region": "경기 의정부시",
+      "code": "41150",
+      "apt": "신일유토빌",
+      "date": "2026-12-16",
+      "price": 73000,
+      "sqm": 116.94,
+      "floor": "5",
+      "dealId": "개인"
+    },
+    {
+      "region": "경기 의정부시",
+      "code": "41150",
+      "apt": "산들마을(신안)",
+      "date": "2026-12-16",
+      "price": 26000,
+      "sqm": 60.0,
+      "floor": "17",
+      "dealId": "개인"
+    },
+    {
+      "region": "경기 의정부시",
+      "code": "41150",
+      "apt": "의정부민락푸르지오",
+      "date": "2026-12-16",
+      "price": 44200,
+      "sqm": 84.86,
+      "floor": "8",
+      "dealId": "개인"
+    },
+    {
+      "region": "경기 용인시 처인구",
+      "code": "41461",
+      "apt": "e편한세상용인한숲시티2단지",
+      "date": "2026-12-16",
+      "price": 37000,
+      "sqm": 65.65,
+      "floor": "3",
+      "dealId": "개인"
+    },
+    {
+      "region": "경기 용인시 처인구",
+      "code": "41461",
+      "apt": "에이스카운티아파트",
+      "date": "2026-12-16",
+      "price": 32000,
+      "sqm": 74.93,
+      "floor": "5",
+      "dealId": "개인"
+    },
+    {
+      "region": "경기 용인시 처인구",
+      "code": "41461",
+      "apt": "힐스테이트용인둔전역",
+      "date": "2026-12-16",
+      "price": 55500,
+      "sqm": 75.8,
+      "floor": "2",
+      "dealId": "개인"
+    },
+    {
+      "region": "경기 용인시 처인구",
+      "code": "41461",
+      "apt": "신원2차",
+      "date": "2026-12-16",
+      "price": 24000,
+      "sqm": 59.96,
+      "floor": "2",
+      "dealId": "개인"
+    },
+    {
+      "region": "경기 용인시 처인구",
+      "code": "41461",
+      "apt": "e편한세상용인한숲시티3단지",
+      "date": "2026-12-16",
+      "price": 25500,
+      "sqm": 44.36,
+      "floor": "3",
+      "dealId": "개인"
+    },
+    {
+      "region": "경기 용인시 수지구",
+      "code": "41465",
+      "apt": "정자뜰마을태영데시앙1차",
+      "date": "2026-12-16",
+      "price": 143500,
+      "sqm": 84.66,
+      "floor": "5",
+      "dealId": "개인"
+    },
+    {
+      "region": "경기 용인시 수지구",
+      "code": "41465",
+      "apt": "더샵동천포레스트",
+      "date": "2026-12-16",
+      "price": 105000,
+      "sqm": 84.87,
+      "floor": "6",
+      "dealId": "개인"
+    },
+    {
+      "region": "경기 용인시 수지구",
+      "code": "41465",
+      "apt": "광교현대프레미오",
+      "date": "2026-12-16",
+      "price": 77000,
+      "sqm": 167.74,
+      "floor": "1",
+      "dealId": "개인"
+    },
+    {
+      "region": "경기 용인시 수지구",
+      "code": "41465",
+      "apt": "동부",
+      "date": "2026-12-16",
+      "price": 81000,
+      "sqm": 59.61,
+      "floor": "17",
+      "dealId": "개인"
+    },
+    {
+      "region": "경기 용인시 수지구",
+      "code": "41465",
+      "apt": "성현마을우미이노스빌2차",
+      "date": "2026-12-16",
+      "price": 79000,
+      "sqm": 59.95,
+      "floor": "8",
+      "dealId": "개인"
+    },
+    {
+      "region": "경기 용인시 수지구",
+      "code": "41465",
+      "apt": "도담마을우미린",
+      "date": "2026-12-16",
+      "price": 79000,
+      "sqm": 59.99,
+      "floor": "18",
+      "dealId": "개인"
+    },
+    {
+      "region": "경기 용인시 수지구",
+      "code": "41465",
+      "apt": "새터마을죽전힐스테이트",
+      "date": "2026-12-16",
+      "price": 92700,
+      "sqm": 85.0,
+      "floor": "6",
+      "dealId": "개인"
+    },
+    {
+      "region": "경기 용인시 기흥구",
+      "code": "41463",
+      "apt": "기흥역더샵",
+      "date": "2026-12-16",
+      "price": 114000,
+      "sqm": 84.98,
+      "floor": "41",
+      "dealId": "개인"
+    },
+    {
+      "region": "경기 용인시 기흥구",
+      "code": "41463",
+      "apt": "힉스유타워",
+      "date": "2026-12-16",
+      "price": 35000,
+      "sqm": 59.79,
+      "floor": "13",
+      "dealId": "개인"
+    },
+    {
+      "region": "경기 용인시 기흥구",
+      "code": "41463",
+      "apt": "신동백롯데캐슬에코2단지",
+      "date": "2026-12-16",
+      "price": 72000,
+      "sqm": 99.42,
+      "floor": "19",
+      "dealId": "개인"
+    },
+    {
+      "region": "경기 용인시 기흥구",
+      "code": "41463",
+      "apt": "성산마을서해그랑블",
+      "date": "2026-12-16",
+      "price": 70000,
+      "sqm": 129.9,
+      "floor": "6",
+      "dealId": "개인"
+    },
+    {
+      "region": "경기 용인시 기흥구",
+      "code": "41463",
+      "apt": "쌍용스윗닷홈1",
+      "date": "2026-12-16",
+      "price": 51000,
+      "sqm": 164.06,
+      "floor": "1",
+      "dealId": "개인"
+    },
+    {
+      "region": "경기 용인시 기흥구",
+      "code": "41463",
+      "apt": "드림랜드",
+      "date": "2026-12-16",
+      "price": 49000,
+      "sqm": 84.72,
+      "floor": "15",
+      "dealId": "개인"
+    },
+    {
+      "region": "경기 용인시 기흥구",
+      "code": "41463",
+      "apt": "대주피오레2단지",
+      "date": "2026-12-16",
+      "price": 49000,
+      "sqm": 122.77,
+      "floor": "14",
+      "dealId": "개인"
+    },
+    {
+      "region": "경기 용인시 기흥구",
+      "code": "41463",
+      "apt": "대명레이크빌",
+      "date": "2026-12-16",
+      "price": 45000,
+      "sqm": 83.5,
+      "floor": "12",
+      "dealId": "개인"
+    },
+    {
+      "region": "경기 용인시 기흥구",
+      "code": "41463",
+      "apt": "흥덕마을14단지호반베르디움",
+      "date": "2026-12-16",
+      "price": 77000,
+      "sqm": 132.59,
+      "floor": "16",
+      "dealId": "개인"
+    },
+    {
+      "region": "경기 오산시",
+      "code": "41370",
+      "apt": "오산대역세교자이",
+      "date": "2026-12-16",
+      "price": 58000,
+      "sqm": 75.31,
+      "floor": "6",
+      "dealId": "개인"
+    },
+    {
+      "region": "경기 오산시",
+      "code": "41370",
+      "apt": "오산역영무파라드",
+      "date": "2026-12-16",
+      "price": 24890,
+      "sqm": 56.37,
+      "floor": "29",
+      "dealId": "법인"
+    },
+    {
+      "region": "경기 오산시",
+      "code": "41370",
+      "apt": "힐스테이트오산더퍼스트",
+      "date": "2026-12-16",
+      "price": 48000,
+      "sqm": 84.98,
+      "floor": "21",
+      "dealId": "개인"
+    },
+    {
+      "region": "경기 오산시",
+      "code": "41370",
+      "apt": "세교 서희스타힐스",
+      "date": "2026-12-16",
+      "price": 35000,
+      "sqm": 84.86,
+      "floor": "1",
+      "dealId": "개인"
+    },
+    {
+      "region": "경기 여주시",
+      "code": "41670",
+      "apt": "상우1차",
+      "date": "2026-12-16",
+      "price": 9000,
+      "sqm": 59.53,
+      "floor": "5",
+      "dealId": "개인"
+    },
+    {
+      "region": "경기 여주시",
+      "code": "41670",
+      "apt": "영진리버빌",
+      "date": "2026-12-16",
+      "price": 20000,
+      "sqm": 84.99,
+      "floor": "5",
+      "dealId": "개인"
+    },
+    {
+      "region": "경기 여주시",
+      "code": "41670",
+      "apt": "동남",
+      "date": "2026-12-16",
+      "price": 10000,
+      "sqm": 59.77,
+      "floor": "8",
+      "dealId": "개인"
     }
   ],
   "market": [
@@ -26331,34 +26331,34 @@
       "region": "서울 마포구",
       "metro": "서울",
       "code": "11440",
-      "count": 259,
+      "count": 102,
       "months": [
         {
           "month": "2026-12",
-          "count": 157,
+          "count": 0,
           "bands": [
             {
               "band": "60㎡ 미만",
-              "count": 152,
-              "median": 29215
+              "count": 0,
+              "median": null
             },
             {
               "band": "60~84㎡",
-              "count": 3,
-              "median": 181000
+              "count": 0,
+              "median": null
             },
             {
               "band": "85~114㎡",
-              "count": 1,
-              "median": 210000
+              "count": 0,
+              "median": null
             },
             {
               "band": "115㎡ 이상",
-              "count": 1,
-              "median": 354000
+              "count": 0,
+              "median": null
             }
           ],
-          "complete": true
+          "complete": false
         },
         {
           "month": "2026-11",
@@ -26415,14 +26415,14 @@
           "complete": false
         }
       ],
-      "currentMonthCount": 157,
+      "currentMonthCount": 0,
       "complete": false
     },
     {
       "region": "서울 양천구",
       "metro": "서울",
       "code": "11470",
-      "count": 201,
+      "count": 335,
       "months": [
         {
           "month": "2026-12",
@@ -26453,30 +26453,30 @@
         },
         {
           "month": "2026-11",
-          "count": 0,
+          "count": 134,
           "bands": [
             {
               "band": "60㎡ 미만",
-              "count": 0,
-              "median": null
+              "count": 46,
+              "median": 92500
             },
             {
               "band": "60~84㎡",
-              "count": 0,
-              "median": null
+              "count": 74,
+              "median": 129400
             },
             {
               "band": "85~114㎡",
-              "count": 0,
-              "median": null
+              "count": 7,
+              "median": 192000
             },
             {
               "band": "115㎡ 이상",
-              "count": 0,
-              "median": null
+              "count": 7,
+              "median": 235000
             }
           ],
-          "complete": false
+          "complete": true
         },
         {
           "month": "2026-10",
@@ -26507,97 +26507,97 @@
         }
       ],
       "currentMonthCount": 49,
-      "complete": false
+      "complete": true
     },
     {
       "region": "서울 강서구",
       "metro": "서울",
       "code": "11500",
-      "count": 86,
+      "count": 573,
       "months": [
         {
           "month": "2026-12",
-          "count": 86,
+          "count": 0,
           "bands": [
             {
               "band": "60㎡ 미만",
-              "count": 35,
-              "median": 80800
+              "count": 0,
+              "median": null
             },
             {
               "band": "60~84㎡",
-              "count": 36,
-              "median": 80000
+              "count": 0,
+              "median": null
             },
             {
               "band": "85~114㎡",
-              "count": 5,
-              "median": 112000
+              "count": 0,
+              "median": null
             },
             {
               "band": "115㎡ 이상",
-              "count": 10,
-              "median": 127000
+              "count": 0,
+              "median": null
+            }
+          ],
+          "complete": false
+        },
+        {
+          "month": "2026-11",
+          "count": 289,
+          "bands": [
+            {
+              "band": "60㎡ 미만",
+              "count": 156,
+              "median": 84000
+            },
+            {
+              "band": "60~84㎡",
+              "count": 107,
+              "median": 110000
+            },
+            {
+              "band": "85~114㎡",
+              "count": 13,
+              "median": 135000
+            },
+            {
+              "band": "115㎡ 이상",
+              "count": 13,
+              "median": 155000
             }
           ],
           "complete": true
         },
         {
-          "month": "2026-11",
-          "count": 0,
-          "bands": [
-            {
-              "band": "60㎡ 미만",
-              "count": 0,
-              "median": null
-            },
-            {
-              "band": "60~84㎡",
-              "count": 0,
-              "median": null
-            },
-            {
-              "band": "85~114㎡",
-              "count": 0,
-              "median": null
-            },
-            {
-              "band": "115㎡ 이상",
-              "count": 0,
-              "median": null
-            }
-          ],
-          "complete": false
-        },
-        {
           "month": "2026-10",
-          "count": 0,
+          "count": 284,
           "bands": [
             {
               "band": "60㎡ 미만",
-              "count": 0,
-              "median": null
+              "count": 157,
+              "median": 81800
             },
             {
               "band": "60~84㎡",
-              "count": 0,
-              "median": null
+              "count": 96,
+              "median": 110000
             },
             {
               "band": "85~114㎡",
-              "count": 0,
-              "median": null
+              "count": 15,
+              "median": 133000
             },
             {
               "band": "115㎡ 이상",
-              "count": 0,
-              "median": null
+              "count": 16,
+              "median": 157250
             }
           ],
-          "complete": false
+          "complete": true
         }
       ],
-      "currentMonthCount": 86,
+      "currentMonthCount": 0,
       "complete": false
     },
     {
@@ -27150,7 +27150,7 @@
       "region": "서울 강남구",
       "metro": "서울",
       "code": "11680",
-      "count": 208,
+      "count": 378,
       "months": [
         {
           "month": "2026-12",
@@ -27208,34 +27208,34 @@
         },
         {
           "month": "2026-10",
-          "count": 0,
+          "count": 170,
           "bands": [
             {
               "band": "60㎡ 미만",
-              "count": 0,
-              "median": null
+              "count": 50,
+              "median": 149250
             },
             {
               "band": "60~84㎡",
-              "count": 0,
-              "median": null
+              "count": 72,
+              "median": 314500
             },
             {
               "band": "85~114㎡",
-              "count": 0,
-              "median": null
+              "count": 19,
+              "median": 320000
             },
             {
               "band": "115㎡ 이상",
-              "count": 0,
-              "median": null
+              "count": 29,
+              "median": 510000
             }
           ],
-          "complete": false
+          "complete": true
         }
       ],
       "currentMonthCount": 39,
-      "complete": false
+      "complete": true
     },
     {
       "region": "서울 송파구",
@@ -27787,7 +27787,7 @@
       "region": "인천 남동구",
       "metro": "인천",
       "code": "28200",
-      "count": 779,
+      "count": 504,
       "months": [
         {
           "month": "2026-12",
@@ -27818,30 +27818,30 @@
         },
         {
           "month": "2026-11",
-          "count": 275,
+          "count": 0,
           "bands": [
             {
               "band": "60㎡ 미만",
-              "count": 111,
-              "median": 19000
+              "count": 0,
+              "median": null
             },
             {
               "band": "60~84㎡",
-              "count": 124,
-              "median": 41650
+              "count": 0,
+              "median": null
             },
             {
               "band": "85~114㎡",
-              "count": 20,
-              "median": 49500
+              "count": 0,
+              "median": null
             },
             {
               "band": "115㎡ 이상",
-              "count": 20,
-              "median": 60250
+              "count": 0,
+              "median": null
             }
           ],
-          "complete": true
+          "complete": false
         },
         {
           "month": "2026-10",
@@ -27872,7 +27872,7 @@
         }
       ],
       "currentMonthCount": 158,
-      "complete": true
+      "complete": false
     },
     {
       "region": "인천 부평구",
@@ -27969,7 +27969,7 @@
       "region": "인천 계양구",
       "metro": "인천",
       "code": "28245",
-      "count": 516,
+      "count": 290,
       "months": [
         {
           "month": "2026-12",
@@ -28027,34 +28027,34 @@
         },
         {
           "month": "2026-10",
-          "count": 226,
+          "count": 0,
           "bands": [
             {
               "band": "60㎡ 미만",
-              "count": 151,
-              "median": 20000
+              "count": 0,
+              "median": null
             },
             {
               "band": "60~84㎡",
-              "count": 63,
-              "median": 34500
+              "count": 0,
+              "median": null
             },
             {
               "band": "85~114㎡",
-              "count": 7,
-              "median": 42500
+              "count": 0,
+              "median": null
             },
             {
               "band": "115㎡ 이상",
-              "count": 5,
-              "median": 50000
+              "count": 0,
+              "median": null
             }
           ],
-          "complete": true
+          "complete": false
         }
       ],
       "currentMonthCount": 93,
-      "complete": true
+      "complete": false
     },
     {
       "region": "인천 서해구",
@@ -28970,16 +28970,16 @@
       "region": "경기 광주시",
       "metro": "경기",
       "code": "41610",
-      "count": 697,
+      "count": 696,
       "months": [
         {
           "month": "2026-12",
-          "count": 127,
+          "count": 126,
           "bands": [
             {
               "band": "60㎡ 미만",
-              "count": 21,
-              "median": 25400
+              "count": 20,
+              "median": 25700
             },
             {
               "band": "60~84㎡",
@@ -29054,7 +29054,7 @@
           "complete": true
         }
       ],
-      "currentMonthCount": 127,
+      "currentMonthCount": 126,
       "complete": true
     },
     {
@@ -29152,7 +29152,7 @@
       "region": "경기 군포시",
       "metro": "경기",
       "code": "41410",
-      "count": 1050,
+      "count": 678,
       "months": [
         {
           "month": "2026-12",
@@ -29183,30 +29183,30 @@
         },
         {
           "month": "2026-11",
-          "count": 372,
+          "count": 0,
           "bands": [
             {
               "band": "60㎡ 미만",
-              "count": 235,
-              "median": 42000
+              "count": 0,
+              "median": null
             },
             {
               "band": "60~84㎡",
-              "count": 87,
-              "median": 53000
+              "count": 0,
+              "median": null
             },
             {
               "band": "85~114㎡",
-              "count": 23,
-              "median": 79000
+              "count": 0,
+              "median": null
             },
             {
               "band": "115㎡ 이상",
-              "count": 27,
-              "median": 79000
+              "count": 0,
+              "median": null
             }
           ],
-          "complete": true
+          "complete": false
         },
         {
           "month": "2026-10",
@@ -29237,7 +29237,7 @@
         }
       ],
       "currentMonthCount": 136,
-      "complete": true
+      "complete": false
     },
     {
       "region": "경기 김포시",
@@ -30153,21 +30153,21 @@
       "region": "경기 수원시 권선구",
       "metro": "경기",
       "code": "41113",
-      "count": 980,
+      "count": 990,
       "months": [
         {
           "month": "2026-12",
-          "count": 154,
+          "count": 163,
           "bands": [
             {
               "band": "60㎡ 미만",
-              "count": 58,
-              "median": 41600
+              "count": 61,
+              "median": 41200
             },
             {
               "band": "60~84㎡",
-              "count": 87,
-              "median": 49500
+              "count": 92,
+              "median": 49000
             },
             {
               "band": "85~114㎡",
@@ -30176,15 +30176,15 @@
             },
             {
               "band": "115㎡ 이상",
-              "count": 5,
-              "median": 75000
+              "count": 6,
+              "median": 76750
             }
           ],
           "complete": true
         },
         {
           "month": "2026-11",
-          "count": 337,
+          "count": 338,
           "bands": [
             {
               "band": "60㎡ 미만",
@@ -30193,8 +30193,8 @@
             },
             {
               "band": "60~84㎡",
-              "count": 154,
-              "median": 50750
+              "count": 155,
+              "median": 51500
             },
             {
               "band": "85~114㎡",
@@ -30237,27 +30237,27 @@
           "complete": true
         }
       ],
-      "currentMonthCount": 154,
+      "currentMonthCount": 163,
       "complete": true
     },
     {
       "region": "경기 수원시 팔달구",
       "metro": "경기",
       "code": "41115",
-      "count": 491,
+      "count": 498,
       "months": [
         {
           "month": "2026-12",
-          "count": 66,
+          "count": 72,
           "bands": [
             {
               "band": "60㎡ 미만",
-              "count": 27,
+              "count": 29,
               "median": 60000
             },
             {
               "band": "60~84㎡",
-              "count": 34,
+              "count": 36,
               "median": 88500
             },
             {
@@ -30267,7 +30267,7 @@
             },
             {
               "band": "115㎡ 이상",
-              "count": 2,
+              "count": 4,
               "median": 86000
             }
           ],
@@ -30275,12 +30275,12 @@
         },
         {
           "month": "2026-11",
-          "count": 184,
+          "count": 185,
           "bands": [
             {
               "band": "60㎡ 미만",
-              "count": 97,
-              "median": 61500
+              "count": 98,
+              "median": 60750
             },
             {
               "band": "60~84㎡",
@@ -30328,7 +30328,7 @@
           "complete": true
         }
       ],
-      "currentMonthCount": 66,
+      "currentMonthCount": 72,
       "complete": true
     },
     {
@@ -32698,7 +32698,7 @@
       "complete": true
     }
   ],
-  "market_as_of": "2026-12-27",
+  "market_as_of": "2026-12-28",
   "signals": [
     {
       "region": "서초구",
@@ -32729,33 +32729,27 @@
       "count": 1,
       "stage": "발표·계획 단계 확인 필요",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPNmphbEZvaVRjY3Z1NzlteUx0TXc3S01HeDRNRHZ6NXlSZjNMTkVqTl9JZDl0R2ttTTRKNnhjUDA2R2VGZzIyZFlhLXdlYkcyWUUxWnI0SVY4bm1HbkZEUUJMYUtRd3Q0Ym5CUUxlcDBHTjd6Tk5FZ2ZXVkszUDRuVVo1b0I?oc=5"
-    },
-    {
-      "region": "양주시",
-      "count": 1,
-      "stage": "발표·계획 단계 확인 필요",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNeWhINW1hWUxZcVVWbGktWXA1d1I0YUVudUtJbjhxaFlIV3JYOXU5UEVGMFVIZ1BlTlV4UGhvYzlQX013aHFhcmRXV1NQdnhFYlh3M1ZvVzRWSFFDandQQ2xqRXJlbG5TZkI5SVZtSUtSWFFOYmFWSUc0QW45bWJtWnZNdHUydw?oc=5"
     }
   ],
   "health": [
     {
-      "name": "국토교통부 철도·광역교통 탐색 (7건)",
+      "name": "국토교통부 철도·광역교통 탐색 (수집 실패)",
+      "ok": false
+    },
+    {
+      "name": "국가철도공단 주요사업 발표 탐색 (7건)",
       "ok": true
     },
     {
-      "name": "국가철도공단 주요사업 발표 탐색 (9건)",
+      "name": "경기도 철도·정비사업 발표 탐색 (22건)",
       "ok": true
     },
     {
-      "name": "경기도 철도·정비사업 발표 탐색 (20건)",
+      "name": "인천시 철도·도시정비 발표 탐색 (20건)",
       "ok": true
     },
     {
-      "name": "인천시 철도·도시정비 발표 탐색 (22건)",
-      "ok": true
-    },
-    {
-      "name": "서울시 정비사업 발표 탐색 (19건)",
+      "name": "서울시 정비사업 발표 탐색 (18건)",
       "ok": true
     },
     {
@@ -32763,15 +32757,15 @@
       "ok": false
     },
     {
-      "name": "금융위원회 공식자료 탐색 (6건)",
+      "name": "금융위원회 공식자료 탐색 (5건)",
       "ok": true
     },
     {
-      "name": "국토교통부 공식자료 탐색 (13건)",
+      "name": "국토교통부 공식자료 탐색 (14건)",
       "ok": true
     },
     {
-      "name": "서울시 도시계획 공식자료 탐색 (19건)",
+      "name": "서울시 도시계획 공식자료 탐색 (17건)",
       "ok": true
     },
     {
@@ -32779,12 +32773,12 @@
       "ok": true
     },
     {
-      "name": "국토부 실거래 API: 83개 지역 / 244/249 지역·월 조회 성공",
+      "name": "국토부 실거래 API: 83개 지역 / 243/249 지역·월 조회 성공",
       "ok": false,
       "requested": 249,
-      "complete": 244,
-      "failed": 5,
-      "total_trades": 43927,
+      "complete": 243,
+      "failed": 6,
+      "total_trades": 43704,
       "note": "최근 3개월 신고된 거래 기준. 거래취소·중복·신고지연 및 면적구성 차이 주의."
     }
   ],
