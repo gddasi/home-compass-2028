@@ -1,6 +1,21 @@
 {
-  "updated_at": "2026-12-31",
+  "updated_at": "2027-01-01",
   "events": [
+    {
+      "id": "38969c3d599f22bb1e",
+      "category": "rail",
+      "title": "(상세) - [보도] 국가철도공단, 전국 철도노선 LTE-R 시대 완성을 위한 마지막 단계 착수 - 국가철도공단",
+      "date": "2027-01-01",
+      "source": "공식 도메인 탐색 · kr.or.kr",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNWHBBUEhfR21sOE93a1p5c3hOTlpVMEVyd0lOMXNmaTdJSnRIZkJJU2tWdXl3aXRkX1JnbzR4eENCVk5CRXdSc0hjRzBmY29JcGJfTzVIYjZYaWRLZGpJaDJOZmo2S2EyTVRwSkVsVzJnS1VsMXdrbTJHazU1bVEteThRZ3JVOWFpYzlGUWxBZmR6a0d3ZzdsaTNxX0JaUQ?oc=5",
+      "stage_hint": "단계 미확인 (원문 확인 필요)",
+      "change_hint": false,
+      "region": "",
+      "metro": "",
+      "scope": "지역 미특정·노선 전체 가능",
+      "region_exact": false,
+      "first_seen": "2027-01-01"
+    },
     {
       "id": "ccd3b42127b07b9a0f",
       "category": "urban",
@@ -32,6 +47,36 @@
       "first_seen": "2026-12-31"
     },
     {
+      "id": "7bc64888b1399b687a",
+      "category": "rail",
+      "title": "인천시, 도시철도 건설현장 재난대응 역량 강화 나서 - 인천광역시",
+      "date": "2026-12-31",
+      "source": "공식 도메인 탐색 · incheon.go.kr",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNSFEwNXpWYUduLUc5Qm9QUS01ZnktNnpLQ2F3cjJoV2ZwaS1LY1ZSZWl5TktNVUFxTXkyZ080dGlIZ0NEWjk5S01Ydnc3ajByY0g2LXZGWG56NlQ3S2x3TTVIQU5STnNuNVZLcDFmQ2hsaWhnU08tWFJId0prc2tKemNvNA?oc=5",
+      "stage_hint": "단계 미확인 (원문 확인 필요)",
+      "change_hint": false,
+      "region": "",
+      "metro": "인천",
+      "scope": "인천 전체·지역 미특정",
+      "region_exact": false,
+      "first_seen": "2027-01-01"
+    },
+    {
+      "id": "7a165bba2e6fada7e5",
+      "category": "rail",
+      "title": "도시철도 정거장 건축공사 과정의 이해 - 인천광역시 ebook",
+      "date": "2026-12-31",
+      "source": "공식 도메인 탐색 · incheon.go.kr",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZzdOSlZXSjlmYzNpTGJXNF9LbEc5VjNSeTJOUUdGbFNOd0tON0dIeDZ4SWxhSTdqN09tbU5OUHdSWUk3Qmg3X3NWZzJzNVVVTElEMDBEcEpVTDFaclNLSnZnS01qenlVUEZuTnE3UEVoSHVJOGhYbHl2ODdSd2VtQll5Mm1sZUlBTjNiMkxVY0M4WFVaVERfaDRfVGZzcC14YmhHemtZeTJJSmY2bzZTaEFfSFU?oc=5",
+      "stage_hint": "단계 미확인 (원문 확인 필요)",
+      "change_hint": false,
+      "region": "",
+      "metro": "인천",
+      "scope": "인천 전체·지역 미특정",
+      "region_exact": false,
+      "first_seen": "2027-01-01"
+    },
+    {
       "id": "e18f4dc9e6180436e5",
       "category": "rail",
       "title": "인천광역시 도시철도건설본부 청사 이전 안내 - 인천광역시",
@@ -60,6 +105,21 @@
       "scope": "지역 미특정·노선 전체 가능",
       "region_exact": false,
       "first_seen": "2026-12-31"
+    },
+    {
+      "id": "c2d8696769aef402ba",
+      "category": "rail",
+      "title": "하은호 군포시장, 철도지하화 서명부 내러 세종시 직접 간다 - 경기도뉴스포털",
+      "date": "2026-12-30",
+      "source": "공식 도메인 탐색 · gg.go.kr",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPTXhmaFNBUmVuUUlYNEpLaHJxaHpXNm5LNmtlVTRLcHBMQTNvbEt2alpiUkdVVmlsRmNXT2RuQVJ1Y0xSa0pmNGFkU3VHWmtJSWhDbG9qM2hOR2VwRkFLam90bmhocHVDX01IeEo1b3k0S0lyd014UzRkRzh0ZUtNRTFvSzZGZw?oc=5",
+      "stage_hint": "단계 미확인 (원문 확인 필요)",
+      "change_hint": false,
+      "region": "경기 군포시",
+      "metro": "경기",
+      "scope": "경기 군포시",
+      "region_exact": true,
+      "first_seen": "2027-01-01"
     },
     {
       "id": "b41e42adf8b5ef5506",
@@ -135,6 +195,36 @@
       "scope": "경기 전체·지역 미특정",
       "region_exact": false,
       "first_seen": "2026-12-31"
+    },
+    {
+      "id": "56d7c01c17e01b55e7",
+      "category": "rail",
+      "title": "(상세) - 철도공단, ‘06년도 혁신평가 ’대통령상‘ 수상 - 국가철도공단",
+      "date": "2026-12-30",
+      "source": "공식 도메인 탐색 · kr.or.kr",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5jQm12dFhhUWp2c01nbHY4dW0wUWozNl9ZbzNpZkR4dDdGVF9xYVVNZW5lODBCeUFMeHQ3M1pQWEEyaDFRWk5HeHNGOVZRNzlIYTRuR05zaFUzNVJMX3EzOWYtd3ZUc3pZU2pwZV9uSE02TjcxdmxR?oc=5",
+      "stage_hint": "단계 미확인 (원문 확인 필요)",
+      "change_hint": false,
+      "region": "",
+      "metro": "",
+      "scope": "지역 미특정·노선 전체 가능",
+      "region_exact": false,
+      "first_seen": "2027-01-01"
+    },
+    {
+      "id": "5310347f764c0b2ce9",
+      "category": "urban",
+      "title": "3기 신도시 및 공공주택지구 등 대형공사장 환경오염 불법행위 단속결과 - 경기도뉴스포털",
+      "date": "2026-12-30",
+      "source": "공식 도메인 탐색 · gg.go.kr",
+      "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxQWjRjZW1ITnNFZDFRdmpxVUZZN2ZSTVhSdExyLXdQRWNLM29aaHBvM01FWHBFT2lmM3hQa0stWXdHLUJhRmVvTEppRTY2RDJOUU5LbmFzQlRyRmdlVFYySEp6Z212TlVMSkE1Z2txZkNSZUhtOURaSlk5NkRGazhyVjJ1NlZlVUgxX0pjZ2Mxbkx1ZHRXYUZMajdwSUk1aXRqYVlHY2xHZzhIM1gwZkxJdi1FSk9BcmRHVnYxRFNlMkZaOWQ2TmJ0RGduQnhQRWRQNVRia3dIYVFTVEMwSDducHdzOHc0a1NSQmlvXzhHMG1KS2EzOXpYQ2xDWmVIWGloV0pLczBlRml0NzZQeXFwZE93MzlVa3NoYUE?oc=5",
+      "stage_hint": "단계 미확인 (원문 확인 필요)",
+      "change_hint": false,
+      "region": "",
+      "metro": "경기",
+      "scope": "경기 전체·지역 미특정",
+      "region_exact": false,
+      "first_seen": "2027-01-01"
     },
     {
       "id": "4b9868d31f7e224a22",
@@ -1905,6 +1995,21 @@
       "scope": "경기 전체·지역 미특정",
       "region_exact": false,
       "first_seen": "2026-12-13"
+    },
+    {
+      "id": "7492c9190aff802769",
+      "category": "renewal",
+      "title": "市, 사업성 높여 개발 사각지대 해소…연희동 모아타운 550세대 공급 추진 > 보도자료 - 서울특별시",
+      "date": "2026-12-11",
+      "source": "공식 도메인 탐색 · seoul.go.kr",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9Gc2d2Uk05aUJHMldqYmI2XzRjUWRBRTl2R0xMVjRXcmtkcVdWbm9nWkh1SEpjM1pJRlRwWTFiMndaaGtvM2lISFZnMDRNWVRWaWpuNVE4Q1ZIbUljUDdhdlRKSTRKMWs?oc=5",
+      "stage_hint": "단계 미확인 (원문 확인 필요)",
+      "change_hint": false,
+      "region": "",
+      "metro": "서울",
+      "scope": "서울 전체·지역 미특정",
+      "region_exact": false,
+      "first_seen": "2027-01-01"
     },
     {
       "id": "6ea112ac14bc69c39c",
